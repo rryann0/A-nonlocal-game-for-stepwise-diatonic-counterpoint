@@ -1,11 +1,9 @@
 """E10. Does the advantage in games with real pitch ranges survive a limit on the distance between the voices?
 
-Added after the first independent review (review/QSound_independent_review.md, error 2) and corrected after the second
-(review2/): verdicts are now exact or say what they rest on, mirror images share one verdict, every strategy is stored.
-Corrected again after the third (review3/): classical values are counted in integers; every "yes" and the gain of each
-leader rest on a strategy with rational entries whose success probability is an exact fraction
-(rulegame.exact_strategy_value); and the 120 classes of placements are called what they are, mirror classes, with
-a separate count of how many different games they hold at most.
+Verdicts are exact or say what they rest on, mirror images share one verdict, and every strategy is stored. Classical
+values are counted in integers; every "yes" and the gain of each leader rest on a strategy with rational entries whose
+success probability is an exact fraction (rulegame.exact_strategy_value); and the 120 classes of placements are called
+what they are, mirror classes, with a separate count of how many different games they hold at most.
 The ranged games of E9 Part A order the two voices and test consonance, but let them drift up to two octaves apart.
 The textbook used here (Open Music Theory) prefers the voices within an octave, allows brief excursions beyond a tenth
 and gives a perfect twelfth as the outer limit. A hard limit of a major tenth is a second, stricter setting chosen

@@ -1,7 +1,4 @@
-"""Checks of what the game is made of (PROOFS.md T9', C12.5 and the two remarks on scope in section 8; experiment E13).
-
-Added after the second review. Both third reviewers recomputed these statements with code of their own (review3/).
-"""
+"""Checks of what the game is made of (PROOFS.md T9', C12.5 and the two remarks on scope in section 5; experiment E13)."""
 
 import itertools
 import math

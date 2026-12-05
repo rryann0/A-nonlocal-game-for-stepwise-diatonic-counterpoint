@@ -1,7 +1,6 @@
-"""E14. Checks made in answer to the two third reviews (review3/), each with code of this package.
+"""E14. Further exact checks of statements in the paper, each with code of this package.
 
-Nothing here was run on a quantum computer. Every part reproduces or sharpens a point that a reviewer raised; the
-reviewers' own scripts are in review3/ and are not used.
+Nothing here was run on a quantum computer.
 
 Part A  The rule on similar motion (rule R3 of the draft, T3 of counterpoint.py) never decides a move in the stepwise
         games on a circle of interval classes, in exact C major, or in the 630 ranged games of E10: similar motion by

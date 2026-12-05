@@ -468,7 +468,7 @@ true("B", ce["systems"] == total and ce["with_an_advantage"] == sum(int(r["with 
      "census: E14 and the table of E12 agree; the printed proposition is silent only on 8 and 12 degrees")
 tex_int = lambda v: f"{v:,}".replace(",", "{,}")                   # 421489 -> 421{,}489, as the paper writes it
 need("B", rf"${tex_int(ce['with_an_advantage'])}$ have an advantage, by exact classical values", "systems with an advantage")
-need("B", rf"as printed decides ${tex_int(ce['proposition_1_as_printed_decides'])}$ and is silent on ${tex_int(ce['is_silent_on'])}$, all on 8 "
+need("B", rf"as stated decides ${tex_int(ce['proposition_1_as_printed_decides'])}$ and is silent on ${tex_int(ce['is_silent_on'])}$, all on 8 "
           rf"or 12 degrees; the criteria of the supplement leave ${tex_int(sum(ce['left_open_by_all_criteria_of_the_supplement'].values()))}$ open",
      "what the printed proposition decides")
 share = {int(r["degrees"]): float(r["share with an advantage (%)"]) for r in family}
