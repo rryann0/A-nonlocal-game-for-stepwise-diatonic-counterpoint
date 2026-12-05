@@ -3,7 +3,7 @@
 The first draft of the paper and version 5 of this package (archive SHA-256 `a15f415b...9af2`) were reviewed twice on
 5 December 2026, by two reviewers who did not see each other's reports:
 
-- **Fable**: a separate instance of Claude Fable 5.2, the model that wrote the proofs and the code. Report, scripts and
+- **Fable**: a separate instance of Claude Fable 5.2, the model used for the code. Report, scripts and
   their output in `review3/fable/`. Verdict: "Not as it stands; yes after the required changes", as a preprint
   that says what it is. Eleven required changes (R1 to R11) and fourteen optional ones (O1 to O14).
 - **Astra**: GPT-6.2 Astra. Report, scripts and output in `review3/astra/`. Verdict: "post after revision". Ten
@@ -146,4 +146,4 @@ run: every reproduction above uses this package's code.
    relationships" and contains no quantum algorithm. Both reviewers say that the "No algorithm" paragraph should stay.
 
 A fourth review by an AI model is not recommended. Three rounds have stopped finding errors in the mathematics, and
-one of the two reviewers of the second and third rounds is the model that wrote the proofs.
+one of the two reviewers of the second and third rounds is the model used for the code.
