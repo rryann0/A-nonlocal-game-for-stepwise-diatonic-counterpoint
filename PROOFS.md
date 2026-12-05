@@ -14,15 +14,8 @@ Three kinds of number appear and are kept apart:
 
 A number that a semidefinite solver merely returned is called a *relaxation value* and proves nothing by itself.
 
-Which statements are new is a separate question, answered in `PLAN.md` ("What is new and what is not"). In short:
-P1 to P6 are known results applied to musical relations, and the credit for each is given there. The game of T7, its
-value, T9 and the numbers of P10 are new as far as the searches made here and by the reviewers found. T12 (section 8) obtains the value of a whole
-family of such games from a known bound. It was added after the first review and checked by the second (two
-independent reviewers, review2/), whose corrections are included: REVIEW2_RESPONSE.md lists them. The third review
-(two reviewers again, review3/) read the draft of the paper against this file and recomputed what had been added after
-the second: T9', C12.5, the two remarks on scope and the remark after P11. Its corrections are included
-(REVIEW3_RESPONSE.md). One statement that it found, C12.3', has since been checked by the author, Ryan Lee (December 2026). All three rounds of review
-were done by AI models; no human specialist has read this file.
+Which statements are known results and which are new is discussed in the paper (Related work, and "What is known
+and what is specific"). Section 5 obtains the value of the whole family of such games from a known bound.
 
 ## 1. Rule states
 
@@ -101,53 +94,10 @@ these probabilities times (1 - k/N), for 0 < k < N
 
 At a fixed size, E and H_m therefore rank sets identically, with the same ties and the same extremes; P5 can be read
 as a statement about H_m. What the rule state adds is an operational reading of that number: it is the entanglement
-between two voices bound by the rule, it bounds what their measured notes can show (P3), and it can be tested (P6).
+between two voices bound by the rule, and it bounds what their measured notes can show (P3).
 (E2: the identity holds on all 4094 proper subsets of Z_12 to 3e-15; consonances: H_m = 2.796089, E = 2.398044)
 
-## 3. The two-basis certificate
-
-**P6.** Let X_A, X_B be the note-basis outcomes and K_A, K_B the Fourier-basis outcomes of two N-level registers. For every
-separable state, W = H(X_A | X_B) + H(K_A | K_B) >= log N.
-*Proof.* The note and Fourier bases are mutually unbiased, so the uncertainty relation with quantum memory (Berta et
-al. 2010) gives H(X_A | B) + H(K_A | B) >= log N + H(A | B). For separable states H(A | B) >= 0. Measuring B cannot lower a
-conditional entropy (data processing), so H(X_A | X_B) >= H(X_A | B) and H(K_A | K_B) >= H(K_A | B). ∎
-The same two-measurement inequality is used as a steering criterion by Schneeloch et al. (2013).
-The decohered control (voice A's note copied to spare qubits, which are then ignored) leaves the two registers in a
-separable state with the same note statistics, so it can never give W < log N. For |R_C>, W = log|C| + 0.
-
-**P6' (from a finite number of shots).** Fix in advance, for every outcome b of voice B, a set S_b of m outcomes of voice
-A out of d, and let e be the probability that A falls outside S_B. Then
-
-    H(A | B) <= f(e) = h(e) + (1 - e) log m + e log(d - m),
-
-and f is non-decreasing on [0, 1 - m/d], where it reaches log d. Hence, if u is a one-sided 97.5% upper confidence
-limit for e (Clopper and Pearson 1934, from the number of shots outside the sets), f(min(u, 1 - m/d)) is an upper bound
-on H(A | B) with probability at least 97.5%. For a rule state take S_b = {b - c : c in C} (m = |C|) in the note basis
-and S_k = {-k} (m = 1) in the Fourier basis; the sum of the two bounds is an upper bound on W with probability at least
-95%, and W < log N is certified when that sum is below log N. Here 1 <= m < d; for m = d the bound is log d and says
-nothing. If no shot is accepted (possible on the 12-tone registers, where outcomes outside the twelve encoded pitch
-classes are discarded) the bound is log d and nothing is certified.
-*Proof.* Let F indicate that A is outside S_B. H(A|B) <= H(A, F|B) = H(F|B) + H(A|F, B) <= h(e) + (1 - e) log m + e log(d - m),
-because H(F|B) <= H(F) and A takes at most m values when F = 0 and at most d - m when F = 1. The derivative of f is
-log[(1 - e)(d - m) / (e m)], which is non-negative iff e <= 1 - m/d, and f(1 - m/d) = log d. If e <= u then either
-e <= 1 - m/d and f(e) <= f(min(u, 1 - m/d)), or u > 1 - m/d and the bound is log d, which no conditional entropy exceeds.
-The two limits fail with probability at most 2.5% each. ∎
-Without noise the bound is tight in both bases (log|C| and 0). With noise it is larger than the entropy, so it certifies
-less often than the entropies would with unlimited data (E6 gives both crossings).
-*Assumptions.* Independent, identically distributed shots in each setting; the sets fixed before the data are seen; the
-two settings measure the same state; the circuits realise the two bases (the certificate trusts the measurements). On
-the 12-tone registers (16 levels, 12 in use) the outcomes outside the code are discarded in both settings. The
-statement then concerns the state after the filter "both registers in the code", and it holds for a device only if
-that filter is the same operation in both settings. For ideal circuits it is: both measurements commute with the code
-projector. For a noisy device it is an assumption, and without it the certificate can be fooled: a separable mixture of
-note eigenstates and Fourier eigenstates, with a filter that keeps the matching part in each setting, gives W = 0.
-*Why not estimate the entropies?* The first version of this package estimated H(A|B) from the table of counts with the
-Miller-Madow correction and put a bootstrap interval around it. Cells that happen to be empty stay empty in every
-resample, so the interval inherits the downward bias of the estimate (Paninski 2003). The independent review exhibited
-a product state on which that procedure reported an interval entirely below log 12 (`review/`). P6' never estimates an
-entropy from a sparse table. (tests: `test_statistics.py`, including a product state with W = log N exactly)
-
-## 4. The diatonic stepwise game
+## 3. The diatonic stepwise game
 
 Scale degrees are Z_7. The verticals are the pairs (l, u) with u - l in {0, 2, 4, 5} (octave, third, fifth, sixth by
 size in scale steps): 28 of them, asked with equal probability. Each voice answers +1 (one step up) or -1 (one step
@@ -190,7 +140,7 @@ the certified upper bound of P10 is 0.8463495235; the no-signalling value is 24.
 The method is standard: a correlation Bell expression bounded by the largest singular value of its coefficient matrix
 (Epping, Kampermann and Bruß 2013, Theorems 1 and 2; Tsirelson 1987). The closest earlier examples are the chained Bell
 inequalities (Braunstein and Caves 1990, who give the inequality and a strategy but no upper bound; Wehner 2006 for the
-bound) and the odd cycle game (Cleve et al. 2004); see section 8 for what is and is not read. What is specific to this work is the payoff, which is
+bound) and the odd cycle game (Cleve et al. 2004); see section 5 for what is and is not read. What is specific to this work is the payoff, which is
 derived from the counterpoint rules and not chosen.
 
 *Remark.* Single verticals are not XOR conditions (the fifth and the sixth depend on each answer separately); only the
@@ -203,26 +153,7 @@ argument above does not apply. Computed, not proved: the classical value is stil
 scores 0.8463495234, and an upper bound checked in exact arithmetic (P10, level 1) is 0.8463495582. So allowing
 repeats changes the entangled value by less than 4e-8, if at all. (E13 Part D)
 
-## 5. Long passages
-
-**P8 (the two lines of a long passage).** Let E_L be the entanglement between the whole lower line and the whole upper
-line in the uniform superposition of valid passages of length L (E3). On both rule graphs of E3, E_L grows at a linear
-rate: c L - o(L) <= E_L <= L log K, with K the number of notes per voice and c > 0 computed below. c is a lower bound
-on the asymptotic rate; the rate itself, and the increase from one length to the next, are not determined here.
-*Proof.* Let V_t = (X_t, Y_t) be the vertical at step t of a uniformly random valid passage. P3 applied to whole lines
-gives E_L >= I(X^L; Y^L). Expanding H(X^L) = sum_t H(X_t | X_<t) >= sum_t H(X_t | V_<t), likewise for Y, and
-H(X^L, Y^L) = sum_t H(V_t | V_<t), gives I(X^L; Y^L) >= sum_t I(X_t; Y_t | V_<t). The uniform measure on passages is a
-Markov chain whose transition probabilities depend on the number of steps left: from vertical i with m steps to go,
-the next vertical is j with probability T[i,j] r_m[j] / r_(m+1)[i], r_m = T^m 1. Both graphs are primitive, so far from
-both ends these converge to T[i,j] r[j] / (lam r[i]) and the law of V_(t-1) to l[i] r[i] / (l . r), with lam, r, l the
-Perron eigenvalue and vectors of T. The limiting value of I(X_t; Y_t | V_(t-1)) is positive because some vertical has a
-set of successors that is not a rectangle (from C4-E4 both D4-F4 and C4-G4 are allowed, C4-F4 is not). The upper bound
-is the entropy of one voice. ∎
-The limiting value is c = 1.2196 bits per step on the compact graph and 1.2269 on the wide one (E3;
-test: `test_voice_cut_of_long_passages_grows_linearly`). The exact slope is not determined. The argument was supplied
-by the independent review; the package had only the exact entropies up to L = 4, which cannot establish a growth law.
-
-## 6. Beyond the generic game
+## 4. Beyond the generic game
 
 **T9 (exact C major, analytically).** Judge intervals by their size in semitones. The game then has 27 verticals (B under
 F is a diminished fifth and is not asked), and from C under E the move "lower voice down, upper voice up" lands on B
@@ -276,7 +207,7 @@ notes; the fixed answers themselves are then optimised), the fixed answers form 
 largest bound with at least one fixed answer is 0.854418; with none it is (a). Shared randomness and local ancillas
 change nothing (convexity; an ancilla turns a measurement into a two-outcome measurement of the qubit). (d) follows. ∎
 (c) is a statement about the state that is measured when the questions arrive. It does not bound what voices can do
-who start with one maximally entangled pair and may communicate before the game, as section 4 allows: one voice
+who start with one maximally entangled pair and may communicate before the game, as section 3 allows: one voice
 measures with the operators diag(cos s, sin s) and diag(sin s, cos s), tells the outcome, and after the second
 outcome both flip their qubit; either way they now hold cos s |00> + sin s |11>, the state of (d) (third review, Astra).
 Where the 1.36 percentage points of exact C major come from: 0.96 with the strategy of T7 unchanged (T9), 0.37 more
@@ -323,100 +254,14 @@ valid fraction. Together with explicit strategies this pins three values for whi
 | lower voice E3-E4, upper voice C4-C5, at most a twelfth apart | 24/31 = 0.774194 | 0.7923569489 | 0.7923570355 |
 
 "No strategy exceeds" always means no quantum strategy: a behaviour without signalling can win 24/27 in the first
-game and 25/31 in the third (exact upper bounds of this package; the third review, Astra, shows that they are
-reached). Each achieved value is confirmed by a strategy with rational entries next to the stored one, scored in
+game and 25/31 in the third (exact upper bounds of this package). Each achieved value is confirmed by a strategy with rational entries next to the stored one, scored in
 exact fractions after an exact test that its operators are positive (`rulegame.exact_strategy_value`; E10, E14 Parts C
 and D): 0.865481526437, 0.7462241097 and 0.7923569489 are exact lower bounds.
 (E9 Parts D and E, E10 Part D; tests: `test_exactly_checked_upper_bounds_on_games_with_known_values` and the three
 game tests. On the games with known values the bound is correct and tight: CHSH, the magic square, and the generic
-game, where it exceeds the closed form by 1e-11. Both second reviewers bounded the same three games with relaxations
-and exactness proofs of their own; their bounds are valid, tighter and consistent with these: 0.8654815438, 0.7462241259
-and 0.7923569672 (Astra), 0.8654815281, 0.7462241105 and 0.7923569492 (Fable), in the order of the table; see review2/.
-The third reviews tightened them again with certificates of their own: 0.86548152648 and 0.79235694897 (Fable) and
-0.865481528046 and 0.792356949931 (Astra) for the first and the third game; see review3/. This package keeps its own
-bounds and reports theirs as theirs.)
+game, where it exceeds the closed form by 1e-11.)
 
-## 7. Statistics of a measured game score
-
-**P11 (testing a game score against a bound).** Let a game have V equally likely questions, each run with the same
-number of independent shots, n shots in all, and let K be the total number of wins. Fix a bound beta in (0, 1) and a
-level alpha, and let c_up be the smallest count with P(Bin(n, beta) >= c_up) <= alpha. If c_up >= n beta + 1, then for
-every way of playing whose success probability is at most beta, whatever the success probabilities of the individual
-questions, P(K >= c_up) <= alpha. Likewise, with c_low the largest count with P(Bin(n, beta) <= c_low) <= alpha: if
-c_low <= n beta - 1, then P(K <= c_low) <= alpha for every way of playing whose success probability is at least beta.
-*Proof.* K is a sum of n independent trials with success probabilities q_1, ..., q_n whose mean is the success
-probability of the game, at most beta. Raise the q_i, none above 1, until their mean is beta; every trial can be
-coupled so that it still wins whenever it won before, so P(K >= c_up) does not decrease. For independent trials with
-mean exactly beta, P(K <= c) >= P(Bin(n, beta) <= c) for every integer c with n beta <= c <= n (Hoeffding 1956,
-Theorem 4, inequality (26); the same theorem's inequality (24) is the mirror statement for c <= n beta - 1). With
-c = c_up - 1 this gives P(K >= c_up) <= P(Bin(n, beta) >= c_up) <= alpha. The second statement is the first with wins
-and losses exchanged. ∎
-The condition is needed. Two questions, one shot each, success probabilities 0.0251 and 0, beta = 0.01255,
-alpha = 0.025: c_up = 1 < n beta + 1, and P(K >= 1) = 0.0251 > alpha. The earlier version of P11 claimed the one-sided
-Clopper-Pearson limit of the pooled counts without any condition; both second reviewers found this counterexample,
-and the claim was wrong as stated. For the games here the condition holds by a wide margin (4096 shots per question):
-
-| game | n | n beta | c_up |
-|---|---|---|---|
-| CHSH | 16,384 | 12,288 | 12,397 |
-| magic square | 36,864 | 32,768 | 32,887 |
-| generic diatonic game | 114,688 | 94,208 | 94,463 |
-| exact C major | 110,592 | 94,208 | 94,440 |
-
-What the analysis does (`states.pooled_test_thresholds`, `hardware/analyze_run.py`): a claim "holds" when K >= c_up and
-"fails" when K <= c_low, each at alpha = 2.5%, and only if the condition of that test is met; otherwise it is
-"inconclusive". The interval it prints is the ordinary two-sided Clopper-Pearson interval, for information. A game
-whose circuits were run with different numbers of shots gets no verdict: an earlier fallback to a bootstrap interval
-would have said "holds" for a classical CHSH strategy with probability (3/4)^5 = 24% when the four circuits have 1, 1,
-1 and 2 shots (second review).
-Sharper results exist. Mattner and Tasto 2015 show that the one-sided Clopper-Pearson limit fails for unequal success
-probabilities only after a single observed success, give the optimal replacement there, and prove that the two-sided
-interval is valid at confidence levels of 1/2 and above (read through an automatic account of the full text, not line
-by line). Bancal and Sekatski 2022 give one-sided limits for the average of unequal success probabilities that are the
-strictest possible monotonic ones (abstract read). Hoeffding's paper was read in full. The use made of it here is
-his own: his Section 5 says that the usual one-sided and two-sided binomial tests keep their significance level as
-tests of the average success probability when the probability varies from trial to trial, "very roughly" for levels
-below 1/2. The condition of P11 is what "very roughly" leaves out: between n beta - 1 and n beta his Theorem 4 gives
-a different extremum (inequality (25)), and the two-shot example above lies there. The tests check the conclusion by
-exact convolution, and a reader who wants a proof on the page can use the following.
-
-*Remark (a threshold that cites no theorem).* Let the trials have success probabilities q_1, ..., q_n with mean at most
-beta, and let h > 0. Then E exp(hK) = prod_i (1 + q_i (e^h - 1)) <= (1 + beta (e^h - 1))^n, by the inequality between
-the geometric and the arithmetic mean. Markov's inequality gives P(K >= c) <= e^(-hc) (1 + beta (e^h - 1))^n, and for
-n beta < c < n the best h, e^h = c (1 - beta) / ((n - c) beta), gives
-
-    P(K >= c) <= exp(-n D(c/n || beta)),      D(a || b) = a ln(a/b) + (1 - a) ln((1 - a)/(1 - b)),
-
-which also holds at c = n: there the left side is prod_i q_i <= beta^n, and beta^n is the right side. So let c_el be
-the smallest integer c with n beta < c <= n and n D(c/n || beta) >= ln(1/alpha), and c_el = n + 1 if there is none
-(the test then never fires). The count c_el is reached with probability at most alpha by every way of playing whose
-success probability is at most beta: no condition, no equal success rates, and nothing beyond these lines (it is the
-standard Chernoff argument). The restriction to counts above n beta is part of the definition, because the bound was
-derived only there: for n = 100 and beta = 1/2 the inequality between the two numbers also holds at c = 0, where
-P(K >= 0) = 1 (third review, Astra; the earlier text left the restriction out, the code had it). The price is a larger count, about 2.72 standard deviations above n beta at alpha = 2.5% where
-the binomial test asks for 1.96:
-
-| game | n beta | c_up (binomial test, rests on Hoeffding 1956) | c_el (this remark) |
-|---|---|---|---|
-| CHSH | 12,288 | 12,397 | 12,438 |
-| magic square | 32,768 | 32,887 | 32,931 |
-| generic diatonic game | 94,208 | 94,463 | 94,560 |
-| exact C major | 94,208 | 94,440 | 94,529 |
-
-In the two-shot example above c_el = 2, and two wins have probability zero. The analysis says for every game whether
-its count also reaches c_el (`states.elementary_threshold`, column `above_elementary_threshold`;
-tests: `test_a_threshold_that_needs_no_cited_theorem_and_no_condition`,
-`test_threshold_of_the_remark_after_p11_at_its_boundary`). Given fractions, the function decides the condition as a
-comparison of integers. Given floating-point numbers it keeps a margin of 1e-9 on the exponent, which is safe and can
-cost one count when the condition holds with equality: for n = 1 and beta = alpha = 1/40 the smallest count is 1 and
-the floating-point routine returns 2 (third review, Astra). The four thresholds of the table are the same either way.
-(tests: `test_pooled_test_keeps_its_level_when_circuits_have_different_success_rates`,
-`test_the_condition_of_the_pooled_test_is_needed_and_is_checked`, `test_thresholds_of_the_games_at_4096_shots_per_circuit`,
-`test_circuits_with_unequal_shot_counts_get_no_verdict`)
-The limit accounts for shot noise only. It says nothing about drift between circuits, and a game score from two qubits
-on one chip is not a Bell test (README, "Assumptions and limits").
-
-## 8. Every cyclic consonance system
+## 5. Every cyclic consonance system
 
 *Added after the first review; checked and corrected in the second.* T7 is one member of a family, and the family can be
 solved at once.

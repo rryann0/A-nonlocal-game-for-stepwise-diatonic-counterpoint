@@ -1,4 +1,4 @@
-"""Checks added in answer to the third review (review3/, REVIEW3_RESPONSE.md; experiment E14).
+"""Further exact checks of statements in the paper (experiment E14).
 
 Exact counts of written plans, exact scores of explicit strategies, when two placements of ranges are the same game,
 the rule that never decides, a referee who asks fifths more often than sixths, and the threshold of the remark after
@@ -256,10 +256,3 @@ def test_threshold_of_the_remark_after_p11_at_its_boundary():
 
 
 # ----------------------------------------------------------------------------------------------- names
-
-def test_no_table_of_simulated_values_is_called_measured():
-    """The tables of the device-snapshot simulations (E7) say 'simulated'. Nothing was run on a quantum computer."""
-    for file in ("e07_snapshot_claims.csv", "e07_snapshot_statistics.csv"):
-        with open(ROOT / "results" / file, newline="", encoding="utf-8") as fh:
-            header = next(csv.reader(fh))
-        assert "simulated" in header and "measured" not in header

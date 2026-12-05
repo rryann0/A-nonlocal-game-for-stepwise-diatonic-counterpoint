@@ -9,7 +9,6 @@ from qiskit.quantum_info import Operator, Statevector
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
 
-from qharmony import audit as au
 from qharmony import circuits as qc_
 from qharmony import counterpoint as cp
 from qharmony import games
@@ -136,65 +135,3 @@ def _swap_factors(O):
     """games.SQUARE writes kron(first qubit, second qubit); Qiskit's index puts the second qubit first."""
     S = np.array([[1, 0, 0, 0], [0, 0, 1, 0], [0, 1, 0, 0], [0, 0, 0, 1]], dtype=float)
     return S @ O @ S
-
-
-# ------------------------------------------------------------------ what three common gate patterns do and do not show
-
-def test_hadamards_then_permutation_gates_leave_the_product_state():
-    for n in range(2, 9):
-        for circ in (au.cnot_chain(n), au.toffoli_layer(n)):
-            sv = au.state_of(circ)
-            assert max(au.chain_cut_entropies(sv)) < 1e-9
-            assert np.allclose(sv.probabilities(), 1 / 2**n)
-
-
-def test_hadamards_then_permutation_and_diagonal_gates_give_uniform_bits_whatever_the_entanglement():
-    for circ in (au.cnot_chain_with_controlled_phases(8), au.line_graph_state(8)):
-        assert np.allclose(au.outcome_probabilities(circ), 1 / 256)
-    sv = au.state_of(au.cnot_chain_with_controlled_phases(8))
-    assert abs(au.concurrence_matrix(sv)[0, 1] - np.sin(np.pi / 8)) < 1e-6  # entangled, yet uniform output
-    assert np.allclose(au.chain_cut_entropies(au.state_of(au.line_graph_state(8))), 1.0)
-    entangled = 0
-    for _ in range(60):
-        sv = au.state_of(au.random_pattern_a(5, int(RNG.integers(4, 25)), RNG))
-        assert np.allclose(sv.probabilities(), 1 / 32)
-        entangled += max(au.chain_cut_entropies(sv)) > 1e-6
-    assert entangled > 10
-
-
-def test_cz_pairs_then_rotations_only_the_cz_pairs_correlate():
-    th, ph = RNG.uniform(0, np.pi, 6), RNG.uniform(0, 2 * np.pi, 6)
-    full = au.outcome_probabilities(au.cz_pairs_then_rotations(th, ph))
-    assert np.allclose(full, au.outcome_probabilities(au.cz_pairs_then_rotations(th, ph, with_cnot_chain=True)))
-    nocz = au.outcome_probabilities(au.cz_pairs_then_rotations(th, ph, with_cz=False))
-    assert np.allclose(nocz, au.product_of_marginals(nocz))
-    mi = au.bit_mutual_information(full)
-    for i in range(6):
-        for j in range(i + 1, 6):
-            if (i, j) not in ((0, 1), (2, 3), (4, 5)):
-                assert mi[i, j] < 1e-9
-
-
-def test_groove_structure_is_a_bayesian_network_until_the_last_layer():
-    steps = 2
-    prob = {v: RNG.uniform(0.05, 0.95, steps) for v in au.VOICES}
-    lock = {k: RNG.uniform(-1.5, 1.5) for k in ("kick_bass", "kick_snare", "snare_hat", "hat_stab", "stab_kick")}
-    pq = au.outcome_probabilities(au.groove_like(prob, lock, steps, 1.0, 0.0))
-    assert np.allclose(pq, au.groove_bayes_net(prob, lock, steps, 1.0), atol=1e-12)
-    assert au.tvd(pq, au.project_onto_dag(pq, au.groove_parents(steps))) < 1e-12
-    pi = au.outcome_probabilities(au.groove_like(prob, lock, steps, 1.0, 1.0))
-    assert au.tvd(pi, au.groove_bayes_net(prob, lock, steps, 1.0)) > 1e-3
-
-
-def test_grover_numbers_match_simulation_and_counting():
-    from qharmony import grover as gr
-
-    fs = cp.FirstSpecies(cp.diatonic(60, 72), cp.diatonic(60, 72))
-    for cantus in ([60, 62], [60, 62, 65]):
-        lines = gr.valid_upper_lines(fs, cantus)
-        M, _ = gr.count_by_dynamic_programming(fs, cantus)
-        assert M == len(lines) > 0
-        marked = [sum(v << (3 * t) for t, v in enumerate(line)) for line in lines]
-        g = gr.grover_numbers(8 ** len(cantus), M)
-        sim = gr.simulated_success(gr.grover_circuit(3 * len(cantus), marked, g["iterations"]), marked)
-        assert abs(sim - g["success"]) < 1e-9

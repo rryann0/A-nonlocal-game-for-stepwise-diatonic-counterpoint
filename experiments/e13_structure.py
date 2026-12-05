@@ -1,5 +1,4 @@
-"""E13. What the game is made of. Added after the second review; recomputed by both third reviewers (review3/), whose
-corrections to the wording are included below. The numbers are unchanged; E14 holds the checks made in answer to them.
+"""E13. What the game is made of.
 
 A. The odd cycle game inside the counterpoint game. With parallel octaves allowed (the octave counted as imperfect),
    the expected score of the diatonic stepwise game is an affine function of the score in the odd cycle game on seven
@@ -7,7 +6,7 @@ A. The odd cycle game inside the counterpoint game. With parallel octaves allowe
    between the games. The ban on parallel octaves adds one more term, and that term moves the optimum from the circle
    of thirds to the circle of fifths. Checked exactly on all 2^14 pairs of written plans (both sides are affine, and
    the plans span the behaviours without signalling affinely).
-B. Scope of the family theorem (PROOFS.md section 8). (1) T12(b) and the criteria hold for any real profile, not only
+B. Scope of the family theorem (PROOFS.md section 5). (1) T12(b) and the criteria hold for any real profile, not only
    for those that come from rules: random profiles against brute force. (2) A referee who weights the interval classes
    keeps the closed form exactly when the weights are balanced; for the counterpoint system that means fifths and
    sixths equally likely.

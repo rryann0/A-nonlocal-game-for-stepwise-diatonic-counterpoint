@@ -1,4 +1,4 @@
-"""Checks of the cyclic family (PROOFS.md section 8): the closed form against games rebuilt from the rule text."""
+"""Checks of the cyclic family (PROOFS.md section 5): the closed form against games rebuilt from the rule text."""
 
 import itertools
 import pathlib

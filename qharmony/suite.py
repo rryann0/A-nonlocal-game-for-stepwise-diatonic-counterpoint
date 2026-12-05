@@ -295,8 +295,7 @@ def summarize(items, dists, shots=None):
 
     def game(key, names, wins=None):
         """Success rate of a game with equally likely questions: the plain average over its circuits. With shot
-        counts that are the same for every circuit, also the pooled numbers of wins and of shots, from which
-        hardware/analyze_run.py takes an exact binomial confidence limit."""
+        counts that are the same for every circuit, also the pooled numbers of wins and of shots."""
         wins = [sc[n]["win"] for n in names] if wins is None else wins
         out[key] = float(np.mean(wins))
         if shots and len({shots[n] for n in names}) == 1:

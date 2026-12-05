@@ -14,9 +14,8 @@ Part D  the diatonic optimum: frequency 2 orders the degrees by fifths; the opti
         circle (and which cuts are optimal); a semidefinite illustration that the optimal correlations are forced
 Part E  the quarter-frequency case of C12.2 and two pairs of systems with the same Fourier sizes and different answers
 
-Added after the first independent review; checked by the second (review2/), whose points are taken up here:
-relabelled games are counted once, the rank counts ties, the three possible circles on seven degrees are counted,
-all cuts are scored, and Part E is new.
+Relabelled games are counted once, the rank counts ties, the three possible circles on seven degrees are counted,
+and all cuts are scored.
 
 Writes results/e12_checks.json, e12_family_by_size.csv, e12_seven_degrees.csv, e12_variants.csv, e12_diatonic.json,
 e12_quarter_frequency.json
