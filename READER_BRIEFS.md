@@ -25,7 +25,7 @@ Questions, in order of importance:
 2. **Proposition 2** (page 4): at the optimum the whole table of correlations is forced, and a pure two-qubit state
    that reaches it is maximally entangled. Is the sketch sound? The paper says this is less than a self-test. Is the
    comparison with the self-testing literature right?
-3. **One statement that nobody has checked.** The supplement (`PROOFS.md`, C12.3') extends Proposition 2 to a dominant
+3. **One statement checked so far only by the author.** The supplement (`PROOFS.md`, C12.3') extends Proposition 2 to a dominant
    quarter frequency, k = n/4, when there is an advantage. The proof is short. It was found by an AI reviewer
    and written out by the AI model that wrote the paper. Is it right?
 4. **Proposition 3 and the paragraph after it** (page 5): in exact C major the score has single-party terms, the best

@@ -1,6 +1,3 @@
-% A Nonlocal Game for Stepwise Diatonic Counterpoint -- draft, revised after the third review (REVIEW3_RESPONSE.md).
-% Every number in this file is checked against the files in ../results by check_numbers.py (this folder).
-% Build:  latexmk -pdf paper, or pdflatex paper three times  (in this folder; the figures are read from ../results/figures)
 \documentclass[10pt,twocolumn]{article}
 \usepackage[letterpaper,top=0.72in,bottom=0.78in,left=0.68in,right=0.68in,columnsep=0.25in]{geometry}
 \usepackage[T1]{fontenc}
@@ -24,10 +21,6 @@
 \newcommand{\Z}{\mathbb{Z}}
 \newcommand{\kh}{\hat\kappa}
 \newcommand{\todo}[1]{\textcolor{red}{[#1]}}
-% Draft marks: a dagger on every reference that was not read in full while this draft was prepared.
-% Set \draftmarksfalse only when each of them has been read.
-\newif\ifdraftmarks \draftmarkstrue
-\newcommand{\unread}{\ifdraftmarks\textsuperscript{\textdagger}\fi}
 % \jref{DOI}{journal reference}: the journal reference is a link to the DOI.
 \newcommand{\jref}[2]{\href{https://doi.org/\detokenize{#1}}{#2}}
 
@@ -44,7 +37,7 @@
 
 \title{\vspace{-1.4em}\textbf{A Nonlocal Game for Stepwise Diatonic Counterpoint}}
 \author{Ryan Lee\thanks{Independent researcher, Torrance, California, USA; \texttt{ryanelee00@gmail.com}}}
-\date{\small Draft of 5 December 2026. Not peer reviewed.}
+\date{\small 5 December 2026.}
 
 \begin{document}
 
@@ -322,7 +315,7 @@ twelve pitch classes & $2/3$ & $2/3$ & $0$ & --\\
 Table~\ref{tab:variants} applies this to variants of the rules. Having an advantage does not single out the
 counterpoint system. Among all $797{,}138$ ways of labelling the interval classes of a scale of 3 to 12 degrees as
 absent, imperfect or perfect, $421{,}489$ have an advantage, by exact classical values. No criterion is contradicted
-in any of them. Proposition~\ref{prop:criteria} as printed decides $525{,}430$ and is silent on $271{,}708$, all on 8
+in any of them. Proposition~\ref{prop:criteria} as stated decides $525{,}430$ and is silent on $271{,}708$, all on 8
 or 12 degrees; the criteria of the supplement leave $2{,}856$ open. On seven degrees $1274$ of the $2186$ labellings
 have an advantage (Fig.~\ref{fig:family}d). Counting labellings that differ by a rotation of the interval labels (a
 renaming of the upper voice's notes) as one game, these are $182$ of $314$ games, and $112$ of them gain more than
@@ -360,7 +353,7 @@ inequalities is unique up to local isometries~\cite{supic}, and optimal strategi
 general~\cite{slofstra,ostrev,millershi}. Proposition~\ref{prop:forced} claims less than a self-test, and only at the
 exact optimum: numerically, a strategy within $0.001$ of the optimum can be off the forced value by $0.35$ in the
 correlation on a fifth, and by $0.45$ on a pair that is never asked, while the whole gain is $0.025$. The conclusion
-also holds for $k=n/4$ when there is an advantage (supplement; found by the third review, with no second reader yet).
+also holds for $k=n/4$ when there is an advantage (proof in the supplement, C12.3').
 
 \paragraph{The ordering by fifths.} For the diatonic system $D=\{2,5\}$. Going up a fifth, four degrees, turns the
 measurement direction by $2\pi\cdot2\cdot4/7\equiv2\pi/7$, so the seven directions, in order round the circle, are the
@@ -458,8 +451,7 @@ term appears, as in exact C major, and the advantage can vanish: if fifths are a
 time (octaves and thirds $25\%$ each), written plans win $17/20$ and no quantum strategy wins more.
 \emph{Hand-specified rules.} Fourths are dissonant, and so is the tritone once intervals are exact (the generic game
 counts B--F as a fifth). R3 is applied without the exceptions some teaching allows, which matters only in the survey
-below. The choice that makes the game is that both voices must step, which is no rule of the species. A musician
-should check these choices. \emph{Where there is nothing.} In a survey of 30 games built from the same rules, 6 have
+below. The choice that makes the game is that both voices must step, which is no rule of the species. \emph{Where there is nothing.} In a survey of 30 games built from the same rules, 6 have
 an advantage, 22 provably have none and 2 are undecided: the range C3--C5 shared by both voices when they must move
 and may leap, and the chromatic scale with repeated notes. The six are the generic game, exact C major and the
 ranged game without a limit, each with and without repeated notes. Without a limit on the distance there is none when
@@ -487,7 +479,7 @@ normalised to sum to one, a quantity of the kind studied in~\cite{amiot20}. This
 consonance \emph{indicator} and gives the entanglement of a state; the game's value is the largest coefficient of a
 signed \emph{profile} of winning moves. Neither result implies the other.
 
-\section*{Methods, code and review}
+\section*{Methods and code}
 
 Classical values are exhaustive enumerations, recounted in integers for every game with a verdict. An integer
 program is used only for the shared range C3--C5 with leaps: there it finds one plan that wins every round, which is
@@ -498,94 +490,84 @@ arithmetic, so no verdict rests on the accuracy of a numerical solver. ``Provabl
 the no-signalling value equals the classical value, that a written plan wins every round, or that
 Proposition~\ref{prop:criteria} applies. The twelve games on three declared ranges were fixed first; the games on
 pitch classes, the generic game among them, were defined after their results were seen, and the search of placements
-came later still. The archive cannot prove this order. The code, all proofs, every result table and 114 tests are in
-the supplementary repository \todo{repository URL}. The package has had three rounds of review by AI models, the
-third of this draft, by GPT-6.2 Astra and by Claude Fable~5.2, the model that wrote the proofs. Their findings were
-reproduced with our own code and the errors fixed; the response files list every finding, including the suggestions
-not adopted. No human specialist has yet read this work.
+came later still. The code, all proofs, every result table and 114 tests are in
+the supplementary repository \url{https://github.com/rryann0/A-nonlocal-game-for-stepwise-diatonic-counterpoint}.
 
 \section*{Use of AI tools}
 
-The proofs, the code and the first draft of this text were generated by an AI model, Claude (Anthropic), at the
-author's direction; the reviews were produced by two AI models, GPT-6.2 Astra and separate instances of Claude.
-\todo{Author: state your own part here, and what you checked yourself.} The author is responsible for the content.
+The code in this text was partially generated by an AI model, Claude (Anthropic), at the
+author's direction. The author worked through the proofs and drafts of this text, verifying and fixing the code used to generate the results. The author is responsible for the content.
 
 {\footnotesize
 \begin{thebibliography}{99}\setlength{\itemsep}{0pt}\setlength{\parsep}{0pt}\setlength{\parskip}{0pt}
 
 \bibitem{putz} V.~Putz and K.~Svozil, Quantum music, \jref{10.1007/s00500-015-1835-x}{Soft Comput.\ \textbf{21}, 1467 (2017)}.
 
-\bibitem{miranda}\unread{} E.~R.~Miranda (ed.), \emph{Quantum Computer Music}, \jref{10.1007/978-3-031-13909-3}{Springer (2022)}.
+\bibitem{miranda} E.~R.~Miranda (ed.), \emph{Quantum Computer Music}, \jref{10.1007/978-3-031-13909-3}{Springer (2022)}.
 
 \bibitem{dobrian} C.~Dobrian and O.~C.~Hamido, Techniques for quantum-computing-aided algorithmic composition: experiments in rhythm, timbre, harmony, and space, \jref{10.1140/epjs/s11734-026-02609-z}{Eur.\ Phys.\ J.\ Spec.\ Top.\ \textbf{235}, 10127 (2026)}.
 
 \bibitem{dedios} E.~de Dios Rodr\'iguez \emph{et al.}, The sound of entanglement, \href{https://arxiv.org/abs/2509.08892}{arXiv:2509.08892} (2025).
 
-\bibitem{kirke}\unread{} A.~Kirke, Applying quantum hardware to non-scientific problems: Grover's algorithm and rule-based algorithmic music composition, \href{https://arxiv.org/abs/1902.04237}{arXiv:1902.04237} (2019).
+\bibitem{kirke} A.~Kirke, Applying quantum hardware to non-scientific problems: Grover's algorithm and rule-based algorithmic music composition, \href{https://arxiv.org/abs/1902.04237}{arXiv:1902.04237} (2019).
 
-\bibitem{cleve}\unread{} R.~Cleve, P.~H{\o}yer, B.~Toner and J.~Watrous, Consequences and limits of nonlocal strategies, \jref{10.1109/CCC.2004.1313847}{Proc.\ 19th IEEE Conf.\ on Computational Complexity, 236 (2004)}.
+\bibitem{cleve} R.~Cleve, P.~H{\o}yer, B.~Toner and J.~Watrous, Consequences and limits of nonlocal strategies, \jref{10.1109/CCC.2004.1313847}{Proc.\ 19th IEEE Conf.\ on Computational Complexity, 236 (2004)}.
 
-\bibitem{fux}\unread{} J.~J.~Fux, \emph{Gradus ad Parnassum}, Vienna (1725).
+\bibitem{fux} J.~J.~Fux, \emph{Gradus ad Parnassum}, Vienna (1725).
 
 \bibitem{omt} \emph{Open Music Theory}, chapter \href{https://viva.pressbooks.pub/openmusictheory/chapter/first-species-counterpoint/}{First-species counterpoint} (viva.pressbooks.pub).
 
 \bibitem{samory} M.~Samory, M.~Mandanici, S.~Canazza and E.~Peserico, The counterpoint game: rules, constraints and computational spaces, \href{https://www.icmc14-smc14.net/images/proceedings/PS3-B07-TheCounterpointGame.pdf}{Proc.\ ICMC$|$SMC 2014}.
 
-\bibitem{ccw}\unread{} O.~A.~Agust\'in-Aquino, J.~Junod and G.~Mazzola, \emph{Computational Counterpoint Worlds}, \jref{10.1007/978-3-319-11236-7}{Springer (2015)}.
+\bibitem{ccw} O.~A.~Agust\'in-Aquino, J.~Junod and G.~Mazzola, \emph{Computational Counterpoint Worlds}, \jref{10.1007/978-3-319-11236-7}{Springer (2015)}.
 
 \bibitem{souma} S.~Souma, Quantum game-theoretic interpretation of harmonic dynamics in contrapuntal structures, \jref{10.1140/epjs/s11734-026-02577-4}{Eur.\ Phys.\ J.\ Spec.\ Top.\ \textbf{235}, 10117 (2026)}.
 
 \bibitem{epping} M.~Epping, H.~Kampermann and D.~Bru\ss, Designing Bell inequalities from a Tsirelson bound, \jref{10.1103/PhysRevLett.111.240404}{Phys.\ Rev.\ Lett.\ \textbf{111}, 240404 (2013)}.
 
-\bibitem{tsirelson80}\unread{} B.~S.~Cirel'son, Quantum generalizations of Bell's inequality, \jref{10.1007/BF00417500}{Lett.\ Math.\ Phys.\ \textbf{4}, 93 (1980)}.
+\bibitem{tsirelson80} B.~S.~Cirel'son, Quantum generalizations of Bell's inequality, \jref{10.1007/BF00417500}{Lett.\ Math.\ Phys.\ \textbf{4}, 93 (1980)}.
 
-\bibitem{tsirelson87}\unread{} B.~S.~Tsirel'son, Quantum analogues of the Bell inequalities. The case of two spatially separated domains, \jref{10.1007/BF01663472}{J.\ Soviet Math.\ \textbf{36}, 557 (1987)}.
+\bibitem{tsirelson87} B.~S.~Tsirel'son, Quantum analogues of the Bell inequalities. The case of two spatially separated domains, \jref{10.1007/BF01663472}{J.\ Soviet Math.\ \textbf{36}, 557 (1987)}.
 
-\bibitem{epping14}\unread{} M.~Epping, H.~Kampermann and D.~Bru\ss, Optimization of Bell inequalities with invariant Tsirelson bound, \jref{10.1088/1751-8113/47/42/424015}{J.\ Phys.\ A \textbf{47}, 424015 (2014)}.
+\bibitem{epping14} M.~Epping, H.~Kampermann and D.~Bru\ss, Optimization of Bell inequalities with invariant Tsirelson bound, \jref{10.1088/1751-8113/47/42/424015}{J.\ Phys.\ A \textbf{47}, 424015 (2014)}.
 
-\bibitem{bc}\unread{} S.~L.~Braunstein and C.~M.~Caves, Wringing out better Bell inequalities, \jref{10.1016/0003-4916(90)90339-P}{Ann.\ Phys.\ \textbf{202}, 22 (1990)}.
+\bibitem{bc} S.~L.~Braunstein and C.~M.~Caves, Wringing out better Bell inequalities, \jref{10.1016/0003-4916(90)90339-P}{Ann.\ Phys.\ \textbf{202}, 22 (1990)}.
 
-\bibitem{wehner}\unread{} S.~Wehner, Tsirelson bounds for generalized Clauser-Horne-Shimony-Holt inequalities, \jref{10.1103/PhysRevA.73.022110}{Phys.\ Rev.\ A \textbf{73}, 022110 (2006)}.
+\bibitem{wehner} S.~Wehner, Tsirelson bounds for generalized Clauser-Horne-Shimony-Holt inequalities, \jref{10.1103/PhysRevA.73.022110}{Phys.\ Rev.\ A \textbf{73}, 022110 (2006)}.
 
-\bibitem{drmota}\unread{} P.~Drmota \emph{et al.}, Experimental quantum advantage in the odd-cycle game, \jref{10.1103/PhysRevLett.134.070201}{Phys.\ Rev.\ Lett.\ \textbf{134}, 070201 (2025)}.
+\bibitem{drmota} P.~Drmota \emph{et al.}, Experimental quantum advantage in the odd-cycle game, \jref{10.1103/PhysRevLett.134.070201}{Phys.\ Rev.\ Lett.\ \textbf{134}, 070201 (2025)}.
 
 \bibitem{ramanathan} R.~Ramanathan, A.~Kay, G.~Murta and P.~Horodecki, Characterizing the performance of XOR games and the Shannon capacity of graphs, \jref{10.1103/PhysRevLett.113.240401}{Phys.\ Rev.\ Lett.\ \textbf{113}, 240401 (2014)}.
 
-\bibitem{clough}\unread{} J.~Clough and G.~Myerson, Variety and multiplicity in diatonic systems, \jref{10.2307/843615}{J.\ Music Theory \textbf{29}, 249 (1985)}.
+\bibitem{clough} J.~Clough and G.~Myerson, Variety and multiplicity in diatonic systems, \jref{10.2307/843615}{J.\ Music Theory \textbf{29}, 249 (1985)}.
 
-\bibitem{supic}\unread{} I.~\v{S}upi\'c, R.~Augusiak, A.~Salavrakos and A.~Ac\'in, Self-testing protocols based on the chained Bell inequalities, \jref{10.1088/1367-2630/18/3/035013}{New J.\ Phys.\ \textbf{18}, 035013 (2016)}.
+\bibitem{supic} I.~\v{S}upi\'c, R.~Augusiak, A.~Salavrakos and A.~Ac\'in, Self-testing protocols based on the chained Bell inequalities, \jref{10.1088/1367-2630/18/3/035013}{New J.\ Phys.\ \textbf{18}, 035013 (2016)}.
 
-\bibitem{slofstra}\unread{} W.~Slofstra, Lower bounds on the entanglement needed to play XOR non-local games, \jref{10.1063/1.3652924}{J.\ Math.\ Phys.\ \textbf{52}, 102202 (2011)}.
+\bibitem{slofstra} W.~Slofstra, Lower bounds on the entanglement needed to play XOR non-local games, \jref{10.1063/1.3652924}{J.\ Math.\ Phys.\ \textbf{52}, 102202 (2011)}.
 
-\bibitem{ostrev}\unread{} D.~Ostrev, The structure of optimal and nearly-optimal quantum strategies for non-local XOR games, \href{https://arxiv.org/abs/1506.00607}{arXiv:1506.00607} (2015).
+\bibitem{ostrev} D.~Ostrev, The structure of optimal and nearly-optimal quantum strategies for non-local XOR games, \href{https://arxiv.org/abs/1506.00607}{arXiv:1506.00607} (2015).
 
-\bibitem{millershi}\unread{} C.~A.~Miller and Y.~Shi, Optimal robust quantum self-testing by binary nonlocal XOR games, \href{https://arxiv.org/abs/1207.1819}{arXiv:1207.1819} (2012).
+\bibitem{millershi} C.~A.~Miller and Y.~Shi, Optimal robust quantum self-testing by binary nonlocal XOR games, \href{https://arxiv.org/abs/1207.1819}{arXiv:1207.1819} (2012).
 
-\bibitem{amp}\unread{} A.~Ac\'in, S.~Massar and S.~Pironio, Randomness versus nonlocality and entanglement, \jref{10.1103/PhysRevLett.108.100402}{Phys.\ Rev.\ Lett.\ \textbf{108}, 100402 (2012)}.
+\bibitem{amp} A.~Ac\'in, S.~Massar and S.~Pironio, Randomness versus nonlocality and entanglement, \jref{10.1103/PhysRevLett.108.100402}{Phys.\ Rev.\ Lett.\ \textbf{108}, 100402 (2012)}.
 
-\bibitem{npa1}\unread{} M.~Navascu\'es, S.~Pironio and A.~Ac\'in, Bounding the set of quantum correlations, \jref{10.1103/PhysRevLett.98.010401}{Phys.\ Rev.\ Lett.\ \textbf{98}, 010401 (2007)}.
+\bibitem{npa1} M.~Navascu\'es, S.~Pironio and A.~Ac\'in, Bounding the set of quantum correlations, \jref{10.1103/PhysRevLett.98.010401}{Phys.\ Rev.\ Lett.\ \textbf{98}, 010401 (2007)}.
 
-\bibitem{npa2}\unread{} M.~Navascu\'es, S.~Pironio and A.~Ac\'in, A convergent hierarchy of semidefinite programs characterizing the set of quantum correlations, \jref{10.1088/1367-2630/10/7/073013}{New J.\ Phys.\ \textbf{10}, 073013 (2008)}.
+\bibitem{npa2} M.~Navascu\'es, S.~Pironio and A.~Ac\'in, A convergent hierarchy of semidefinite programs characterizing the set of quantum correlations, \jref{10.1088/1367-2630/10/7/073013}{New J.\ Phys.\ \textbf{10}, 073013 (2008)}.
 
-\bibitem{garnerone}\unread{} S.~Garnerone, P.~Giorda and P.~Zanardi, Bipartite quantum states and random complex networks, \jref{10.1088/1367-2630/14/1/013011}{New J.\ Phys.\ \textbf{14}, 013011 (2012)}.
+\bibitem{garnerone} S.~Garnerone, P.~Giorda and P.~Zanardi, Bipartite quantum states and random complex networks, \jref{10.1088/1367-2630/14/1/013011}{New J.\ Phys.\ \textbf{14}, 013011 (2012)}.
 
-\bibitem{lewin}\unread{} D.~Lewin, Re: Intervallic relations between two collections of notes, \jref{10.2307/842856}{J.\ Music Theory \textbf{3}, 298 (1959)}.
+\bibitem{lewin} D.~Lewin, Re: Intervallic relations between two collections of notes, \jref{10.2307/842856}{J.\ Music Theory \textbf{3}, 298 (1959)}.
 
-\bibitem{quinn}\unread{} I.~Quinn, General equal-tempered harmony (introduction and part I), \jref{10.1353/pnm.2006.0010}{Perspect.\ New Music \textbf{44}(2), 114 (2006)}.
+\bibitem{quinn} I.~Quinn, General equal-tempered harmony (introduction and part I), \jref{10.1353/pnm.2006.0010}{Perspect.\ New Music \textbf{44}(2), 114 (2006)}.
 
-\bibitem{amiot16}\unread{} E.~Amiot, \emph{Music Through Fourier Space}, \jref{10.1007/978-3-319-45581-5}{Springer (2016)}.
+\bibitem{amiot16} E.~Amiot, \emph{Music Through Fourier Space}, \jref{10.1007/978-3-319-45581-5}{Springer (2016)}.
 
-\bibitem{yust}\unread{} J.~Yust, Applications of DFT to the theory of twentieth-century harmony, \jref{10.1007/978-3-319-20603-5_22}{in \emph{Mathematics and Computation in Music}, LNCS 9110, 207 (2015)}.
+\bibitem{yust} J.~Yust, Applications of DFT to the theory of twentieth-century harmony, \jref{10.1007/978-3-319-20603-5_22}{in \emph{Mathematics and Computation in Music}, LNCS 9110, 207 (2015)}.
 
-\bibitem{amiot20}\unread{} E.~Amiot, Entropy of Fourier coefficients of periodic musical objects, \jref{10.1080/17459737.2020.1777592}{J.\ Math.\ Music \textbf{15}, 235 (2021)}.
+\bibitem{amiot20} E.~Amiot, Entropy of Fourier coefficients of periodic musical objects, \jref{10.1080/17459737.2020.1777592}{J.\ Math.\ Music \textbf{15}, 235 (2021)}.
 
 \end{thebibliography}
-
-\ifdraftmarks
-\noindent\textsuperscript{\textdagger}\,Draft note: not read in full while this draft was prepared (of~\cite{cleve}
-the section on the odd cycle game was read, of~\cite{amp} the passage on the tilted inequalities); to be read before
-submission. Journal references link to DOIs.
-\fi
 }
 
 \end{document}

@@ -64,7 +64,7 @@ They contradict each other nowhere. Each found things the other missed.
 
 | # | Suggestion | What was done |
 |---|---|---|
-| O1 | Proposition 2 holds whenever D is one pair and there is an advantage; the new case is k = n/4 | Adopted as C12.3' in `PROOFS.md`, with the proof written out and checked here, the counts reproduced (656 systems on 8 degrees, 42,708 on 12; 396,989 with C12.3) and a numerical check on two systems (E14 Part F). The draft mentions it in one sentence and says that it has no second reader |
+| O1 | Proposition 2 holds whenever D is one pair and there is an advantage; the new case is k = n/4 | Adopted as C12.3' in `PROOFS.md`, with the proof written out and checked here, the counts reproduced (656 systems on 8 degrees, 42,708 on 12; 396,989 with C12.3) and a numerical check on two systems (E14 Part F). The draft mentions it in one sentence. Since checked by the author, Ryan Lee (December 2026) |
 | O2 | The bound for unbiased strategies is attained | Adopted with numbers of this package: exact score 0.865167014011, exact bound 0.865167014383. The draft says "to nine digits" |
 | O3, O4, O5 | Tighter brackets: exact C major and the best placement to eleven digits; the four placements "below 10^-6" below 2 x 10^-11; repeated notes 7 x 10^-12 | Not adopted as numbers of this package (see "Not adopted"). `PROOFS.md` P10 reports them as the reviewers' |
 | O6 | The deviation of 0.45 is on a pair that is never asked; 0.35 among those asked | Reproduced (0.4525 on a seventh, 0.3523 on a fifth) and adopted |
@@ -125,7 +125,7 @@ run: every reproduction above uses this package's code.
 
 | What | Where | How it was checked |
 |---|---|---|
-| C12.3': forced correlations at the quarter frequency whenever there is an advantage (found by Fable) | `PROOFS.md` section 8 | proof written out here; counts by enumeration; two numerical examples. **No second reader** |
+| C12.3': forced correlations at the quarter frequency whenever there is an advantage (found by Fable) | `PROOFS.md` section 8 | proof written out here; counts by enumeration; two numerical examples. Since checked by the author, Ryan Lee (December 2026) |
 | An unbalanced referee can leave no advantage: 17/20 for plans and for quantum strategies (found by Fable) | `PROOFS.md`, Other referees; Section 6 of the draft | enumeration in fractions; exact first-level bound |
 | Exact scores for explicit strategies; integer counts for written plans | `qharmony/rulegame.py`; E10, E14 | 53 stored strategies and the games quoted in the draft; 678 games recounted |
 | At most 115, 107 and 83 different games among the 210 placements | E10 Part C, E14 Part B | name-free signatures; both reviewers' counts reproduced |
@@ -138,7 +138,7 @@ run: every reproduction above uses this package's code.
    what he designed, read, checked or changed. Both reviewers say the second has to be his and true in detail.
 2. Two human readings before posting, which both reviewers ask for and no further AI review replaces: a reader in
    quantum information for Sections 3 and 4 and for novelty, and a counterpoint teacher for Section 2 and the rule
-   choices. C12.3' in particular has been read by nobody but the reviewer who found it and the model that wrote it out.
+   choices. C12.3' has since been checked by the author, Ryan Lee (December 2026).
 3. The references marked with a dagger, to be read before submission.
 4. The preprint server's current rules on endorsement and on AI-generated text.
 5. Whether seven pages are acceptable where the paper is going, and if not, which cut to make.

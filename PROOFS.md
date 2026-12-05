@@ -21,7 +21,7 @@ family of such games from a known bound. It was added after the first review and
 independent reviewers, review2/), whose corrections are included: REVIEW2_RESPONSE.md lists them. The third review
 (two reviewers again, review3/) read the draft of the paper against this file and recomputed what had been added after
 the second: T9', C12.5, the two remarks on scope and the remark after P11. Its corrections are included
-(REVIEW3_RESPONSE.md). One statement that it found, C12.3', has had no second reader. All three rounds of review
+(REVIEW3_RESPONSE.md). One statement that it found, C12.3', has since been checked by the author, Ryan Lee (December 2026). All three rounds of review
 were done by AI models; no human specialist has read this file.
 
 ## 1. Rule states
@@ -643,7 +643,7 @@ quantum strategies for non-local XOR games"; the journal article that grew out o
 review, Astra).
 
 **C12.3' (the quarter frequency).** *Found by the third review (Fable). The proof below was written out and checked
-here; nobody else has read it.* Suppose 4 divides n, D = {n/4, 3n/4}, and there is an advantage, that is (C12.2 (iv))
+here, and has since been checked by the author, Ryan Lee (December 2026).* Suppose 4 divides n, D = {n/4, 3n/4}, and there is an advantage, that is (C12.2 (iv))
 kappa^(n/4) is neither real nor purely imaginary. Then the conclusions of C12.3 hold with k = n/4: every optimal
 entangled strategy has E(l, u) = cos(pi (u - l)/2 - arg kappa^(n/4)) for all pairs of degrees, and a pure two-qubit
 state that reaches the optimum is maximally entangled. Together with C12.3: whenever D is a single pair {k, n - k}
