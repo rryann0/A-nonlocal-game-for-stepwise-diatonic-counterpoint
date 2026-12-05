@@ -1,0 +1,464 @@
+{
+  "A_rule_on_similar_motion": {
+    "cyclic_systems_3_to_8_degrees": 9822,
+    "cyclic_systems_in_which_it_changes_a_move": 0,
+    "ranged_games": 630,
+    "ranged_games_in_which_it_changes_a_move": 0,
+    "pitch_class_circles": {
+      "diatonic, generic intervals": {
+        "verticals": 28,
+        "moves that R3 forbids and R1, R2 allow": 0
+      },
+      "major (every diatonic mode)": {
+        "verticals": 27,
+        "moves that R3 forbids and R1, R2 allow": 0
+      },
+      "melodic minor": {
+        "verticals": 27,
+        "moves that R3 forbids and R1, R2 allow": 2
+      },
+      "harmonic minor": {
+        "verticals": 29,
+        "moves that R3 forbids and R1, R2 allow": 1
+      },
+      "harmonic major": {
+        "verticals": 29,
+        "moves that R3 forbids and R1, R2 allow": 1
+      },
+      "pentatonic": {
+        "verticals": 15,
+        "moves that R3 forbids and R1, R2 allow": 2
+      },
+      "whole tone": {
+        "verticals": 18,
+        "moves that R3 forbids and R1, R2 allow": 0
+      },
+      "octatonic": {
+        "verticals": 36,
+        "moves that R3 forbids and R1, R2 allow": 8
+      },
+      "chromatic": {
+        "verticals": 72,
+        "moves that R3 forbids and R1, R2 allow": 0
+      }
+    }
+  },
+  "B_different_games": {
+    "none": {
+      "placements": 210,
+      "mirror classes": 120,
+      "first reviewer's identification (same distances in semitones, same winning directions, or mirror images)": 116,
+      "second reviewer's identification (literal tables of the mirror representatives)": 119,
+      "different games at most (ordered signature)": 115,
+      "signatures shared by several mirror classes": 5,
+      "verdicts of the shared signatures": [
+        "no"
+      ],
+      "signatures with an advantage": 14,
+      "placements with an advantage": 25,
+      "pairs (verticals, classical wins) among the signatures with an advantage": 9
+    },
+    "perfect twelfth": {
+      "placements": 210,
+      "mirror classes": 120,
+      "first reviewer's identification (same distances in semitones, same winning directions, or mirror images)": 108,
+      "second reviewer's identification (literal tables of the mirror representatives)": 119,
+      "different games at most (ordered signature)": 107,
+      "signatures shared by several mirror classes": 13,
+      "verdicts of the shared signatures": [
+        "no"
+      ],
+      "signatures with an advantage": 7,
+      "placements with an advantage": 12,
+      "pairs (verticals, classical wins) among the signatures with an advantage": 7
+    },
+    "major tenth": {
+      "placements": 210,
+      "mirror classes": 120,
+      "first reviewer's identification (same distances in semitones, same winning directions, or mirror images)": 99,
+      "second reviewer's identification (literal tables of the mirror representatives)": 95,
+      "different games at most (ordered signature)": 83,
+      "signatures shared by several mirror classes": 17,
+      "verdicts of the shared signatures": [
+        "no"
+      ],
+      "signatures with an advantage": 10,
+      "placements with an advantage": 18,
+      "pairs (verticals, classical wins) among the signatures with an advantage": 10
+    }
+  },
+  "C_exactness": {
+    "search_games_recounted": 630,
+    "search_recount_differences": 0,
+    "survey_games_recounted": 48,
+    "survey_recount_differences": 0,
+    "classical_value_from_an_integer_program": [
+      {
+        "game": "shared two octaves C3-C5 | base (repeats allowed, steps and leaps)",
+        "limit": "none",
+        "verticals": 55,
+        "the plan found wins": 55,
+        "verdict reported": "no",
+        "what proves the verdict": "the plan itself: it wins every vertical, so there is no advantage"
+      },
+      {
+        "game": "shared two octaves C3-C5 | base (repeats allowed, steps and leaps)",
+        "limit": "perfect twelfth",
+        "verticals": 51,
+        "the plan found wins": 50,
+        "verdict reported": "undecided",
+        "what proves the verdict": "nothing: that no written plan does better is the solver's word, and the game is reported as undecided"
+      },
+      {
+        "game": "shared two octaves C3-C5 | base (repeats allowed, steps and leaps)",
+        "limit": "major tenth",
+        "verticals": 47,
+        "the plan found wins": 46,
+        "verdict reported": "undecided",
+        "what proves the verdict": "nothing: that no written plan does better is the solver's word, and the game is reported as undecided"
+      },
+      {
+        "game": "shared two octaves C3-C5 | strict (both voices must move)",
+        "limit": "none",
+        "verticals": 55,
+        "the plan found wins": 53,
+        "verdict reported": "undecided",
+        "what proves the verdict": "nothing: that no written plan does better is the solver's word, and the game is reported as undecided"
+      },
+      {
+        "game": "shared two octaves C3-C5 | strict (both voices must move)",
+        "limit": "perfect twelfth",
+        "verticals": 51,
+        "the plan found wins": 49,
+        "verdict reported": "undecided",
+        "what proves the verdict": "nothing: that no written plan does better is the solver's word, and the game is reported as undecided"
+      },
+      {
+        "game": "shared two octaves C3-C5 | strict (both voices must move)",
+        "limit": "major tenth",
+        "verticals": 47,
+        "the plan found wins": 45,
+        "verdict reported": "undecided",
+        "what proves the verdict": "nothing: that no written plan does better is the solver's word, and the game is reported as undecided"
+      }
+    ],
+    "stored_strategies_with_an_exact_score": 53,
+    "smallest_exact_gain": 3.5804612462416243e-06,
+    "leaders": {
+      "none": {
+        "leader": "E3-E4 / C4-C5",
+        "classical": "24/32",
+        "exact_gain_at_least_percentage_points": 1.7595772609382863,
+        "upper_bound_on_every_other_mirror_class_percentage_points": 1.7241379310344827,
+        "upper_bound_exact": "1/58",
+        "margin_percentage_points": 0.03543932990380355,
+        "leads_exactly": true
+      },
+      "perfect twelfth": {
+        "leader": "E3-E4 / C4-C5",
+        "classical": "24/31",
+        "exact_gain_at_least_percentage_points": 1.8163378177427472,
+        "upper_bound_on_every_other_mirror_class_percentage_points": 1.7241379310344827,
+        "upper_bound_exact": "1/58",
+        "margin_percentage_points": 0.0921998867082644,
+        "leads_exactly": true
+      },
+      "major tenth": {
+        "leader": "E3-G4 / A3-C5",
+        "classical": "28/35",
+        "exact_gain_at_least_percentage_points": 1.3547058466814694,
+        "upper_bound_on_every_other_mirror_class_percentage_points": 1.3513513513513513,
+        "upper_bound_exact": "1/74",
+        "margin_percentage_points": 0.0033544953301181783,
+        "leads_exactly": true
+      }
+    },
+    "quoted_ranged_games": {
+      "declared placement C3-C4 / C4-C5, no limit": {
+        "classical": "26/35",
+        "stored_score": 0.7462241096794208,
+        "exact_score_of_a_rational_neighbour": 0.7462241096586043,
+        "exact_gain_percentage_points": 0.33669668014614196
+      },
+      "E3-E4 / C4-C5 under a twelfth": {
+        "classical": "24/31",
+        "stored_score": 0.7923569489440193,
+        "exact_score_of_a_rational_neighbour": 0.7923569489216595,
+        "exact_gain_percentage_points": 1.8163400534562804
+      }
+    }
+  },
+  "D_exact_c_major": {
+    "generic_game_exact_score_of_the_rational_strategy": 0.846349523379045,
+    "generic_game_closed_form": 0.8463495234048444,
+    "best_strategy_exact_score_of_a_rational_neighbour": 0.8654815264370854,
+    "certified_upper_bound_all_quantum_strategies": 0.8654815969247514,
+    "unbiased_strategy_exact_score_of_a_rational_neighbour": 0.865167014010563,
+    "unbiased_upper_bound_ten_digits": 0.8651670143833333,
+    "unbiased_upper_bound_ten_digits_exact": "51910020863/60000000000",
+    "width_of_the_unbiased_bracket": 3.727703986277503e-10,
+    "probability_of_going_up_lower_voice": {
+      "C": 0.49758547567594125,
+      "D": 0.532836242549494,
+      "E": 0.4941273627914224,
+      "F": 0.47697057023017864,
+      "G": 0.5189777829294127,
+      "A": 0.5148619707547046,
+      "B": 0.47901726843032105
+    },
+    "probability_of_going_up_upper_voice": {
+      "C": 0.5058726061630552,
+      "D": 0.467163756834552,
+      "E": 0.502414545731493,
+      "F": 0.5209827072951728,
+      "G": 0.48513800110686695,
+      "A": 0.48102223458964627,
+      "B": 0.5230294450738029
+    },
+    "largest_bias_percentage_points": 3.2836243165447976,
+    "collected_from_the_single_voice_terms": 0.0006877105335055554,
+    "no_signalling_wins_at_most": {
+      "exact C major": "24/27",
+      "E3-E4 / C4-C5 under a twelfth": "25/31"
+    },
+    "the_six_games_of_the_survey_with_an_advantage": {
+      "diatonic, generic intervals": {
+        "classical": "23/28",
+        "exact_score_of_a_rational_strategy": 0.846349523379045
+      },
+      "diatonic, generic intervals, repeats allowed": {
+        "classical": "23/28",
+        "exact_score_of_a_rational_strategy": 0.846349523379045
+      },
+      "exact C major": {
+        "classical": "23/27",
+        "exact_score_of_a_rational_strategy": 0.8654815264370854
+      },
+      "exact C major, repeats allowed": {
+        "classical": "23/27",
+        "exact_score_of_a_rational_strategy": 0.8654815264370854
+      },
+      "ranges C3-C4 / C4-C5, no limit": {
+        "classical": "26/35",
+        "exact_score_of_a_rational_strategy": 0.7462241096586043
+      },
+      "ranges C3-C4 / C4-C5, no limit, repeats allowed": {
+        "classical": "26/35",
+        "exact_score_of_a_rational_strategy": 0.7462241096586043
+      }
+    }
+  },
+  "E_unbalanced_referee": {
+    "probabilities_octave_third_fifth_sixth": [
+      "1/4",
+      "1/4",
+      "7/20",
+      "3/20"
+    ],
+    "B": "1/5",
+    "c0": "23/40",
+    "best_written_plan": "17/20",
+    "multipliers": [
+      28,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9
+    ],
+    "multipliers_exactly_feasible": true,
+    "upper_bound_for_every_quantum_strategy": "17/20",
+    "closed_form_of_the_balanced_case_wrongly_applied": 0.7946206187527329
+  },
+  "F_forced_correlations": {
+    "within_0.001_of_the_optimum": {
+      "largest_deviation": 0.4525,
+      "largest_deviation_on_an_asked_interval": 0.3523,
+      "by_interval": [
+        {
+          "upper note above the lower": "octave",
+          "asked by the referee": "yes",
+          "forced correlation": -0.995162,
+          "largest deviation within 0.001 of the optimum (solver value)": 0.0731
+        },
+        {
+          "upper note above the lower": "second",
+          "asked by the referee": "no",
+          "forced correlation": 0.125662,
+          "largest deviation within 0.001 of the optimum (solver value)": 0.4474
+        },
+        {
+          "upper note above the lower": "third",
+          "asked by the referee": "yes",
+          "forced correlation": 0.939238,
+          "largest deviation within 0.001 of the optimum (solver value)": 0.2341
+        },
+        {
+          "upper note above the lower": "fourth",
+          "asked by the referee": "no",
+          "forced correlation": -0.543662,
+          "largest deviation within 0.001 of the optimum (solver value)": 0.4152
+        },
+        {
+          "upper note above the lower": "fifth",
+          "asked by the referee": "yes",
+          "forced correlation": -0.697285,
+          "largest deviation within 0.001 of the optimum (solver value)": 0.3523
+        },
+        {
+          "upper note above the lower": "sixth",
+          "asked by the referee": "yes",
+          "forced correlation": 0.853983,
+          "largest deviation within 0.001 of the optimum (solver value)": 0.2661
+        },
+        {
+          "upper note above the lower": "seventh",
+          "asked by the referee": "no",
+          "forced correlation": 0.317227,
+          "largest deviation within 0.001 of the optimum (solver value)": 0.4525
+        }
+      ]
+    },
+    "quarter_frequency": {
+      "8": {
+        "systems whose only dominant pair is the quarter frequency": 976,
+        "on an axis (no advantage, C12.2 (iv))": 320,
+        "off the axes (an advantage; correlations forced by C12.3')": 656
+      },
+      "12": {
+        "systems whose only dominant pair is the quarter frequency": 53904,
+        "on an axis (no advantage, C12.2 (iv))": 11196,
+        "off the axes (an advantage; correlations forced by C12.3')": 42708
+      }
+    },
+    "systems_added_by_C12_3_prime": 43364,
+    "systems_under_C12_3": 353625,
+    "systems_with_forced_correlations_in_all": 396989,
+    "examples_at_the_quarter_frequency": {
+      "largest gain of the census (8 degrees)": {
+        "consonant": [
+          0,
+          1,
+          2,
+          4,
+          5
+        ],
+        "perfect": [
+          2
+        ],
+        "quarter_coefficient": [
+          1.0,
+          1.0
+        ],
+        "largest_distance_from_the_forced_values_at_the_optimum": 4e-05
+      },
+      "quarter coefficient on an axis (8 degrees)": {
+        "consonant": [
+          5,
+          7
+        ],
+        "perfect": [
+          7
+        ],
+        "quarter_coefficient": [
+          0.0,
+          0.5
+        ],
+        "largest_distance_from_the_forced_values_at_the_optimum": 1.0
+      }
+    }
+  },
+  "G_optimum_and_odd_cycle": {
+    "correlation_on_an_octave": -0.9951621465982844,
+    "odd_cycle_success_probability": 0.887817020320235,
+    "value_from_the_identity": 0.8463495234048443,
+    "odd_cycle_success_of_the_optimal_written_plans": 0.7857142857142857,
+    "odd_cycle_classical_value": 0.9285714285714286,
+    "odd_cycle_entangled_value": 0.9874639560909119
+  },
+  "H_threshold": {
+    "four_games": {
+      "CHSH": {
+        "shots": 16384,
+        "bound": "3/4",
+        "threshold_exact": 12438,
+        "threshold_floating_point": 12438
+      },
+      "magic square": {
+        "shots": 36864,
+        "bound": "8/9",
+        "threshold_exact": 32931,
+        "threshold_floating_point": 32931
+      },
+      "generic diatonic": {
+        "shots": 114688,
+        "bound": "23/28",
+        "threshold_exact": 94560,
+        "threshold_floating_point": 94560
+      },
+      "exact C major": {
+        "shots": 110592,
+        "bound": "23/27",
+        "threshold_exact": 94529,
+        "threshold_floating_point": 94529
+      }
+    },
+    "n_1_bound_and_alpha_1_40_exact": 1,
+    "n_1_bound_and_alpha_1_40_floating_point": 2,
+    "n_100_bound_one_half": 64,
+    "n_100_exponent_at_c_0": 69.31471805599453,
+    "ln_40": 3.6888794541139363
+  },
+  "I_census": {
+    "systems": 797138,
+    "with_an_advantage": 421489,
+    "by_degrees_with_an_advantage": {
+      "3": 6,
+      "4": 0,
+      "5": 105,
+      "6": 216,
+      "7": 1274,
+      "8": 2016,
+      "9": 12597,
+      "10": 28295,
+      "11": 119724,
+      "12": 257256
+    },
+    "proposition_1_as_printed_decides": 525430,
+    "is_silent_on": 271708,
+    "of_these_with_an_advantage": 259272,
+    "left_open_by_all_criteria_of_the_supplement": {
+      "8": 1488,
+      "12": 1368
+    },
+    "degrees_divisible_by_4": {
+      "4": {
+        "systems": 80,
+        "with an advantage": 0,
+        "the printed proposition is silent on": 0,
+        "of these with an advantage": 0
+      },
+      "8": {
+        "systems": 6560,
+        "with an advantage": 2016,
+        "the printed proposition is silent on": 2464,
+        "of these with an advantage": 2016
+      },
+      "12": {
+        "systems": 531440,
+        "with an advantage": 257256,
+        "the printed proposition is silent on": 269244,
+        "of these with an advantage": 257256
+      }
+    }
+  }
+}

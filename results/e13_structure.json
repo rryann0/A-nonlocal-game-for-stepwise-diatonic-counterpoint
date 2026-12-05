@@ -1,0 +1,328 @@
+{
+ "A_odd_cycle": {
+  "counterpoint rules": {
+   "kappa": [
+    "-1/2",
+    "0",
+    "0",
+    "0",
+    "-1/4",
+    "1/4",
+    "0"
+   ],
+   "c0": "5/8",
+   "classical": "23/28",
+   "entangled": 0.8463495234048443,
+   "dominant_frequencies": [
+    2,
+    5
+   ]
+  },
+  "parallel octaves allowed": {
+   "kappa": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "-1/4",
+    "1/4",
+    "0"
+   ],
+   "c0": "3/4",
+   "classical": "6/7",
+   "entangled": 0.8718659890227279,
+   "dominant_frequencies": [
+    3,
+    4
+   ]
+  },
+  "parallel fifths allowed": {
+   "kappa": [
+    "-1/2",
+    "0",
+    "0",
+    "0",
+    "1/4",
+    "1/4",
+    "0"
+   ],
+   "c0": "3/4",
+   "classical": "13/14",
+   "entangled": 0.9641565834408647,
+   "dominant_frequencies": [
+    1,
+    6
+   ]
+  },
+  "odd_cycle_game_on_7": {
+   "classical": "13/14",
+   "entangled": 0.9874639560909119
+  },
+  "parallel_octaves_allowed_equals_5_8_plus_omega_over_4": true,
+  "counterpoint_equals_1_2_plus_omega_over_4_minus_octave_correlation_over_8": true,
+  "pairs_of_written_plans_checked": 16384,
+  "largest_number_of_odd_cycle_questions_satisfied": 13,
+  "octave_term_against_odd_cycle_term_by_frequency": {
+   "1": {
+    "size_of_the_odd_cycle_term": 0.2169418695587791,
+    "angle_between_the_two_terms_degrees": 141.42857142857142,
+    "size_of_the_sum": 0.3570039093359233
+   },
+   "2": {
+    "size_of_the_odd_cycle_term": 0.39091574123401507,
+    "angle_between_the_two_terms_degrees": 12.857142857142819,
+    "size_of_the_sum": 0.8853980936193774
+   },
+   "3": {
+    "size_of_the_odd_cycle_term": 0.48746395609091214,
+    "angle_between_the_two_terms_degrees": 115.71428571428577,
+    "size_of_the_sum": 0.5254697179990871
+   }
+  },
+  "gain_percentage_points": {
+   "counterpoint rules": 2.4920951976272865,
+   "parallel octaves allowed": 1.4723131879870843,
+   "parallel fifths allowed": 3.558515486943614
+  }
+ },
+ "B_scope": {
+  "random_real_profiles": 2553,
+  "criteria_contradicted": 0,
+  "by_size_verdict_advantage": {
+   "3 advantage advantage": 125,
+   "3 none none": 150,
+   "4 advantage advantage": 73,
+   "4 none none": 207,
+   "5 advantage advantage": 162,
+   "5 none none": 128,
+   "6 advantage advantage": 137,
+   "6 none none": 154,
+   "7 advantage advantage": 199,
+   "7 none none": 93,
+   "8 advantage advantage": 141,
+   "8 none none": 143,
+   "8 open none": 4,
+   "8 open advantage": 4,
+   "9 advantage advantage": 212,
+   "9 none none": 85,
+   "10 advantage advantage": 190,
+   "10 none none": 106,
+   "11 advantage advantage": 96,
+   "11 none none": 24,
+   "12 advantage advantage": 73,
+   "12 none none": 46,
+   "12 open none": 1
+  },
+  "referees": {
+   "uniform": {
+    "weights": {
+     "0": 0.25,
+     "2": 0.25,
+     "4": 0.25,
+     "5": 0.25
+    },
+    "balance_B": 0.0,
+    "c0": 0.625,
+    "closed_form_if_balanced": 0.8463495234048444,
+    "semidefinite_value": 0.8463495215821196,
+    "classical": 0.8214285714285713
+   },
+   "fifths and sixths only": {
+    "weights": {
+     "0": 0.0,
+     "2": 0.0,
+     "4": 0.5,
+     "5": 0.5
+    },
+    "balance_B": 0.0,
+    "c0": 0.5,
+    "closed_form_if_balanced": 0.7437319780454561,
+    "semidefinite_value": 0.7437319738277046,
+    "classical": 0.7142857142857142
+   },
+   "octaves three times as often": {
+    "weights": {
+     "0": 0.5,
+     "2": 0.16666666666666666,
+     "4": 0.16666666666666666,
+     "5": 0.16666666666666666
+    },
+    "balance_B": 0.0,
+    "c0": 0.5833333333333334,
+    "closed_form_if_balanced": 0.897187471388002,
+    "semidefinite_value": 0.8971874603385224,
+    "classical": 0.8809523809523809
+   },
+   "no thirds, octaves rare": {
+    "weights": {
+     "0": 0.1,
+     "2": 0.0,
+     "4": 0.45,
+     "5": 0.45
+    },
+    "balance_B": 0.0,
+    "c0": 0.5,
+    "closed_form_if_balanced": 0.7249338151003141,
+    "semidefinite_value": 0.7249338065779174,
+    "classical": 0.6857142857142857
+   },
+   "more fifths than sixths (not balanced)": {
+    "weights": {
+     "0": 0.25,
+     "2": 0.25,
+     "4": 0.35,
+     "5": 0.15
+    },
+    "balance_B": 0.19999999999999998,
+    "c0": 0.575,
+    "closed_form_if_balanced": 0.7946206187527329
+   }
+  }
+ },
+ "C_exact_c_major": {
+  "wins_equal": "17 + (1/4) sum N[l,u] a_l b_u + (a_C - a_B)/4 + (b_F - b_E)/4, with a, b = +1 for a step up",
+  "single_voice_coefficients_times_4": {
+   "lower": {
+    "C": 1,
+    "D": 0,
+    "E": 0,
+    "F": 0,
+    "G": 0,
+    "A": 0,
+    "B": -1
+   },
+   "upper": {
+    "C": 0,
+    "D": 0,
+    "E": -1,
+    "F": 1,
+    "G": 0,
+    "A": 0,
+    "B": 0
+   }
+  },
+  "correlation_coefficients_changed_from_the_generic_game": [
+   {
+    "lower": "C",
+    "upper": "E",
+    "generic": 0,
+    "c_major": 1
+   },
+   {
+    "lower": "B",
+    "upper": "F",
+    "generic": -1,
+    "c_major": 0
+   }
+  ],
+  "classical": 0.8518518518518519,
+  "generic_strategy_unchanged_T9": 0.8614175811598301,
+  "unbiased_explicit_strategy_maximally_entangled_pair": 0.8651670140371703,
+  "unbiased_upper_bound_exact": "25955011/30000000",
+  "unbiased_upper_bound": 0.8651670333333333,
+  "best_strategy_known": 0.8654815264635867,
+  "certified_upper_bound_all_strategies": 0.8654815969247514,
+  "gain_in_percentage_points": {
+   "generic strategy unchanged": 0.9565729307978277,
+   "re-tuned angles, unbiased": 0.37494328773401975,
+   "biased answers": 0.03145124264163357,
+   "total": 1.362967461173481
+  },
+  "best_strategy_mean_answers": {
+   "lower": {
+    "C": -0.004829048648117489,
+    "D": 0.06567248509898799,
+    "E": -0.011745274417155237,
+    "F": -0.046058859539642734,
+    "G": 0.03795556585882532,
+    "A": 0.02972394150940935,
+    "B": -0.0419654631393579
+   },
+   "upper": {
+    "C": 0.011745212326110364,
+    "D": -0.0656724863308959,
+    "E": 0.004829091462986074,
+    "F": 0.04196541459034559,
+    "G": -0.029723997786266148,
+    "A": -0.03795553082070743,
+    "B": 0.04605889014760578
+   }
+  },
+  "best_strategy_score_from_single_voice_terms": 0.0006877105335055549,
+  "maximally_entangled_qubit_pair": {
+   "patterns_of_fixed_answers": 16384,
+   "bound_with_no_answer_fixed": 0.8651670333333333,
+   "largest_bound_with_a_fixed_answer": 0.8544176861111111,
+   "reached_by_fixing": {
+    "lower": [
+     "F"
+    ],
+    "upper": [
+     "F"
+    ]
+   },
+   "all_answers_fixed": "23/27",
+   "every_bound_checked_in_exact_arithmetic": true
+  }
+ },
+ "D_repeated_notes": {
+  "classical": 0.8214285714285714,
+  "entangled_lower_bound_same_strategy": 0.8463495234048443,
+  "entangled_upper_bound_exact_check": 0.8463495581681225,
+  "width_of_the_bracket": 3.4763278256022545e-08,
+  "level": "1"
+ },
+ "E_exact_form_and_census": {
+  "L_squared": "1/8 + cos^4(pi/7)",
+  "cubic_for_16_L_squared": "y^3 - 19 y^2 + 90 y - 113",
+  "L": 0.8853980936193773,
+  "value": 0.8463495234048444,
+  "perfect_unison_seven_degrees": {
+   "systems": 729,
+   "with_an_advantage": 373
+  },
+  "largest_gain_of_the_census": {
+   "value": 0.08284271247461902,
+   "systems": {
+    "8": {
+     "C": [
+      0,
+      1,
+      2,
+      4,
+      5
+     ],
+     "P": [
+      2
+     ],
+     "classical": "4/5",
+     "entangled": 0.882842712474619,
+     "gain": 0.08284271247461894,
+     "four_times_quarter_coefficient": [
+      4,
+      4
+     ]
+    },
+    "12": {
+     "C": [
+      0,
+      1,
+      2,
+      4,
+      5
+     ],
+     "P": [
+      2
+     ],
+     "classical": "4/5",
+     "entangled": 0.882842712474619,
+     "gain": 0.08284271247461894,
+     "four_times_quarter_coefficient": [
+      4,
+      4
+     ]
+    }
+   }
+  }
+ }
+}

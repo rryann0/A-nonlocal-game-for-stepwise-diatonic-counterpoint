@@ -1,0 +1,14 @@
+largest distance allowed,semitones,verticals,dead ends,classical wins,no-signalling wins (exact upper bound),entangled strategy x verticals,entangled advantage
+none (two octaves),24,35,4,26,26.500000,26.117844,yes: explicit strategy
+23 semitones,23,34,4,25,25.500000,25.108903,yes: explicit strategy
+22 semitones,22,34,4,25,25.500000,25.108903,yes: explicit strategy
+21 semitones,21,34,4,25,25.500000,25.108903,yes: explicit strategy
+20 semitones,20,32,5,24,24.000000,,none: no-signalling value = classical value (exact)
+perfect twelfth,19,31,4,24,24.000000,,none: no-signalling value = classical value (exact)
+18 semitones,18,27,4,22,22.000000,,none: no-signalling value = classical value (exact)
+17 semitones,17,27,4,22,22.000000,,none: no-signalling value = classical value (exact)
+major tenth,16,27,4,22,22.000000,,none: no-signalling value = classical value (exact)
+15 semitones,15,24,4,19,19.000000,,none: no-signalling value = classical value (exact)
+14 semitones,14,21,4,14,14.000000,,none: no-signalling value = classical value (exact)
+13 semitones,13,21,4,14,14.000000,,none: no-signalling value = classical value (exact)
+octave,12,21,4,14,14.000000,,none: no-signalling value = classical value (exact)

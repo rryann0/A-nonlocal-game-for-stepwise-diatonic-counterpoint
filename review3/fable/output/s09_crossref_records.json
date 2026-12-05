@@ -1,0 +1,461 @@
+{
+ "putz": {
+  "ok": true,
+  "title": "Quantum music",
+  "authors": "Putz; Svozil",
+  "year": 2015,
+  "journal": "Soft Computing",
+  "cited_by": 18,
+  "retracted": false,
+  "retraction_marks": [],
+  "lifted_marks": [],
+  "other_notices": [],
+  "registry": "crossref",
+  "author_names": [
+   "Volkmar Putz",
+   "Karl Svozil"
+  ],
+  "volume": "21",
+  "issue": "6",
+  "page": "1467-1471",
+  "issue_year": 2017
+ },
+ "miranda": {
+  "ok": true,
+  "title": "Quantum Computer Music",
+  "authors": null,
+  "year": 2022,
+  "journal": "",
+  "cited_by": 30,
+  "retracted": false,
+  "retraction_marks": [],
+  "lifted_marks": [],
+  "other_notices": [],
+  "registry": "crossref",
+  "author_names": [],
+  "volume": null,
+  "issue": null,
+  "page": null
+ },
+ "cleve": {
+  "ok": true,
+  "title": "Consequences and limits of nonlocal strategies",
+  "authors": "Cleve; Hoyer; Toner et al.",
+  "year": null,
+  "journal": "Proceedings. 19th IEEE Annual Conference on Computational Complexity, 2004.",
+  "cited_by": 160,
+  "retracted": false,
+  "retraction_marks": [],
+  "lifted_marks": [],
+  "other_notices": [],
+  "registry": "crossref",
+  "author_names": [
+   "R. Cleve",
+   "P. Hoyer",
+   "B. Toner",
+   "J. Watrous"
+  ],
+  "volume": null,
+  "issue": null,
+  "page": "236-249"
+ },
+ "souma": {
+  "ok": true,
+  "title": "Quantum game-theoretic interpretation of harmonic dynamics in contrapuntal structures",
+  "authors": "Souma",
+  "year": 2026,
+  "journal": "The European Physical Journal Special Topics",
+  "cited_by": 1,
+  "retracted": false,
+  "retraction_marks": [],
+  "lifted_marks": [],
+  "other_notices": [],
+  "registry": "crossref",
+  "author_names": [
+   "Satofumi Souma"
+  ],
+  "volume": "235",
+  "issue": "34",
+  "page": "10117-10125"
+ },
+ "epping": {
+  "ok": true,
+  "title": "Designing Bell Inequalities from a Tsirelson Bound",
+  "authors": "Epping; Kampermann; Bru\u00df",
+  "year": 2013,
+  "journal": "Physical Review Letters",
+  "cited_by": 16,
+  "retracted": false,
+  "retraction_marks": [],
+  "lifted_marks": [],
+  "other_notices": [],
+  "registry": "crossref",
+  "author_names": [
+   "Michael Epping",
+   "Hermann Kampermann",
+   "Dagmar Bru\u00df"
+  ],
+  "volume": "111",
+  "issue": "24",
+  "page": "240404"
+ },
+ "tsirelson80": {
+  "ok": true,
+  "title": "Quantum generalizations of Bell's inequality",
+  "authors": "Cirel'son",
+  "year": 1980,
+  "journal": "Letters in Mathematical Physics",
+  "cited_by": 1347,
+  "retracted": false,
+  "retraction_marks": [],
+  "lifted_marks": [],
+  "other_notices": [],
+  "registry": "crossref",
+  "author_names": [
+   "B. S. Cirel'son"
+  ],
+  "volume": "4",
+  "issue": "2",
+  "page": "93-100"
+ },
+ "tsirelson87": {
+  "ok": true,
+  "title": "Quantum analogues of the Bell inequalities. The case of two spatially separated domains",
+  "authors": "Tsirel'son",
+  "year": 1987,
+  "journal": "Journal of Soviet Mathematics",
+  "cited_by": 252,
+  "retracted": false,
+  "retraction_marks": [],
+  "lifted_marks": [],
+  "other_notices": [],
+  "registry": "crossref",
+  "author_names": [
+   "B. S. Tsirel'son"
+  ],
+  "volume": "36",
+  "issue": "4",
+  "page": "557-570"
+ },
+ "epping14": {
+  "ok": true,
+  "title": "Optimization of Bell inequalities with invariant Tsirelson bound",
+  "authors": "Epping; Kampermann; Bru\u00df",
+  "year": 2014,
+  "journal": "Journal of Physics A: Mathematical and Theoretical",
+  "cited_by": 3,
+  "retracted": false,
+  "retraction_marks": [],
+  "lifted_marks": [],
+  "other_notices": [],
+  "registry": "crossref",
+  "author_names": [
+   "M Epping",
+   "H Kampermann",
+   "D Bru\u00df"
+  ],
+  "volume": "47",
+  "issue": "42",
+  "page": "424015"
+ },
+ "bc": {
+  "ok": true,
+  "title": "Wringing out better Bell inequalities",
+  "authors": "Braunstein; Caves",
+  "year": 1990,
+  "journal": "Annals of Physics",
+  "cited_by": 206,
+  "retracted": false,
+  "retraction_marks": [],
+  "lifted_marks": [],
+  "other_notices": [],
+  "registry": "crossref",
+  "author_names": [
+   "Samuel L Braunstein",
+   "Carlton M Caves"
+  ],
+  "volume": "202",
+  "issue": "1",
+  "page": "22-56"
+ },
+ "wehner": {
+  "ok": true,
+  "title": "Tsirelson bounds for generalized Clauser-Horne-Shimony-Holt inequalities",
+  "authors": "Wehner",
+  "year": 2006,
+  "journal": "Physical Review A",
+  "cited_by": 123,
+  "retracted": false,
+  "retraction_marks": [],
+  "lifted_marks": [],
+  "other_notices": [],
+  "registry": "crossref",
+  "author_names": [
+   "Stephanie Wehner"
+  ],
+  "volume": "73",
+  "issue": "2",
+  "page": "022110"
+ },
+ "ramanathan": {
+  "ok": true,
+  "title": "Characterizing the Performance of xor Games and the Shannon Capacity of Graphs",
+  "authors": "Ramanathan; Kay; Murta et al.",
+  "year": 2014,
+  "journal": "Physical Review Letters",
+  "cited_by": 9,
+  "retracted": false,
+  "retraction_marks": [],
+  "lifted_marks": [],
+  "other_notices": [],
+  "registry": "crossref",
+  "author_names": [
+   "Ravishankar Ramanathan",
+   "Alastair Kay",
+   "Gl\u00e1ucia Murta",
+   "Pawe\u0142 Horodecki"
+  ],
+  "volume": "113",
+  "issue": "24",
+  "page": "240401"
+ },
+ "clough": {
+  "ok": true,
+  "title": "Variety and Multiplicity in Diatonic Systems",
+  "authors": "Clough; Myerson",
+  "year": 1985,
+  "journal": "Journal of Music Theory",
+  "cited_by": 109,
+  "retracted": false,
+  "retraction_marks": [],
+  "lifted_marks": [],
+  "other_notices": [],
+  "registry": "crossref",
+  "author_names": [
+   "John Clough",
+   "Gerald Myerson"
+  ],
+  "volume": "29",
+  "issue": "2",
+  "page": "249"
+ },
+ "supic": {
+  "ok": true,
+  "title": "Self-testing protocols based on the chained Bell inequalities",
+  "authors": "\u0160upi\u0107; Augusiak; Salavrakos et al.",
+  "year": 2016,
+  "journal": "New Journal of Physics",
+  "cited_by": 77,
+  "retracted": false,
+  "retraction_marks": [],
+  "lifted_marks": [],
+  "other_notices": [],
+  "registry": "crossref",
+  "author_names": [
+   "I \u0160upi\u0107",
+   "R Augusiak",
+   "A Salavrakos",
+   "A Ac\u00edn"
+  ],
+  "volume": "18",
+  "issue": "3",
+  "page": "035013"
+ },
+ "slofstra": {
+  "ok": true,
+  "title": "Lower bounds on the entanglement needed to play XOR non-local games",
+  "authors": "Slofstra",
+  "year": 2011,
+  "journal": "Journal of Mathematical Physics",
+  "cited_by": 26,
+  "retracted": false,
+  "retraction_marks": [],
+  "lifted_marks": [],
+  "other_notices": [],
+  "registry": "crossref",
+  "author_names": [
+   "William Slofstra"
+  ],
+  "volume": "52",
+  "issue": "10",
+  "page": "102202"
+ },
+ "ostrev": {
+  "ok": true,
+  "title": "The structure of nearly-optimal quantum strategies for the non-local XOR games",
+  "authors": "Ostrev",
+  "year": 2016,
+  "journal": "Quantum Information and Computation",
+  "cited_by": 6,
+  "retracted": false,
+  "retraction_marks": [],
+  "lifted_marks": [],
+  "other_notices": [],
+  "registry": "crossref",
+  "author_names": [
+   "Dimeter Ostrev"
+  ],
+  "volume": "16",
+  "issue": "13&14",
+  "page": "1191-1211"
+ },
+ "npa1": {
+  "ok": true,
+  "title": "Bounding the Set of Quantum Correlations",
+  "authors": "Navascu\u00e9s; Pironio; Ac\u00edn",
+  "year": 2007,
+  "journal": "Physical Review Letters",
+  "cited_by": 428,
+  "retracted": false,
+  "retraction_marks": [],
+  "lifted_marks": [],
+  "other_notices": [],
+  "registry": "crossref",
+  "author_names": [
+   "Miguel Navascu\u00e9s",
+   "Stefano Pironio",
+   "Antonio Ac\u00edn"
+  ],
+  "volume": "98",
+  "issue": "1",
+  "page": "010401"
+ },
+ "npa2": {
+  "ok": true,
+  "title": "A convergent hierarchy of semidefinite programs characterizing the set of quantum correlations",
+  "authors": "Navascu\u00e9s; Pironio; Ac\u00edn",
+  "year": 2008,
+  "journal": "New Journal of Physics",
+  "cited_by": 557,
+  "retracted": false,
+  "retraction_marks": [],
+  "lifted_marks": [],
+  "other_notices": [],
+  "registry": "crossref",
+  "author_names": [
+   "Miguel Navascu\u00e9s",
+   "Stefano Pironio",
+   "Antonio Ac\u00edn"
+  ],
+  "volume": "10",
+  "issue": "7",
+  "page": "073013"
+ },
+ "garnerone": {
+  "ok": true,
+  "title": "Bipartite quantum states and random complex networks",
+  "authors": "Garnerone; Giorda; Zanardi",
+  "year": 2012,
+  "journal": "New Journal of Physics",
+  "cited_by": 21,
+  "retracted": false,
+  "retraction_marks": [],
+  "lifted_marks": [],
+  "other_notices": [],
+  "registry": "crossref",
+  "author_names": [
+   "Silvano Garnerone",
+   "Paolo Giorda",
+   "Paolo Zanardi"
+  ],
+  "volume": "14",
+  "issue": "1",
+  "page": "013011"
+ },
+ "lewin": {
+  "ok": true,
+  "title": "Re: Intervallic Relations between Two Collections of Notes",
+  "authors": "Lewin",
+  "year": 1959,
+  "journal": "Journal of Music Theory",
+  "cited_by": 65,
+  "retracted": false,
+  "retraction_marks": [],
+  "lifted_marks": [],
+  "other_notices": [],
+  "registry": "crossref",
+  "author_names": [
+   "David Lewin"
+  ],
+  "volume": "3",
+  "issue": "2",
+  "page": "298"
+ },
+ "quinn": {
+  "ok": true,
+  "title": "General Equal-Tempered Harmony (Introduction and Part I)",
+  "authors": "Quinn",
+  "year": 2006,
+  "journal": "Perspectives of New Music",
+  "cited_by": 42,
+  "retracted": false,
+  "retraction_marks": [],
+  "lifted_marks": [],
+  "other_notices": [],
+  "registry": "crossref",
+  "author_names": [
+   "Ian Quinn"
+  ],
+  "volume": "44",
+  "issue": "2",
+  "page": "114-158"
+ },
+ "amiot16": {
+  "ok": true,
+  "title": "Music Through Fourier Space",
+  "authors": "Amiot",
+  "year": 2016,
+  "journal": "Computational Music Science",
+  "cited_by": 83,
+  "retracted": false,
+  "retraction_marks": [],
+  "lifted_marks": [],
+  "other_notices": [],
+  "registry": "crossref",
+  "author_names": [
+   "Emmanuel Amiot"
+  ],
+  "volume": null,
+  "issue": null,
+  "page": null
+ },
+ "yust": {
+  "ok": true,
+  "title": "Applications of DFT to the Theory of Twentieth-Century Harmony",
+  "authors": "Yust",
+  "year": 2015,
+  "journal": "Lecture Notes in Computer Science",
+  "cited_by": 21,
+  "retracted": false,
+  "retraction_marks": [],
+  "lifted_marks": [],
+  "other_notices": [],
+  "registry": "crossref",
+  "author_names": [
+   "Jason Yust"
+  ],
+  "volume": null,
+  "issue": null,
+  "page": "207-218"
+ },
+ "amiot20": {
+  "ok": true,
+  "title": "Entropy of Fourier coefficients of periodic musical objects",
+  "authors": "Amiot",
+  "year": 2020,
+  "journal": "Journal of Mathematics and Music",
+  "cited_by": 8,
+  "retracted": false,
+  "retraction_marks": [],
+  "lifted_marks": [],
+  "other_notices": [],
+  "registry": "crossref",
+  "author_names": [
+   "Emmanuel Amiot"
+  ],
+  "volume": "15",
+  "issue": "3",
+  "page": "235-246",
+  "issue_year": 2021
+ }
+}

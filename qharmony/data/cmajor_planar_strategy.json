@@ -1,0 +1,22 @@
+{
+  "state_angle": 0.752532,
+  "angles_A": [
+    1.644381,
+    6.263663,
+    4.53261,
+    2.347887,
+    0.954714,
+    5.181981,
+    4.019335
+  ],
+  "angles_B": [
+    4.892167,
+    3.161114,
+    1.497211,
+    5.405442,
+    4.242796,
+    2.186878,
+    0.793705
+  ],
+  "note": "cos(s)|00> + sin(s)|11>; the voice at scale degree i (C = 0) measures cos(t_i) Z + sin(t_i) X; +1 means one step up. Written by experiments/e09."
+}

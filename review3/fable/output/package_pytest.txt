@@ -1,0 +1,25 @@
+........................................................................ [ 71%]
+.............................                                            [100%]
+=============================== warnings summary ===============================
+pkg/qsound-paper/tests/test_cyclic.py::test_explicit_strategy_reaches_the_closed_form_and_the_level_one_relaxation_does_not_exceed_it
+pkg/qsound-paper/tests/test_rulegame.py::test_diatonic_game_with_generic_intervals_is_a_circulant_xor_game_with_a_closed_form
+  /home/claude/pkg/qsound-paper/qharmony/rulegame.py:272: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+    problem.solve(solver=solver)
+
+pkg/qsound-paper/tests/test_cyclic.py::test_exactly_checked_upper_bound_meets_the_closed_form
+pkg/qsound-paper/tests/test_rulegame.py::test_diatonic_game_with_generic_intervals_is_a_circulant_xor_game_with_a_closed_form
+pkg/qsound-paper/tests/test_rulegame.py::test_c_major_game_value_is_pinned_between_a_strategy_and_an_exactly_checked_bound
+pkg/qsound-paper/tests/test_rulegame.py::test_exactly_checked_upper_bounds_on_games_with_known_values
+pkg/qsound-paper/tests/test_rulegame.py::test_adjacent_octave_stepwise_game_has_a_small_entangled_advantage_without_a_spacing_limit
+pkg/qsound-paper/tests/test_rulegame.py::test_a_spacing_limit_removes_that_advantage_but_not_every_ranged_advantage
+pkg/qsound-paper/tests/test_rulegame.py::test_integer_routines_refuse_a_game_whose_weights_are_only_nearly_uniform
+pkg/qsound-paper/tests/test_structure.py::test_repeated_notes_do_not_change_the_generic_value_beyond_the_eighth_digit
+  /home/claude/pkg/qsound-paper/qharmony/rulegame.py:410: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+    problem.solve(solver=solver, **settings)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+101 passed, 10 warnings in 395.65s (0:06:35)
+
+real	6m36.917s
+user	6m37.112s
+sys	0m1.524s

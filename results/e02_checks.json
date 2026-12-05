@@ -1,0 +1,50 @@
+{
+  "n_interval_sets_checked": 4095,
+  "note_dependence_is_log2_N_over_size_max_error": 2.6645352591003757e-15,
+  "entropy_outside_the_two_bounds": 0,
+  "lower_bound_reached_exactly_by_cosets_mismatches": 0,
+  "upper_bound_reached_exactly_by_difference_sets_mismatches": 0,
+  "n_cosets_of_subgroups": 28,
+  "n_difference_sets": 25,
+  "prop4_max_abs_error_schmidt_vs_dft": 1.6930901125533637e-15,
+  "n_proper_subsets_checked_against_fourier_entropy": 4094,
+  "E_equals_h_plus_scaled_fourier_entropy_max_abs_error": 2.6645352591003757e-15,
+  "renyi2_formula_max_abs_error": 4.218847493575595e-15,
+  "schmidt_rank_vs_matrix_rank_mismatches": 0,
+  "holevo_violations_I_gt_E": 0,
+  "fourier_anticorrelation_max_error": 1.3322676295501878e-15,
+  "product_state_sets": [
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ]
+  ],
+  "n_maximally_entangled_sets": 12,
+  "maximally_entangled_sizes": [
+    1
+  ],
+  "n_TI_set_classes": 223,
+  "n_distinct_interval_class_vectors": 200,
+  "z_related_pairs_by_cardinality": {
+    "4": 1,
+    "5": 3,
+    "6": 15,
+    "7": 3,
+    "8": 1
+  },
+  "z_related_pairs_total": 23,
+  "z_related_classes_have_equal_schmidt_spectra": true,
+  "n_distinct_sorted_schmidt_spectra": 135,
+  "spectra_shared_by_different_interval_vectors": 49,
+  "of_which_closed_under_M5": 49
+}

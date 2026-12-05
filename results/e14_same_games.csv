@@ -1,0 +1,156 @@
+limit,group,notes per voice,lower voice,upper voice,verticals,classical wins,advantage
+none,1,8,C3-C4,C3-C4,14,12,no
+none,1,8,D3-D4,D3-D4,14,12,no
+none,1,8,E3-E4,E3-E4,14,12,no
+none,2,8,C3-C4,E3-E4,23,18,no
+none,2,10,C3-E4,C3-E4,23,18,no
+none,3,8,D3-D4,F3-F4,22,18,no
+none,3,8,B3-B4,D4-D5,22,18,no
+none,3,10,D3-F4,D3-F4,22,18,no
+none,3,10,B3-D5,B3-D5,22,18,no
+none,4,8,E3-E4,G3-G4,22,18,no
+none,4,8,A3-A4,C4-C5,22,18,no
+none,4,10,E3-G4,E3-G4,22,18,no
+none,4,10,A3-C5,A3-C5,22,18,no
+none,5,8,F3-F4,A3-A4,22,18,no
+none,5,8,G3-G4,B3-B4,22,18,no
+none,5,10,F3-A4,F3-A4,22,18,no
+none,5,10,G3-B4,G3-B4,22,18,no
+perfect twelfth,1,8,C3-C4,C3-C4,14,12,no
+perfect twelfth,1,8,D3-D4,D3-D4,14,12,no
+perfect twelfth,1,8,E3-E4,E3-E4,14,12,no
+perfect twelfth,2,8,C3-C4,E3-E4,23,18,no
+perfect twelfth,2,10,C3-E4,C3-E4,23,18,no
+perfect twelfth,3,8,C3-C4,G4-G5,20,15,no
+perfect twelfth,3,8,A3-A4,E5-E6,20,15,no
+perfect twelfth,3,10,F3-A4,E5-G6,20,15,no
+perfect twelfth,3,10,A3-C5,G5-B6,20,15,no
+perfect twelfth,4,8,C3-C4,A4-A5,15,11,no
+perfect twelfth,4,8,G3-G4,E5-E6,15,11,no
+perfect twelfth,4,10,E3-G4,E5-G6,15,11,no
+perfect twelfth,4,10,A3-C5,A5-C7,15,11,no
+perfect twelfth,5,8,D3-D4,F3-F4,22,18,no
+perfect twelfth,5,8,B3-B4,D4-D5,22,18,no
+perfect twelfth,5,10,D3-F4,D3-F4,22,18,no
+perfect twelfth,5,10,B3-D5,B3-D5,22,18,no
+perfect twelfth,6,8,D3-D4,A4-A5,20,15,no
+perfect twelfth,6,8,G3-G4,D5-D6,20,15,no
+perfect twelfth,6,10,E3-G4,D5-F6,20,15,no
+perfect twelfth,6,10,B3-D5,A5-C7,20,15,no
+perfect twelfth,7,8,D3-D4,B4-B5,15,12,no
+perfect twelfth,7,8,F3-F4,D5-D6,15,12,no
+perfect twelfth,7,10,D3-F4,D5-F6,15,12,no
+perfect twelfth,7,10,B3-D5,B5-D7,15,12,no
+perfect twelfth,8,8,E3-E4,G3-G4,22,18,no
+perfect twelfth,8,8,A3-A4,C4-C5,22,18,no
+perfect twelfth,8,10,E3-G4,E3-G4,22,18,no
+perfect twelfth,8,10,A3-C5,A3-C5,22,18,no
+perfect twelfth,9,8,E3-E4,B4-B5,20,16,no
+perfect twelfth,9,8,F3-F4,C5-C6,20,16,no
+perfect twelfth,9,10,C3-E4,B4-D6,20,16,no
+perfect twelfth,9,10,D3-F4,C5-E6,20,16,no
+perfect twelfth,10,8,E3-E4,C5-C6,15,11,no
+perfect twelfth,10,10,C3-E4,C5-E6,15,11,no
+perfect twelfth,11,8,F3-F4,A3-A4,22,18,no
+perfect twelfth,11,8,G3-G4,B3-B4,22,18,no
+perfect twelfth,11,10,F3-A4,F3-A4,22,18,no
+perfect twelfth,11,10,G3-B4,G3-B4,22,18,no
+perfect twelfth,12,8,A3-A4,F5-F6,15,12,no
+perfect twelfth,12,8,B3-B4,G5-G6,15,12,no
+perfect twelfth,12,10,F3-A4,F5-A6,15,12,no
+perfect twelfth,12,10,G3-B4,G5-B6,15,12,no
+perfect twelfth,13,8,B3-B4,F5-F6,18,16,no
+perfect twelfth,13,10,G3-B4,F5-A6,18,16,no
+major tenth,1,8,C3-C4,C3-C4,14,12,no
+major tenth,1,8,D3-D4,D3-D4,14,12,no
+major tenth,1,8,E3-E4,E3-E4,14,12,no
+major tenth,2,8,C3-C4,E3-E4,23,18,no
+major tenth,2,10,C3-E4,C3-E4,23,18,no
+major tenth,3,8,C3-C4,E4-E5,21,18,no
+major tenth,3,10,A3-C5,E5-G6,21,18,no
+major tenth,4,8,C3-C4,F4-F5,16,15,no
+major tenth,4,8,B3-B4,E5-E6,16,15,no
+major tenth,4,10,G3-B4,E5-G6,16,15,no
+major tenth,4,10,A3-C5,F5-A6,16,15,no
+major tenth,5,8,C3-C4,G4-G5,13,12,no
+major tenth,5,8,D3-D4,A4-A5,13,12,no
+major tenth,5,8,E3-E4,B4-B5,13,12,no
+major tenth,5,8,F3-F4,C5-C6,13,12,no
+major tenth,5,8,G3-G4,D5-D6,13,12,no
+major tenth,5,8,A3-A4,E5-E6,13,12,no
+major tenth,5,10,C3-E4,B4-D6,13,12,no
+major tenth,5,10,D3-F4,C5-E6,13,12,no
+major tenth,5,10,E3-G4,D5-F6,13,12,no
+major tenth,5,10,F3-A4,E5-G6,13,12,no
+major tenth,5,10,A3-C5,G5-B6,13,12,no
+major tenth,5,10,B3-D5,A5-C7,13,12,no
+major tenth,6,8,C3-C4,A4-A5,9,8,no
+major tenth,6,8,D3-D4,B4-B5,9,8,no
+major tenth,6,8,E3-E4,C5-C6,9,8,no
+major tenth,6,8,F3-F4,D5-D6,9,8,no
+major tenth,6,8,G3-G4,E5-E6,9,8,no
+major tenth,6,8,A3-A4,F5-F6,9,8,no
+major tenth,6,8,B3-B4,G5-G6,9,8,no
+major tenth,6,10,C3-E4,C5-E6,9,8,no
+major tenth,6,10,D3-F4,D5-F6,9,8,no
+major tenth,6,10,E3-G4,E5-G6,9,8,no
+major tenth,6,10,F3-A4,F5-A6,9,8,no
+major tenth,6,10,G3-B4,G5-B6,9,8,no
+major tenth,6,10,A3-C5,A5-C7,9,8,no
+major tenth,6,10,B3-D5,B5-D7,9,8,no
+major tenth,7,8,C3-C4,B4-B5,6,6,no
+major tenth,7,8,D3-D4,C5-C6,6,6,no
+major tenth,7,8,E3-E4,D5-D6,6,6,no
+major tenth,7,8,F3-F4,E5-E6,6,6,no
+major tenth,7,8,G3-G4,F5-F6,6,6,no
+major tenth,7,8,A3-A4,G5-G6,6,6,no
+major tenth,7,8,B3-B4,A5-A6,6,6,no
+major tenth,8,8,C3-C4,C5-C6,4,4,no
+major tenth,8,8,D3-D4,D5-D6,4,4,no
+major tenth,8,8,E3-E4,E5-E6,4,4,no
+major tenth,8,8,F3-F4,F5-F6,4,4,no
+major tenth,8,8,G3-G4,G5-G6,4,4,no
+major tenth,8,8,A3-A4,A5-A6,4,4,no
+major tenth,8,8,B3-B4,B5-B6,4,4,no
+major tenth,9,8,D3-D4,F3-F4,22,18,no
+major tenth,9,8,B3-B4,D4-D5,22,18,no
+major tenth,9,10,D3-F4,D3-F4,22,18,no
+major tenth,9,10,B3-D5,B3-D5,22,18,no
+major tenth,10,8,D3-D4,F4-F5,21,19,no
+major tenth,10,8,B3-B4,D5-D6,21,19,no
+major tenth,10,10,G3-B4,D5-F6,21,19,no
+major tenth,10,10,B3-D5,F5-A6,21,19,no
+major tenth,11,8,D3-D4,G4-G5,17,15,no
+major tenth,11,8,E3-E4,A4-A5,17,15,no
+major tenth,11,8,F3-F4,B4-B5,17,15,no
+major tenth,11,8,G3-G4,C5-C6,17,15,no
+major tenth,11,8,A3-A4,D5-D6,17,15,no
+major tenth,11,10,C3-E4,A4-C6,17,15,no
+major tenth,11,10,D3-F4,B4-D6,17,15,no
+major tenth,11,10,E3-G4,C5-E6,17,15,no
+major tenth,11,10,F3-A4,D5-F6,17,15,no
+major tenth,11,10,B3-D5,G5-B6,17,15,no
+major tenth,12,8,E3-E4,G3-G4,22,18,no
+major tenth,12,8,A3-A4,C4-C5,22,18,no
+major tenth,12,10,E3-G4,E3-G4,22,18,no
+major tenth,12,10,A3-C5,A3-C5,22,18,no
+major tenth,13,8,E3-E4,G4-G5,22,19,no
+major tenth,13,8,F3-F4,A4-A5,22,19,no
+major tenth,13,8,G3-G4,B4-B5,22,19,no
+major tenth,13,8,A3-A4,C5-C6,22,19,no
+major tenth,13,10,C3-E4,G4-B5,22,19,no
+major tenth,13,10,D3-F4,A4-C6,22,19,no
+major tenth,13,10,E3-G4,B4-D6,22,19,no
+major tenth,13,10,F3-A4,C5-E6,22,19,no
+major tenth,14,8,F3-F4,A3-A4,22,18,no
+major tenth,14,8,G3-G4,B3-B4,22,18,no
+major tenth,14,10,F3-A4,F3-A4,22,18,no
+major tenth,14,10,G3-B4,G3-B4,22,18,no
+major tenth,15,8,F3-F4,G4-G5,25,22,no
+major tenth,15,8,G3-G4,A4-A5,25,22,no
+major tenth,15,8,A3-A4,B4-B5,25,22,no
+major tenth,16,8,B3-B4,F5-F6,12,12,no
+major tenth,16,10,G3-B4,F5-A6,12,12,no
+major tenth,17,10,D3-F4,G4-B5,27,24,no
+major tenth,17,10,E3-G4,A4-C6,27,24,no
+major tenth,17,10,F3-A4,B4-D6,27,24,no

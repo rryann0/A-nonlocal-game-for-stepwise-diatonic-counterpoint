@@ -1,0 +1,20 @@
+{
+  "L=2": {
+    "qubits": 6,
+    "valid_lines": 10,
+    "iterations": 1,
+    "success_formula": 0.88134765625,
+    "success_simulated": 0.8813476562500006,
+    "cx_per_iteration_truth_table_oracle": 124,
+    "cx_total": 124
+  },
+  "L=3": {
+    "qubits": 9,
+    "valid_lines": 10,
+    "iterations": 5,
+    "success_formula": 0.9991907663492032,
+    "success_simulated": 0.9991907663489937,
+    "cx_per_iteration_truth_table_oracle": 1020,
+    "cx_total": 5100
+  }
+}

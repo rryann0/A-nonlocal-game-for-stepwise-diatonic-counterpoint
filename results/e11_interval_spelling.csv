@@ -1,0 +1,9 @@
+scale,rules,verticals (by semitones),classical wins (by semitones),no-signalling wins (by semitones),verticals (spelled),classical wins (spelled),no-signalling wins (spelled),same game,advantage possible when spelled
+major (every diatonic mode),stepwise,27,23,24.0,27,23,24.0,True,as in E9 (same game)
+major (every diatonic mode),"stepwise, repeats allowed",27,23,24.0,27,23,24.0,True,as in E9 (same game)
+melodic minor,stepwise,27,26,26.0,25,23,23.0,False,no: no-signalling value = classical value (exact)
+melodic minor,"stepwise, repeats allowed",27,26,26.0,25,23,23.0,False,no: no-signalling value = classical value (exact)
+harmonic minor,stepwise,29,26,26.0,25,23,23.0,False,no: no-signalling value = classical value (exact)
+harmonic minor,"stepwise, repeats allowed",29,28,28.0,25,23,23.0,False,no: no-signalling value = classical value (exact)
+harmonic major,stepwise,29,26,26.0,25,23,23.0,False,no: no-signalling value = classical value (exact)
+harmonic major,"stepwise, repeats allowed",29,28,28.0,25,23,23.0,False,no: no-signalling value = classical value (exact)

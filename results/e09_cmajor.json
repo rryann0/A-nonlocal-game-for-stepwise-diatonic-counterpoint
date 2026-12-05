@@ -1,0 +1,32 @@
+{
+  "verticals": 27,
+  "classical_value": 0.8518518518518519,
+  "classical_times_verticals": 23.0,
+  "inherited_strategy_value": 0.8614175811598301,
+  "inherited_times_verticals": 23.258274691315414,
+  "inherited_closed_form": 0.8614175811598298,
+  "inherited_closed_form_error": 3.3306690738754696e-16,
+  "inherited_loses_on_B_under_F": 0.42432134168448066,
+  "inherited_loses_on_C_under_E_down_up": 0.015190622335755546,
+  "inherited_value_on_white_noise": 0.6296296296296297,
+  "inherited_visibility_needed_for_an_advantage": 0.9587306879204551,
+  "planar_strategy_value": 0.8654815264635867,
+  "planar_times_verticals": 23.36800121451684,
+  "optimiser_reported": 0.8654815264635968,
+  "see_saw_value_general_two_qubit": 0.8654815264089405,
+  "relaxation_level_1_plus_AB_solver_value": 0.865481513790371,
+  "certified_upper_bound": 0.8654815969247514,
+  "certified_upper_bound_exact_fraction": "411094258320199/474989023199232",
+  "certified_at_level": "1+AB",
+  "relaxation_value_returned_by_solver": 0.865481513790371,
+  "solver_status": "optimal_inaccurate",
+  "moment_matrix_size": 64,
+  "gap_between_certified_upper_bound_and_planar_strategy": 7.046116468067964e-08,
+  "no_signalling_value": 0.888888888888888,
+  "schmidt_probabilities": [
+    0.5328425008255274,
+    0.46715749917447263
+  ],
+  "value_on_white_noise": 0.6296296296296297,
+  "visibility_needed_for_an_advantage": 0.942210875576166
+}

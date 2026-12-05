@@ -1,0 +1,32 @@
+degrees | systems | advantage | Proposition 1 as printed: none / advantage / silent (of these with an advantage) / contradicted | with the supplement's (iii), (iv): none / advantage / open (with an advantage) / contradicted
+   3 |     26 |      6 |     20 /      6 /      0 (0) / 0 |     20 /      6 /     0 (0) / 0 | largest gain 4.983968 points at C = {0 1}, P = {0} | perfect unison 2 of 9 | games 10 (2), direction ignored 9 (1) | plans enumerated per system 2 | near-ties settled in high precision 0
+   4 |     80 |      0 |     80 /      0 /      0 (0) / 0 |     80 /      0 /     0 (0) / 0 | largest gain 0.000000 points at C = {0}, P = {} | perfect unison 0 of 27 | games 23 (0), direction ignored 20 (0) | plans enumerated per system 4 | near-ties settled in high precision 0
+   5 |    242 |    105 |    137 /    105 /      0 (0) / 0 |    137 /    105 /     0 (0) / 0 | largest gain 6.588137 points at C = {0 1 2 3}, P = {0 3} | perfect unison 31 of 81 | games 50 (21), direction ignored 38 (12) | plans enumerated per system 4 | near-ties settled in high precision 0
+   6 |    728 |    216 |    512 /    216 /      0 (0) / 0 |    512 /    216 /     0 (0) / 0 | largest gain 5.381261 points at C = {0 1 2}, P = {0} | perfect unison 62 of 243 | games 129 (37), direction ignored 91 (20) | plans enumerated per system 8 | near-ties settled in high precision 0
+   7 |   2186 |   1274 |    912 /   1274 /      0 (0) / 0 |    912 /   1274 /     0 (0) / 0 | largest gain 7.206499 points at C = {0 1 3 4}, P = {1 3} | perfect unison 373 of 729 | games 314 (182), direction ignored 197 (101) | plans enumerated per system 10 | near-ties settled in high precision 0
+   8 |   6560 |   2016 |   4096 /      0 /   2464 (2016) / 0 |   4416 /    656 /  1488 (1360) / 0 | largest gain 8.284271 points at C = {0 1 2 4 5}, P = {2} | perfect unison 570 of 2187 | games 833 (252), direction ignored 497 (134) | plans enumerated per system 20 | near-ties settled in high precision 0
+   9 |  19682 |  12597 |   7085 /  12597 /      0 (0) / 0 |   7085 /  12597 /     0 (0) / 0 | largest gain 7.595618 points at C = {0 1 2 4 5 6}, P = {0 2 4 6} | perfect unison 3678 of 6561 | games 2194 (1401), direction ignored 1218 (746) | plans enumerated per system 30 | near-ties settled in high precision 0
+  10 |  59048 |  28295 |  30753 /  28295 /      0 (0) / 0 |  30753 /  28295 /     0 (0) / 0 | largest gain 6.745062 points at C = {0 1 3 6}, P = {1} | perfect unison 8074 of 19683 | games 5933 (2840), direction ignored 3209 (1476) | plans enumerated per system 56 | near-ties settled in high precision 0
+  11 | 177146 | 119724 |  57422 / 119724 /      0 (0) / 0 |  57422 / 119724 /     0 (0) / 0 | largest gain 7.569006 points at C = {0 2 4 6}, P = {2 4} | perfect unison 34869 of 59049 | games 16106 (10884), direction ignored 8417 (5610) | plans enumerated per system 94 | near-ties settled in high precision 0
+  12 | 531440 | 257256 | 262196 /      0 / 269244 (257256) / 0 | 273392 / 256680 /  1368 (576) / 0 | largest gain 8.284271 points at C = {0 1 2 4 5}, P = {2} | perfect unison 74151 of 177147 | games 44367 (21457), direction ignored 22912 (10916) | plans enumerated per system 180 | near-ties settled in high precision 0
+
+[8 s]
+
+totals: {'systems': 797138, 'adv': 421489, 'printed_none': 363213, 'printed_adv': 162217, 'printed_silent': 271708, 'printed_silent_adv': 259272, 'printed_contra': 0, 'supp_none': 374729, 'supp_adv': 419553, 'supp_open': 2856, 'supp_open_adv': 1936, 'supp_contra': 0, 'hyp2': 353625, 'hyp2_noadv': 0, 'hyp2ext': 396989, 'hyp2ext_noadv': 0}
+  ok    797,138 systems on 3 to 12 degrees
+  ok    no criterion, printed or in the supplement, is contradicted by an exact classical value
+  Proposition 1 as printed decides 525,430 systems and is silent on 271,708 (34.1%), all on 4, 8 or 12 degrees; 259,272 of those have an advantage
+  with the supplement's criteria for n divisible by 4, 2,856 stay open (1,936 with an advantage)
+  ok    FINDING: 'the classification by exact classical values agrees with the criteria in every case' cannot mean that Proposition 1 classifies every system: it is silent on the systems counted above; 'is never contradicted' is what holds
+  ok    hypothesis of Proposition 2: 353,625 systems, every one with an advantage
+  systems with a single dominant pair and an advantage (the weaker hypothesis discussed in the review): 396,989
+  ok    seven degrees: 1274 of 2186; perfect unison 373 of 729; 182 of 314 different games
+  ok    the counterpoint system gains 2.4921 points; 784 labelled systems gain more, 27 others the same
+  largest gain of the census: 8.284271 points, reached by [(8, '0 1 2 4 5', '2'), (12, '0 1 2 4 5', '2')];  (sqrt 2 - 1)/5 = 8.284271
+  ok    largest gain (sqrt 2 - 1)/5 = 8.28 points, on 8 and on 12 degrees, for C = {0, 1, 2, 4, 5} with P = {2}
+     n = 8: classical 32/40 = 0.800000 (game rebuilt from the rules R1 to R3), c0 = 3/5, kappa^(n/4) = 1.0000+1.0000j, entangled c0 + |kappa^(n/4)|/5 = 0.882843; 3/5 + sqrt(2)/5 = 0.882843; dominant frequencies [2, 6]
+  ok    n = 8: classical 4/5, entangled 3/5 + sqrt(2)/5, kappa^(n/4) = 1 + i
+     n = 12: classical 48/60 = 0.800000 (game rebuilt from the rules R1 to R3), c0 = 3/5, kappa^(n/4) = 1.0000+1.0000j, entangled c0 + |kappa^(n/4)|/5 = 0.882843; 3/5 + sqrt(2)/5 = 0.882843; dominant frequencies [3, 9]
+  ok    n = 12: classical 4/5, entangled 3/5 + sqrt(2)/5, kappa^(n/4) = 1 + i
+
+ALL CHECKS PASSED

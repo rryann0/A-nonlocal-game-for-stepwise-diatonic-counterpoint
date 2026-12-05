@@ -1,0 +1,19 @@
+scale,notes,rules,verticals,dead ends,classical,classical x verticals,no-signalling,NPA 1,NPA 1+AB,entangled (explicit strategy),advantage,decided by,solver status
+"diatonic, generic intervals",7,stepwise,28,0,0.821429,23.000000,0.875000,0.846349,0.846350,0.846350,True,explicit entangled strategy,level 1: optimal_inaccurate (CLARABEL); level 1+AB: optimal_inaccurate
+"diatonic, generic intervals",7,"stepwise, repeats allowed",28,0,0.821429,23.000000,0.875000,0.846349,,0.846350,True,explicit entangled strategy,level 1: optimal_inaccurate (CLARABEL)
+major (every diatonic mode),7,stepwise,27,0,0.851852,23.000000,0.888889,0.867335,0.865482,0.865482,True,explicit entangled strategy,level 1: optimal_inaccurate (CLARABEL); level 1+AB: optimal_inaccurate
+major (every diatonic mode),7,"stepwise, repeats allowed",27,0,0.851852,23.000000,0.888889,0.867335,,0.865482,True,explicit entangled strategy,level 1: optimal_inaccurate (CLARABEL)
+melodic minor,7,stepwise,27,0,0.962963,26.000000,0.962963,,,,False,no-signalling value = classical value (exact),
+melodic minor,7,"stepwise, repeats allowed",27,0,0.962963,26.000000,0.962963,,,,False,no-signalling value = classical value (exact),
+harmonic minor,7,stepwise,29,0,0.896552,26.000000,0.896552,,,,False,no-signalling value = classical value (exact),
+harmonic minor,7,"stepwise, repeats allowed",29,0,0.965517,28.000000,0.965517,,,,False,no-signalling value = classical value (exact),
+harmonic major,7,stepwise,29,0,0.896552,26.000000,0.896552,,,,False,no-signalling value = classical value (exact),
+harmonic major,7,"stepwise, repeats allowed",29,0,0.965517,28.000000,0.965517,,,,False,no-signalling value = classical value (exact),
+pentatonic,5,stepwise,15,0,0.666667,10.000000,0.666667,,,,False,no-signalling value = classical value (exact),
+pentatonic,5,"stepwise, repeats allowed",15,0,0.866667,13.000000,0.866667,,,,False,no-signalling value = classical value (exact),
+whole tone,6,stepwise,18,0,1.000000,18.000000,,,,,False,perfect classical plan,
+whole tone,6,"stepwise, repeats allowed",18,0,1.000000,18.000000,,,,,False,perfect classical plan,
+octatonic,8,stepwise,36,0,0.888889,32.000000,0.888889,,,,False,no-signalling value = classical value (exact),
+octatonic,8,"stepwise, repeats allowed",36,0,0.888889,32.000000,0.888889,,,,False,no-signalling value = classical value (exact),
+chromatic,12,stepwise,72,12,0.666667,48.000000,0.750000,,,,False,"closed form: the largest Fourier coefficient is the constant or the alternating one, so a written plan is optimal",
+chromatic,12,"stepwise, repeats allowed",72,12,0.666667,48.000000,0.750000,0.670566,,0.666667,,undecided,level 1: optimal_inaccurate (CLARABEL)

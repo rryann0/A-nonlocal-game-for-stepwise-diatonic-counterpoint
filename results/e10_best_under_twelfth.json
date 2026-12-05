@@ -1,0 +1,68 @@
+{
+  "found_by": "search over 210 placements x 3 limits (Part C); largest gain among those with a perfect-twelfth limit",
+  "largest_gain_of_the_210_placements_under_a_twelfth": {
+    "proved": true,
+    "other_mirror_classes_compared": 119,
+    "settled_by": {
+      "exact no (gain 0)": 111,
+      "no-signalling bound": 5,
+      "level-1 bound": 3,
+      "level-1+AB bound": 0,
+      "not settled": 0
+    },
+    "largest_upper_bound_on_a_rival_gain_percentage_points": 1.7241379310344827,
+    "largest_upper_bound_on_a_rival_gain_exact": "1/58",
+    "leader_gain_percentage_points": 1.8163378177427472,
+    "leader_gain_exact_lower_bound": "1407661949515898596050388202358173950359557241869052740781562883/77500007749949826181760245993489063138480439933347248594900000000"
+  },
+  "lower_voice": [
+    "E3",
+    "F3",
+    "G3",
+    "A3",
+    "B3",
+    "C4",
+    "D4",
+    "E4"
+  ],
+  "upper_voice": [
+    "C4",
+    "D4",
+    "E4",
+    "F4",
+    "G4",
+    "A4",
+    "B4",
+    "C5"
+  ],
+  "largest_distance_allowed_semitones": 19,
+  "verticals": 31,
+  "dead_end_verticals": [
+    "F3-C4",
+    "E4-B4"
+  ],
+  "classical_value": 0.7741935483870968,
+  "classical_times_verticals": 24.0,
+  "classical_by_independent_brute_force": "24/31",
+  "entangled_value_explicit_strategy": 0.7923569489440193,
+  "entangled_times_verticals": 24.5630654172646,
+  "local_dimension": 2,
+  "schmidt_probabilities": [
+    0.5097069051846203,
+    0.4902930948153792
+  ],
+  "entanglement_ebits": 0.9997281099005401,
+  "certified_upper_bound": 0.7923570354281116,
+  "certified_upper_bound_exact_fraction": "432118063806451/545357767376896",
+  "certified_at_level": "1+AB",
+  "relaxation_value_returned_by_solver": 0.7923569319806889,
+  "solver_status": "optimal_inaccurate",
+  "moment_matrix_size": 49,
+  "no_signalling_value": 0.8064516129032252,
+  "no_signalling_wins_exact_upper_bound": "25",
+  "relaxation_level_1_solver_value": 0.7933703873405368,
+  "value_on_white_noise": 0.6290322580645157,
+  "visibility_needed_for_an_advantage": 0.8887896223215692,
+  "certified_upper_bound_times_verticals": 24.56306809827146,
+  "gap_between_certified_upper_bound_and_strategy": 8.64840923320287e-08
+}

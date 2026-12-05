@@ -1,0 +1,270 @@
+{
+  "cuts_of_the_entangled_strategy_by_one_direction": 28,
+  "verticals_won_by_those_cuts": {
+    "23": 14,
+    "22": 14
+  },
+  "optimal_plans_that_are_cuts": 14,
+  "verticals_won_by_an_optimal_plan": 23,
+  "fourier_sizes_k_0_to_3": [
+    0.5,
+    0.3570039093359232,
+    0.885398093619377,
+    0.5254697179990874
+  ],
+  "dominant_frequency": 2,
+  "angle_per_scale_step_degrees": 102.85714285714286,
+  "angle_per_fifth_degrees": 51.42857142857143,
+  "degrees_in_order_of_measurement_angle": [
+    "C",
+    "G",
+    "D",
+    "A",
+    "E",
+    "B",
+    "F"
+  ],
+  "that_order_is_the_circle_of_fifths": true,
+  "upper_voice_turned_by_degrees": 174.36181625012003,
+  "optimal_written_plans": 14,
+  "all_are_two_arcs_on_the_circle_of_fifths": true,
+  "all_have_the_upper_voice_opposite_to_the_lower": true,
+  "all_are_cuts_of_the_entangled_strategy_by_one_direction": true,
+  "arc_sizes": [
+    [
+      3,
+      4
+    ]
+  ],
+  "plans": [
+    {
+      "lower voice, in the order C G D A E B F": "+++---+",
+      "upper voice": "---+++-",
+      "sign changes around the circle (lower, upper)": [
+        2,
+        2
+      ],
+      "degrees going up (lower, upper)": [
+        4,
+        3
+      ],
+      "upper is the opposite of lower": true,
+      "cut direction (degrees)": 12.9
+    },
+    {
+      "lower voice, in the order C G D A E B F": "++++---",
+      "upper voice": "----+++",
+      "sign changes around the circle (lower, upper)": [
+        2,
+        2
+      ],
+      "degrees going up (lower, upper)": [
+        4,
+        3
+      ],
+      "upper is the opposite of lower": true,
+      "cut direction (degrees)": 64.3
+    },
+    {
+      "lower voice, in the order C G D A E B F": "+++----",
+      "upper voice": "---++++",
+      "sign changes around the circle (lower, upper)": [
+        2,
+        2
+      ],
+      "degrees going up (lower, upper)": [
+        3,
+        4
+      ],
+      "upper is the opposite of lower": true,
+      "cut direction (degrees)": 38.6
+    },
+    {
+      "lower voice, in the order C G D A E B F": "+---+++",
+      "upper voice": "-+++---",
+      "sign changes around the circle (lower, upper)": [
+        2,
+        2
+      ],
+      "degrees going up (lower, upper)": [
+        4,
+        3
+      ],
+      "upper is the opposite of lower": true,
+      "cut direction (degrees)": 270.05
+    },
+    {
+      "lower voice, in the order C G D A E B F": "++---++",
+      "upper voice": "--+++--",
+      "sign changes around the circle (lower, upper)": [
+        2,
+        2
+      ],
+      "degrees going up (lower, upper)": [
+        4,
+        3
+      ],
+      "upper is the opposite of lower": true,
+      "cut direction (degrees)": 321.45
+    },
+    {
+      "lower voice, in the order C G D A E B F": "++----+",
+      "upper voice": "--++++-",
+      "sign changes around the circle (lower, upper)": [
+        2,
+        2
+      ],
+      "degrees going up (lower, upper)": [
+        3,
+        4
+      ],
+      "upper is the opposite of lower": true,
+      "cut direction (degrees)": 0.0
+    },
+    {
+      "lower voice, in the order C G D A E B F": "+----++",
+      "upper voice": "-++++--",
+      "sign changes around the circle (lower, upper)": [
+        2,
+        2
+      ],
+      "degrees going up (lower, upper)": [
+        3,
+        4
+      ],
+      "upper is the opposite of lower": true,
+      "cut direction (degrees)": 295.75
+    },
+    {
+      "lower voice, in the order C G D A E B F": "-++++--",
+      "upper voice": "+----++",
+      "sign changes around the circle (lower, upper)": [
+        2,
+        2
+      ],
+      "degrees going up (lower, upper)": [
+        4,
+        3
+      ],
+      "upper is the opposite of lower": true,
+      "cut direction (degrees)": 115.75
+    },
+    {
+      "lower voice, in the order C G D A E B F": "--++++-",
+      "upper voice": "++----+",
+      "sign changes around the circle (lower, upper)": [
+        2,
+        2
+      ],
+      "degrees going up (lower, upper)": [
+        4,
+        3
+      ],
+      "upper is the opposite of lower": true,
+      "cut direction (degrees)": 167.15
+    },
+    {
+      "lower voice, in the order C G D A E B F": "--+++--",
+      "upper voice": "++---++",
+      "sign changes around the circle (lower, upper)": [
+        2,
+        2
+      ],
+      "degrees going up (lower, upper)": [
+        3,
+        4
+      ],
+      "upper is the opposite of lower": true,
+      "cut direction (degrees)": 141.45
+    },
+    {
+      "lower voice, in the order C G D A E B F": "-+++---",
+      "upper voice": "+---+++",
+      "sign changes around the circle (lower, upper)": [
+        2,
+        2
+      ],
+      "degrees going up (lower, upper)": [
+        3,
+        4
+      ],
+      "upper is the opposite of lower": true,
+      "cut direction (degrees)": 90.05
+    },
+    {
+      "lower voice, in the order C G D A E B F": "---++++",
+      "upper voice": "+++----",
+      "sign changes around the circle (lower, upper)": [
+        2,
+        2
+      ],
+      "degrees going up (lower, upper)": [
+        4,
+        3
+      ],
+      "upper is the opposite of lower": true,
+      "cut direction (degrees)": 218.6
+    },
+    {
+      "lower voice, in the order C G D A E B F": "----+++",
+      "upper voice": "++++---",
+      "sign changes around the circle (lower, upper)": [
+        2,
+        2
+      ],
+      "degrees going up (lower, upper)": [
+        3,
+        4
+      ],
+      "upper is the opposite of lower": true,
+      "cut direction (degrees)": 244.3
+    },
+    {
+      "lower voice, in the order C G D A E B F": "---+++-",
+      "upper voice": "+++---+",
+      "sign changes around the circle (lower, upper)": [
+        2,
+        2
+      ],
+      "degrees going up (lower, upper)": [
+        3,
+        4
+      ],
+      "upper is the opposite of lower": true,
+      "cut direction (degrees)": 192.9
+    }
+  ],
+  "gap_to_the_second_largest_fourier_coefficient": 0.3599283756202897,
+  "forced_correlations_check": [
+    {
+      "value within this of the optimum": 0.001,
+      "largest deviation of a correlation from the forced value": 0.4524924891445607,
+      "deviation / sqrt(slack)": 14.309068898158273,
+      "solves that failed (of 98)": 0
+    },
+    {
+      "value within this of the optimum": 0.0001,
+      "largest deviation of a correlation from the forced value": 0.14284539383021155,
+      "deviation / sqrt(slack)": 14.284539383021155,
+      "solves that failed (of 98)": 0
+    },
+    {
+      "value within this of the optimum": 1e-05,
+      "largest deviation of a correlation from the forced value": 0.04501810440127371,
+      "deviation / sqrt(slack)": 14.235974585127565,
+      "solves that failed (of 98)": 0
+    },
+    {
+      "value within this of the optimum": 1e-06,
+      "largest deviation of a correlation from the forced value": 0.014211507560033101,
+      "deviation / sqrt(slack)": 14.211507560033102,
+      "solves that failed (of 98)": 8
+    },
+    {
+      "value within this of the optimum": 1e-07,
+      "largest deviation of a correlation from the forced value": 0.004491343949493493,
+      "deviation / sqrt(slack)": 14.20287663561569,
+      "solves that failed (of 98)": 3
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "verticals": 28,
+  "is_an_xor_game_largest_marginal_coefficient": 0.0,
+  "constant_times_verticals": 17.499999999999996,
+  "interval_profile_times_verticals": {
+    "octave": -0.5,
+    "fifth": -0.25,
+    "sixth": 0.25,
+    "third": 0.0
+  },
+  "eigenvalue_magnitudes_times_verticals": [
+    0.5,
+    0.357003909,
+    0.885398094,
+    0.525469718,
+    0.525469718,
+    0.885398094,
+    0.357003909
+  ],
+  "best_fourier_mode_k": 2,
+  "second_best_is_the_mirror_mode": 5,
+  "largest_eigenvalue_times_verticals": 0.8853980936193769,
+  "closed_form_for_it": 0.8853980936193772,
+  "closed_form_error": 2.220446049250313e-16,
+  "classical_value": 0.8214285714285714,
+  "classical_times_verticals": 23.0,
+  "classical_by_independent_brute_force": 23,
+  "number_of_optimal_plans": 14,
+  "wins_by_kind_over_all_optimal_plans": {
+    "octaves 7, thirds 7, fifths 3, sixths 6": 7,
+    "octaves 7, thirds 7, fifths 2, sixths 7": 7
+  },
+  "plans_by_number_of_verticals_won": {
+    "12": 14,
+    "13": 70,
+    "14": 352,
+    "15": 1372,
+    "16": 2590,
+    "17": 3794,
+    "18": 3794,
+    "19": 2590,
+    "20": 1372,
+    "21": 352,
+    "22": 70,
+    "23": 14
+  },
+  "classical_plan_lower_moves_by_degree": [
+    "up",
+    "up",
+    "down",
+    "up",
+    "up",
+    "down",
+    "down"
+  ],
+  "classical_plan_upper_moves_by_degree": [
+    "down",
+    "down",
+    "up",
+    "down",
+    "down",
+    "up",
+    "up"
+  ],
+  "entangled_value_closed_form": 0.8463495234048442,
+  "entangled_times_verticals": 23.697786655335637,
+  "entangled_value_of_the_explicit_strategy": 0.8463495234048436,
+  "relaxation_level_1_solver_value": 0.8463494032078396,
+  "relaxation_level_1_plus_AB_solver_value": 0.8463495066504857,
+  "certified_upper_bound": 0.8463495234168579,
+  "certified_upper_bound_exact_fraction": "416895871687461/492581209243648",
+  "certified_at_level": "1",
+  "relaxation_value_returned_by_solver": 0.8463495234046505,
+  "solver_status": "optimal_inaccurate",
+  "moment_matrix_size": 15,
+  "no_signalling_value": 0.8750000000000008,
+  "strategy": {
+    "state": "(|00> + |11>)/sqrt(2)",
+    "angle_step_per_scale_degree_rad": 1.7951958020513104,
+    "phase_of_upper_voice_rad": 3.043187783321947,
+    "angles_lower_rad": [
+      0.0,
+      1.7951958020513104,
+      3.5903916041026207,
+      5.385587406153931,
+      7.180783208205241,
+      8.975979010256552,
+      10.771174812307862
+    ],
+    "angles_upper_rad": [
+      3.043187783321947,
+      4.838383585373258,
+      6.633579387424568,
+      8.428775189475878,
+      10.223970991527189,
+      12.0191667935785,
+      13.81436259562981
+    ]
+  },
+  "win_probability_by_interval": {
+    "octave": {
+      "classical plan": 1.0,
+      "entangled": 0.9975810732991421,
+      "count": 7
+    },
+    "third": {
+      "classical plan": 1.0,
+      "entangled": 1.0,
+      "count": 7
+    },
+    "fifth": {
+      "classical plan": 0.42857142857142855,
+      "entangled": 0.4243213416844807,
+      "count": 7
+    },
+    "sixth": {
+      "classical plan": 0.8571428571428571,
+      "entangled": 0.9634956786357545,
+      "count": 7
+    }
+  },
+  "value_on_white_noise": 0.6250000000000001,
+  "visibility_needed_for_an_advantage": 0.8874135729188253
+}

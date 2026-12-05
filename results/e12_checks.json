@@ -1,0 +1,31 @@
+{
+  "systems_checked_exhaustively_n_3_to_6": 1076,
+  "random_systems_checked_n_7_to_10": 200,
+  "largest_single_voice_coefficient": 3.469446951953614e-18,
+  "largest_error_of_the_circulant_form": 2.220446049250313e-16,
+  "largest_gap_between_explicit_strategy_and_closed_form": 2.6645352591003757e-15,
+  "largest_error_of_the_classical_value": 2.220446049250313e-16,
+  "systems_with_an_exactly_checked_upper_bound": 30,
+  "certified_upper_bound_minus_closed_form_min": 5.147549053674538e-12,
+  "certified_upper_bound_minus_closed_form_max": 3.292337402704959e-09,
+  "seven_degrees": {
+    "labelled_systems_with_a_larger_gain": 784,
+    "labelled_systems_with_the_same_gain_itself_included": 28,
+    "different_games": 314,
+    "different_games_with_an_advantage": 182,
+    "different_games_with_a_larger_gain": 112,
+    "different_games_with_the_same_gain_itself_included": 4,
+    "advantage_systems_by_dominant_frequency": {
+      "1 (order of scale steps)": 329,
+      "2 (order of fifths)": 434,
+      "3 (order of thirds)": 511,
+      "more than one pair": 0
+    }
+  },
+  "systems_classified": 797138,
+  "criterion_contradicted_in": 0,
+  "systems_under_the_hypothesis_of_C12_3": 353625,
+  "of_these_without_an_advantage": 0,
+  "counterpoint_system_rank_among_seven_degree_systems_with_an_advantage": 785,
+  "seven_degree_systems_with_an_advantage": 1274
+}

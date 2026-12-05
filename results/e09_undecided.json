@@ -1,0 +1,26 @@
+{
+  "shared two octaves C3-C5 | strict (both voices must move)": {
+    "classical_value": 0.9636363636363638,
+    "relaxation_level_1_solver_value": 0.9697534683124499,
+    "no_signalling_value": 0.9939393939393962,
+    "best_entangled_value_found": 0.9636363606216598,
+    "see_saw_restarts": 100,
+    "local_dimensions": [
+      2,
+      3
+    ],
+    "better_than_classical": false
+  },
+  "pitch-class circle, chromatic | stepwise, repeats allowed": {
+    "classical_value": 0.6666666666666667,
+    "relaxation_level_1_solver_value": 0.6705662986371687,
+    "no_signalling_value": 0.7499999999999983,
+    "best_entangled_value_found": 0.6666666444291547,
+    "see_saw_restarts": 100,
+    "local_dimensions": [
+      2,
+      3
+    ],
+    "better_than_classical": false
+  }
+}

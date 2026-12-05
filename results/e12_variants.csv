@@ -1,0 +1,13 @@
+degrees,rules,consonant,perfect,verticals,classical,classical value,entangled,gain (percentage points),|kappa^(0)|,largest |kappa^(k)|,at k,criterion,kappa
+7,"counterpoint rules: thirds and sixths imperfect, octave and fifth perfect",0 2 4 5,0 4,28,23/28,0.821429,0.846350,2.492095,0.500000,0.885398,2 5,advantage,-1/2 0 0 0 -1/4 1/4 0
+7,parallel fifths allowed (only the octave perfect),0 2 4 5,0,28,13/14,0.928571,0.964157,3.558515,0.000000,0.856626,1 6,advantage,-1/2 0 0 0 1/4 1/4 0
+7,parallel octaves allowed (only the fifth perfect),0 2 4 5,4,28,6/7,0.857143,0.871866,1.472313,0.000000,0.487464,3 4,advantage,0 0 0 0 -1/4 1/4 0
+7,all parallels allowed (no perfect consonance),0 2 4 5,,28,1/1,1.000000,1.000000,0.000000,0.500000,0.500000,0,none: coefficients of one sign,0 0 0 0 1/4 1/4 0
+7,no parallels at all (every consonance perfect),0 2 4 5,0 2 4 5,28,3/4,0.750000,0.750000,0.000000,1.500000,1.500000,0,none: coefficients of one sign,-1/2 0 -1/2 0 -1/4 -1/4 0
+7,"fourth also consonant, and perfect",0 2 3 4 5,0 3 4,35,4/5,0.800000,0.800000,0.000000,1.000000,1.000000,0,none: coefficients of one sign,-1/2 0 0 -1/4 -1/4 0 0
+7,"fourth also consonant, imperfect",0 2 3 4 5,0 4,35,4/5,0.800000,0.839660,3.965974,0.500000,0.698299,3 4,advantage,-1/2 0 0 1/4 -1/4 0 0
+7,"no octaves or unisons: thirds, fifths, sixths",2 4 5,4,21,5/7,0.714286,0.778712,6.442636,0.500000,0.836136,2 5,advantage,0 0 1/4 0 -1/4 1/2 0
+7,thirds and sixths only,2 5,,14,1/1,1.000000,1.000000,0.000000,1.000000,1.000000,0,none: coefficients of one sign,0 0 1/2 0 0 1/2 0
+12,"twelve pitch classes, semitone steps: counterpoint rules",0 3 4 7 8 9,0 7,72,2/3,0.666667,0.666667,0.000000,1.500000,1.500000,0,none: frequency 0 dominant,0 0 0 1/2 1/2 0 0 -1/4 1/2 1/4 0 0
+12,"twelve pitch classes: fourth also consonant, and perfect",0 3 4 5 7 8 9,0 5 7,84,5/7,0.714286,0.714286,0.000000,0.500000,1.500000,2 6 10,none: frequency n/2 dominant,0 0 0 1/4 1/2 -1/2 0 -1/2 1/2 1/4 0 0
+12,twelve pitch classes: only the octave perfect,0 3 4 7 8 9,0,72,5/6,0.833333,0.833333,-0.000000,2.000000,2.000000,0,none: coefficients of one sign,0 0 0 1/2 1/2 0 0 1/4 1/2 1/4 0 0

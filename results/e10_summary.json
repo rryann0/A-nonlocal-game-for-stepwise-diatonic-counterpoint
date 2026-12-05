@@ -1,0 +1,212 @@
+{
+  "placements": 210,
+  "games": 630,
+  "by_limit": {
+    "none": {
+      "yes": 25,
+      "no": 181,
+      "below 1e-6": 2,
+      "undecided": 2
+    },
+    "perfect twelfth": {
+      "yes": 12,
+      "no": 194,
+      "below 1e-6": 4,
+      "undecided": 0
+    },
+    "major tenth": {
+      "yes": 18,
+      "no": 182,
+      "below 1e-6": 10,
+      "undecided": 0
+    }
+  },
+  "mirror_classes_by_limit": {
+    "none": {
+      "classes": 120,
+      "yes": 14,
+      "no": 104,
+      "below 1e-6": 1,
+      "undecided": 1
+    },
+    "perfect twelfth": {
+      "classes": 120,
+      "yes": 7,
+      "no": 111,
+      "below 1e-6": 2,
+      "undecided": 0
+    },
+    "major tenth": {
+      "classes": 120,
+      "yes": 10,
+      "no": 105,
+      "below 1e-6": 5,
+      "undecided": 0
+    }
+  },
+  "different_games_at_most_by_limit": {
+    "none": {
+      "signatures": 115,
+      "with an advantage": 14,
+      "signatures shared by more than one mirror class": 5,
+      "verdicts of those": [
+        "no"
+      ],
+      "example": [
+        "8: C3-C4 / C3-C4",
+        "8: D3-D4 / D3-D4",
+        "8: E3-E4 / E3-E4"
+      ]
+    },
+    "perfect twelfth": {
+      "signatures": 107,
+      "with an advantage": 7,
+      "signatures shared by more than one mirror class": 13,
+      "verdicts of those": [
+        "no"
+      ],
+      "example": [
+        "8: C3-C4 / C3-C4",
+        "8: D3-D4 / D3-D4",
+        "8: E3-E4 / E3-E4"
+      ]
+    },
+    "major tenth": {
+      "signatures": 83,
+      "with an advantage": 10,
+      "signatures shared by more than one mirror class": 17,
+      "verdicts of those": [
+        "no"
+      ],
+      "example": [
+        "8: C3-C4 / C3-C4",
+        "8: D3-D4 / D3-D4",
+        "8: E3-E4 / E3-E4"
+      ]
+    }
+  },
+  "smallest_exact_gain_of_a_stored_strategy": 3.5804612462416243e-06,
+  "mirror_pairs_with_a_transferred_verdict_or_value": 2,
+  "decided_by": {
+    "none": {
+      "no-signalling value = classical value (exact)": 181,
+      "explicit entangled strategy": 24,
+      "undecided": 2,
+      "exactly checked upper bound within 1e-6 of the classical value": 2,
+      "explicit entangled strategy (for its mirror image, the same game)": 1
+    },
+    "perfect twelfth": {
+      "no-signalling value = classical value (exact)": 194,
+      "explicit entangled strategy": 12,
+      "exactly checked upper bound within 1e-6 of the classical value": 4
+    },
+    "major tenth": {
+      "no-signalling value = classical value (exact)": 166,
+      "explicit entangled strategy": 17,
+      "a written plan wins every vertical": 16,
+      "exactly checked upper bound within 1e-6 of the classical value": 10,
+      "explicit entangled strategy (for its mirror image, the same game)": 1
+    }
+  },
+  "positives_also_positive_without_a_limit": {
+    "perfect twelfth": 5,
+    "major tenth": 2
+  },
+  "positives_by_local_dimension": {
+    "2": 46,
+    "3": 9
+  },
+  "positives_with_a_gain_below_0.01_points": 4,
+  "strategies_stored": 53,
+  "declared_placement_first_limit_with_an_advantage_semitones": 21,
+  "best_by_limit": {
+    "none": {
+      "lower_voice": "E3-E4",
+      "upper_voice": "C4-C5",
+      "mirror_image": "itself",
+      "verticals": 32,
+      "classical_times_verticals": 24.0,
+      "achieved_times_verticals": 24.563065417264607,
+      "certified_upper_bound_times_verticals": 24.56306872519696,
+      "certified_minus_achieved": 1.0337288602890737e-07,
+      "gain_percentage_points": 1.7595794289518962,
+      "largest_gain_of_the_search": {
+        "proved": true,
+        "other_mirror_classes_compared": 119,
+        "settled_by": {
+          "exact no (gain 0)": 104,
+          "no-signalling bound": 10,
+          "level-1 bound": 5,
+          "level-1+AB bound": 0,
+          "not settled": 0
+        },
+        "largest_upper_bound_on_a_rival_gain_percentage_points": 1.7241379310344827,
+        "largest_upper_bound_on_a_rival_gain_exact": "1/58",
+        "leader_gain_percentage_points": 1.7595772609382863,
+        "leader_gain_exact_lower_bound": "1407661949515898596050388202358173950359557241869052740781562883/80000007999948207671494447477150000659076583157003611452800000000"
+      }
+    },
+    "perfect twelfth": {
+      "lower_voice": "E3-E4",
+      "upper_voice": "C4-C5",
+      "mirror_image": "itself",
+      "verticals": 31,
+      "classical_times_verticals": 24.0,
+      "achieved_times_verticals": 24.5630654172646,
+      "certified_upper_bound_times_verticals": 24.56306809827146,
+      "certified_minus_achieved": 8.64840923320287e-08,
+      "gain_percentage_points": 1.816340055692256,
+      "largest_gain_of_the_search": {
+        "proved": true,
+        "other_mirror_classes_compared": 119,
+        "settled_by": {
+          "exact no (gain 0)": 111,
+          "no-signalling bound": 5,
+          "level-1 bound": 3,
+          "level-1+AB bound": 0,
+          "not settled": 0
+        },
+        "largest_upper_bound_on_a_rival_gain_percentage_points": 1.7241379310344827,
+        "largest_upper_bound_on_a_rival_gain_exact": "1/58",
+        "leader_gain_percentage_points": 1.8163378177427472,
+        "leader_gain_exact_lower_bound": "1407661949515898596050388202358173950359557241869052740781562883/77500007749949826181760245993489063138480439933347248594900000000"
+      }
+    },
+    "major tenth": {
+      "lower_voice": "E3-G4",
+      "upper_voice": "A3-C5",
+      "mirror_image": "itself",
+      "verticals": 35,
+      "classical_times_verticals": 28.0,
+      "achieved_times_verticals": 28.474147870051176,
+      "certified_upper_bound_times_verticals": 28.474159631800777,
+      "certified_minus_achieved": 3.360499886140289e-07,
+      "gain_percentage_points": 1.3547082001462152,
+      "largest_gain_of_the_search": {
+        "proved": true,
+        "other_mirror_classes_compared": 119,
+        "settled_by": {
+          "exact no (gain 0)": 105,
+          "no-signalling bound": 5,
+          "level-1 bound": 8,
+          "level-1+AB bound": 1,
+          "not settled": 0
+        },
+        "largest_upper_bound_on_a_rival_gain_percentage_points": 1.3513513513513513,
+        "largest_upper_bound_on_a_rival_gain_exact": "1/74",
+        "leader_gain_percentage_points": 1.3547058466814694,
+        "leader_gain_exact_lower_bound": "329268808521245883377311311671210354704034405733512873/24305557500016200197304272659309891082347278214250000000"
+      }
+    }
+  },
+  "declared_family_by_limit": {
+    "perfect twelfth": {
+      "no": 10,
+      "undecided": 2
+    },
+    "major tenth": {
+      "no": 9,
+      "undecided": 3
+    }
+  }
+}

@@ -1,0 +1,591 @@
+% A Nonlocal Game for Stepwise Diatonic Counterpoint -- draft, revised after the third review (REVIEW3_RESPONSE.md).
+% Every number in this file is checked against the files in ../results by check_numbers.py (this folder).
+% Build:  latexmk -pdf paper, or pdflatex paper three times  (in this folder; the figures are read from ../results/figures)
+\documentclass[10pt,twocolumn]{article}
+\usepackage[letterpaper,top=0.72in,bottom=0.78in,left=0.68in,right=0.68in,columnsep=0.25in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{abstract}
+\usepackage[font=small,labelfont=bf]{caption}
+\usepackage[hang,flushmargin]{footmisc}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue!45!black]{hyperref}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}
+\newtheorem{proposition}{Proposition}
+
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\kh}{\hat\kappa}
+\newcommand{\todo}[1]{\textcolor{red}{[#1]}}
+% Draft marks: a dagger on every reference that was not read in full while this draft was prepared.
+% Set \draftmarksfalse only when each of them has been read.
+\newif\ifdraftmarks \draftmarkstrue
+\newcommand{\unread}{\ifdraftmarks\textsuperscript{\textdagger}\fi}
+% \jref{DOI}{journal reference}: the journal reference is a link to the DOI.
+\newcommand{\jref}[2]{\href{https://doi.org/\detokenize{#1}}{#2}}
+
+\setlength{\abovecaptionskip}{4pt}
+\setlength{\textfloatsep}{10pt plus 2pt minus 2pt}
+\setlength{\dbltextfloatsep}{10pt plus 2pt minus 2pt}
+\renewcommand{\abstractnamefont}{\normalfont\small\bfseries}
+\renewcommand{\abstracttextfont}{\normalfont\small}
+\renewcommand{\footnotelayout}{\raggedright}
+\makeatletter
+\renewcommand{\section}{\@startsection{section}{1}{\z@}{-1.6ex plus -.5ex minus -.2ex}{0.9ex plus .2ex}{\normalfont\large\bfseries}}
+\renewcommand{\paragraph}{\@startsection{paragraph}{4}{\z@}{1.0ex plus .4ex minus .2ex}{-0.8em}{\normalfont\normalsize\bfseries}}
+\makeatother
+
+\title{\vspace{-1.4em}\textbf{A Nonlocal Game for Stepwise Diatonic Counterpoint}}
+\author{Ryan Lee\thanks{Independent researcher, Torrance, California, USA; \texttt{ryanelee00@gmail.com}}}
+\date{\small Draft of 5 December 2026. Not peer reviewed.}
+
+\begin{document}
+
+\twocolumn[
+\maketitle
+\vspace{-1.8em}
+\begin{onecolabstract}
+\noindent
+Can two voices that cannot hear each other keep the rules of counterpoint more often with shared entanglement than
+with any plan agreed beforehand? We pose one move of two-voice, note-against-note counterpoint as a nonlocal game, and
+in that sense study entanglement as a model for the harmonic relationship between two voices. A referee draws a
+consonant interval on the diatonic scale and tells each voice only its own scale degree. Each voice moves one step up
+or down, and the pair wins if the move obeys the rules: a consonant arrival, no parallel perfect consonances, no
+similar motion into a perfect consonance. Voices that follow any pre-agreed plan win at most 23 of the 28 cases
+($82.14\%$). Voices that share one maximally entangled pair of qubits win
+$\tfrac58+\tfrac14\sqrt{\tfrac18+\cos^4(\pi/7)}\approx84.63\%$, and no quantum strategy does better. The value comes
+from a closed form that holds for every choice of consonant and perfect intervals on a cyclic scale, set by the
+largest Fourier coefficient of a signed \emph{interval profile} of the rules. At the diatonic optimum the correlations
+between the voices are forced, and the measurement directions order the seven notes by fifths. Without the ban on
+parallel octaves the expected score is an affine function of the score in the odd cycle game; the ban is what moves
+the optimum to the circle of fifths. With exact interval sizes in C major the advantage remains ($85.19\%$ against $86.55\%$); with pitch
+ranges it depends on where the ranges lie. Most variants have none: 22 of the 30 games surveyed, and 194 of 210
+placements of two ranges under the textbook limit on the distance between the voices. Each claim rests on a proof, an
+exhaustive enumeration, an explicit strategy or a bound checked in exact arithmetic. Nothing was run on a quantum
+computer, and no speed-up is claimed.
+\end{onecolabstract}
+\vspace{0.5em}
+]
+\saythanks
+
+\section{Introduction}
+
+Quantum states and quantum computers have been used to represent, compose and sonify
+music~\cite{putz,miranda,dobrian}, a Bell test has been turned into music~\cite{dedios}, and quantum search has been
+applied to rule-based composition~\cite{kirke}. This paper asks a narrower question, one with an exact answer. Two
+voices must each choose their next note knowing only their own current note. Can shared entanglement make them obey
+the rules of counterpoint more often than any plan they could agree on beforehand?
+
+The setting is a nonlocal game~\cite{cleve}: a referee asks each player a private question, the players cannot
+communicate, and a rule decides whether their two answers win. Here the questions are notes, the answers are melodic
+steps, and the rule is taken from first-species counterpoint as the textbooks teach it~\cite{fux,omt}; the game is one
+move, not a composition. On the seven degrees of the diatonic scale the best pre-agreed plan wins 23 of 28 cases and
+entangled voices win $84.63\%$; both numbers are exact (Sections~\ref{sec:game} and~\ref{sec:value}). The value is one
+instance of a formula for every system of consonant and perfect intervals on a cyclic scale. The formula gives
+criteria for when entanglement helps, complete when the number of degrees is not divisible by 4, and for the diatonic
+rules an optimum that orders the notes by fifths (Section~\ref{sec:why}). Section~\ref{sec:real} asks how much
+survives exact interval sizes and pitch ranges; Section~\ref{sec:limits} lists what the result does not show.
+
+\paragraph{Related work.} Counterpoint has been called a game before. Samory et al.~\cite{samory} extract rules from
+treatises and enumerate the lines that satisfy them, with ``game'' as a framing word: the model they study has no
+players with private information and no payoff. The counterpoint model of Mazzola and co-workers~\cite{ccw} also
+starts from a division of the interval classes into consonances and dissonances, and varies it; we have not compared
+its rule sets with ours. Closest to this work, Souma~\cite{souma} fits a quantum game of the
+Eisert--Wilkens--Lewenstein kind to two of Bach's Inventions: each voice's note is coded as a chord tone or not in one
+of two harmonic contexts, and the payoff is a CHSH expression. That model has no referee who draws private notes and
+judges the voices' moves, and its payoff is not derived from counterpoint rules. To our knowledge, counterpoint rules
+have not been posed before as the winning condition of a nonlocal game. The mathematics we use is known. The quantum
+value of a correlation expression is bounded by the largest singular value of its coefficient matrix, with a
+necessary and sufficient condition for the bound to be reached~\cite{epping,tsirelson80,tsirelson87}; the closest
+earlier games are the chained Bell inequalities~\cite{bc,wehner} and the odd cycle game~\cite{cleve}, to whose score
+ours reduces when parallel octaves are allowed (Section~\ref{sec:value}). Conditions under which such
+games have no quantum advantage are given in~\cite{ramanathan}. What is specific to this work is the reduction of a
+rule set to such an expression, the criteria it yields for rule sets, a census of all small systems, and the reading
+of the optimum.
+
+\section{The game}\label{sec:game}
+
+Scale degrees are the integers modulo~7 (C${}=0$, \dots, B${}=6$). A \emph{vertical} is a pair $(l,u)$ of a lower and
+an upper degree whose generic interval~\cite{clough} $d=u-l \bmod 7$ is a consonance: an octave ($d=0$; the voices
+sound in different octaves), a third ($2$), a fifth ($4$) or a sixth ($5$). Octaves and fifths are \emph{perfect}, thirds and sixths
+\emph{imperfect}. The referee draws one of the 28 verticals uniformly at random, tells the lower voice $l$ and the
+upper voice $u$, and each voice answers by moving one scale step up or down. They win if the move obeys three rules of
+first species:
+\begin{description}\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}\setlength{\topsep}{2pt}
+\item[R1] the new vertical is consonant;
+\item[R2] a perfect consonance is not repeated (no parallel octaves or fifths);
+\item[R3] a perfect consonance is not entered by similar motion.
+\end{description}
+Table~\ref{tab:wins} lists the winning moves. In this game R3 never decides a move: voices that step the same way keep
+their generic interval, so similar motion into a perfect consonance repeats it, which R2 forbids. (R3 matters in other
+scales and once the voices may leap.) The voices may agree on anything beforehand but cannot communicate once the
+referee has spoken. A \emph{written plan} fixes each voice's answer on each degree; shared randomness is a mixture
+of written plans and cannot do better than the best of them. Entangled voices share a quantum state, and each
+measures its half in a way that depends on its own degree.
+
+\begin{table}[t]
+\centering
+\caption{Winning moves in the generic diatonic game, written (lower voice, upper voice).}\label{tab:wins}
+\small
+\begin{tabular}{@{}ll@{}}
+\toprule
+Interval asked & Winning moves\\
+\midrule
+octave (perfect) & (up, down) and (down, up)\\
+third (imperfect) & all four\\
+fifth (perfect) & (up, down) only\\
+sixth (imperfect) & all but (up, down)\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The game is a single move of note-against-note writing: there is no cantus firmus, and both voices must step. Two
+further simplifications are lifted in Section~\ref{sec:real}: the diminished fifth from B to F counts as a fifth, and
+the voices have no register. One mind that knew both notes could always find a legal move, so the game
+measures the cost of each voice not knowing the other's note, and nothing else about counterpoint.
+
+\section{The value}\label{sec:value}
+
+We solve a family of games at once. Let the scale have $n\ge3$ degrees, $\Z_n$. Fix a non-empty set
+$C\subseteq\Z_n$ of consonant interval classes and a subset $P\subseteq C$ of perfect ones. The referee draws a
+degree $l$ and an interval $d\in C$ uniformly and tells the lower voice $l$ and the upper voice $u=l+d$. The voices
+answer $a,b\in\{+1,-1\}$ (one degree up or down), the interval becomes $d'=d+b-a$, and the move wins if R1: $d'\in C$;
+R2: $d\in P$ implies $d'\ne d$; R3: $d'\in P$ implies $a\ne b$. For $d\in C$ let $s_d=1$ if $d$ is imperfect and $0$
+if it is perfect, $i_d=1$ if $d-2\in C$ and $o_d=1$ if $d+2\in C$ (each $0$ otherwise). The \emph{interval profile}
+of the rules is
+\[
+\kappa_d=\tfrac12 s_d-\tfrac14(i_d+o_d)\ \ (d\in C),\qquad \kappa_d=0\ \ (d\notin C),
+\]
+with Fourier transform $\kh(k)=\sum_d\kappa_d\,\omega^{kd}$, $\omega=e^{2\pi i/n}$.
+
+\begin{lemma}\label{lem:wins}
+A move wins if and only if $a=b$ and $s_d=1$, or $(a,b)=(+1,-1)$ and $i_d=1$, or $(a,b)=(-1,+1)$ and $o_d=1$. The
+indicator of a win is therefore
+\[
+\tfrac12 s_d+\tfrac14(i_d+o_d)\;+\;\kappa_d\,ab\;+\;\tfrac14(i_d-o_d)(a-b).
+\]
+\end{lemma}
+\begin{proof}
+If $a=b$ the interval is unchanged, R1 holds, and R2 and R3 both ask that $d$ be imperfect. If $(a,b)=(+1,-1)$ then
+$d'=d-2\neq d$ because $n\ge3$, so R2 holds, R3 holds because the motion is contrary, and R1 asks that $i_d=1$;
+likewise for $(-1,+1)$. The indicator is $s_d(1+ab)/2+i_d(1+a)(1-b)/4+o_d(1-a)(1+b)/4$.
+\end{proof}
+
+\begin{theorem}\label{thm:value}
+For every behaviour without signalling, and so for all written plans and all entangled strategies,
+\[
+\Pr[\mathrm{win}]=c_0+\frac{1}{n|C|}\sum_{l\in\Z_n}\sum_{d\in C}\kappa_d\,E(l,l+d),
+\]
+where $E(l,u)$ is the expectation of $ab$ on the vertical $(l,u)$ and
+$c_0=\frac{1}{|C|}\sum_{d\in C}\bigl[\tfrac12s_d+\tfrac14(i_d+o_d)\bigr]$. Consequently:
+\begin{enumerate}\setlength{\itemsep}{1pt}\setlength{\topsep}{2pt}
+\item[(a)] the classical value is $c_0+\max_a\sum_u\bigl|\sum_l\kappa_{u-l}\,a_l\bigr|/(n|C|)$, the maximum
+taken over the plans $a\in\{\pm1\}^n$ of the lower voice;
+\item[(b)] the entangled value is $c_0+\max_k|\kh(k)|/|C|$. If $\kappa\ne0$ it is reached with one maximally
+entangled pair of qubits: for any $k$ at which $|\kh(k)|$ is largest, the voice on degree $j$ measures
+$\cos\theta\,Z+\sin\theta\,X$ (outcome $+1$ means ``up'') at $\theta=2\pi kj/n$ for the lower voice and
+$\theta=2\pi kj/n-\arg\kh(k)$ for the upper.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+Without signalling the mean of $a$ depends on $l$ alone and the mean of $b$ on $u$ alone. Summed over $l$ at fixed
+$d$, the last term of Lemma~\ref{lem:wins} is therefore $i_d-o_d$ times a quantity that does not depend on $d$, and
+$\sum_{d\in C}(i_d-o_d)=0$: the first sum counts the pairs $(d,d-2)$ in $C\times C$, the second the pairs
+$(d,d+2)$, and exchanging the entries of a pair maps one set onto the other. So no term depends on one voice alone.
+(a) For a given plan of the lower voice the best reply is $b_u=\operatorname{sign}\sum_l\kappa_{u-l}a_l$. (b) The
+correlations of an entangled strategy are inner products $x_l\cdot y_u$ of real vectors of norm at most
+1~\cite{tsirelson80,tsirelson87}, and $\sum_{l,u}K_{lu}\,x_l\cdot y_u\le n\|K\|$ for the matrix
+$K_{lu}=\kappa_{u-l}$~\cite{epping}. $K$ is circulant, so its largest singular value is $\max_k|\kh(k)|$. On
+$(|00\rangle+|11\rangle)/\sqrt2$ the two observables at angles $\theta,\theta'$ have correlation
+$\cos(\theta'-\theta)$, so with the stated angles
+$\sum_d\kappa_d E(l,l+d)=\operatorname{Re}\bigl[e^{-i\arg\kh(k)}\kh(k)\bigr]=|\kh(k)|$ for every $l$.
+\end{proof}
+
+\begin{corollary}[the diatonic game]\label{cor:diatonic}
+For $n=7$, $C=\{0,2,4,5\}$ and $P=\{0,4\}$ the profile is $-\tfrac12$ at the octave, $0$ at the third, $-\tfrac14$ at
+the fifth and $+\tfrac14$ at the sixth, $c_0=\tfrac58$, and $|\kh(k)|=0.500,\,0.357,\,0.885,\,0.525$ for
+$k=0,1,2,3$. The entangled value is
+\[
+\tfrac58+\tfrac14L\approx0.846350,\qquad L=|\kh(2)|=\sqrt{\tfrac18+\cos^4\tfrac{\pi}{7}},
+\]
+and the classical value is $23/28\approx0.821429$.
+\end{corollary}
+\begin{proof}
+The first claims are substitutions; $|\tfrac12+\tfrac14(\omega-\omega^3)|^2=\tfrac18+\cos^4(\pi/7)$ is an identity in
+the field of $\cos(2\pi/7)$. A written plan wins a whole number of verticals and at most $28\times0.846350\approx23.70$, so
+at most 23; the plan in which the lower voice moves up, up, down, up, up, down, down on degrees C to B and the upper
+voice does the opposite wins 23.
+\end{proof}
+
+The optimal measurement directions turn by $4\pi/7\approx103^\circ$ per scale step, and the upper voice's directions
+are those of the lower voice turned by $-\arg\kh(2)\approx174.4^\circ$ (Fig.~\ref{fig:game}a). Exhaustive enumeration
+of all $2^{14}$ pairs of plans confirms 23 and finds exactly 14 optimal pairs. The no-signalling value is $7/8$. The
+gain over written plans is $2.49$ percentage points. If the pair is mixed with white noise and the measurements are
+kept, an advantage remains above a visibility of about $0.887$.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.87\textwidth]{../results/figures/fig4_counterpoint_game.png}
+\caption{The game and its best strategies. (a)~The optimal strategy of the generic game: on each scale degree a voice
+measures its qubit along a direction that turns by $4\pi/7$ per step; the upper voice's directions are the lower
+voice's turned by $174^\circ$. (b)~Share of verticals won, by the interval asked. A best written plan loses 5 of the
+14 fifths and sixths; entangled voices lose $4.3$ of them on average, and $0.02$ of the 7 octaves. (c)~Best written
+plan (filled) and best entangled strategy known (open; optimal in the generic game, within $10^{-6}$ of an exact
+upper bound in the others) in five games: generic intervals, exact C major, the placement of two ranges declared in
+advance, without a limit and under a twelfth, where it provably has no advantage, and the placement with the largest
+gain among the 210 placements searched under a limit of a twelfth (Section~\ref{sec:real}). All values are computed;
+nothing was measured on a device.}\label{fig:game}
+\end{figure*}
+
+\paragraph{What is known and what is specific.} Part~(b) is a corollary of the singular-value bound of Epping,
+Kampermann and Bru\ss{} and of their condition for the bound to be tight~\cite{epping}. A real circulant matrix meets
+that condition through its sine and cosine singular vectors; this is a one-line check (\cite{epping14} remarks it for
+many circulant matrices), and the proof above shows attainment directly. The game itself is not an XOR game: after a
+fifth or a sixth it matters \emph{which} voice goes up. Only the sum over the scale depends on correlations alone, and
+that cancellation, for every $C$ and $P$, is the step that belongs to this work. Nothing after the cancellation uses
+where $\kappa$ comes from, so Theorem~\ref{thm:value}(b) and Propositions~\ref{prop:criteria}(i), (iii)
+and~\ref{prop:forced} below hold for the correlation sum $\sum_{l,u}\kappa_{u-l}E(l,u)$ of any real profile.
+
+\paragraph{The odd cycle game inside.} In the odd cycle game on $n$ vertices~\cite{cleve} the referee names to two
+players the same vertex of a cycle, or a vertex and its neighbour on one side, each of these $2n$ ordered pairs
+equally often; they must answer alike in the first case and differently in the second. The classical value is
+$1-\frac{1}{2n}$ and the entangled value $\cos^2\frac{\pi}{4n}$ (for an experiment see~\cite{drmota}). Rename the
+upper degree $u$ as $u-5$: a sixth becomes ``the same vertex'' and a fifth ``a vertex and its neighbour'', the 14
+questions of that game on seven vertices. Let $\varpi$ be the probability that the two voices' answers win it. For
+every behaviour without signalling, if parallel octaves are allowed (the octave counted as imperfect, $P=\{4\}$) then
+$\Pr[\mathrm{win}]=\tfrac58+\tfrac14\varpi$. This is an identity between expected scores, not between games: a sixth
+is won by three of the four moves and a fifth by one. The values are $6/7$ and
+$\tfrac58+\tfrac14\cos^2(\pi/28)\approx0.8719$. With the counterpoint rules,
+\[
+\Pr[\mathrm{win}]=\tfrac12+\tfrac14\varpi-\tfrac18\,e,
+\]
+where $e$ is the average correlation of the two answers on an octave. The ban on parallel octaves asks for $e=-1$.
+On the cycle an octave joins vertices two apart, a pair that the odd cycle referee never asks and that an alternating
+colouring would colour alike, so the two demands conflict. The optimal written plans have $e=-1$ and
+$\varpi=11/14$; the entangled optimum has $e\approx-0.995$ and $\varpi\approx0.888$.
+
+\section{When entanglement helps, and what the optimum looks like}\label{sec:why}
+
+Let $D$ be the set of \emph{dominant} frequencies, the $k$ at which $|\kh(k)|$ is largest.
+
+\begin{proposition}\label{prop:criteria}
+(i) If $0\in D$, or $n$ is even and $n/2\in D$, written plans do as well as entangled voices. (ii) $\kappa_d\le0$ for
+perfect $d$ and $\kappa_d\ge0$ for imperfect $d$, and if all $\kappa_d$ have one sign then $0\in D$. (iii) If $n$ is
+odd there is an advantage if and only if $0\notin D$; if $n\equiv2\pmod 4$, if and only if neither $0$ nor $n/2$ is
+in $D$.
+\end{proposition}
+\begin{proof}
+(i) All voices move the same way, or the two voices move opposite ways, according to the sign of $\kh(0)$; for $n/2$
+the plans alternate along the scale. (ii) $|\kh(k)|\le\sum_d|\kappa_d|$. (iii) Written plans reach the entangled value
+only if some vector of signs $b$ satisfies $\|Kb\|=\|K\|\,\|b\|$, that is, since $K$ is normal, only if its Fourier
+transform vanishes outside $D$. The transform of $b$ at $0$ is a sum of $n$ signs, which is not zero when $n$ is odd; for $n\equiv2\pmod4$ the
+sums over the even and the odd positions are both odd, so the transforms at $0$ and $n/2$ do not both vanish.
+\end{proof}
+
+By (ii), an advantage needs a perfect consonance that contrary motion can leave for a consonance and an imperfect one
+from which at most one of the two contrary motions reaches a consonance. Part~(i) is known in other words: maximum
+singular vectors of signs give no quantum advantage, and anti-circulant game matrices have the constant and the
+alternating vector as eigenvectors~\cite{ramanathan}. What (iii) adds is the converse for these $n$; it uses that
+the bound of Theorem~\ref{thm:value} is always attained. When 4 divides $n$ the proposition says only when there is
+no advantage. The supplement has criteria for that case, where the answer can depend on the phase of $\kh(n/4)$ and
+not only on the sizes of the coefficients.
+
+\begin{table}[t]
+\centering
+\caption{Variants of the rules on seven degrees, and the same rules on twelve pitch classes with semitone steps.
+``Allowed'' means that the interval is counted as imperfect. Decimals are rounded; gain in percentage points;
+``circle'' is the order of the notes at the optimum.}\label{tab:variants}
+\small\setlength{\tabcolsep}{3.8pt}
+\begin{tabular}{@{}lllll@{}}
+\toprule
+Rules & Classical & Entangled & Gain & Circle\\
+\midrule
+counterpoint rules & $23/28$ & $0.8463$ & $2.49$ & fifths\\
+parallel fifths allowed & $13/14$ & $0.9642$ & $3.56$ & steps\\
+parallel octaves allowed & $6/7$ & $0.8719$ & $1.47$ & thirds\\
+all parallels allowed & $1$ & $1$ & $0$ & --\\
+no parallels at all & $3/4$ & $3/4$ & $0$ & --\\
+fourth added, perfect & $4/5$ & $4/5$ & $0$ & --\\
+fourth added, imperfect & $4/5$ & $0.8397$ & $3.97$ & thirds\\
+twelve pitch classes & $2/3$ & $2/3$ & $0$ & --\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:variants} applies this to variants of the rules. Having an advantage does not single out the
+counterpoint system. Among all $797{,}138$ ways of labelling the interval classes of a scale of 3 to 12 degrees as
+absent, imperfect or perfect, $421{,}489$ have an advantage, by exact classical values. No criterion is contradicted
+in any of them. Proposition~\ref{prop:criteria} as printed decides $525{,}430$ and is silent on $271{,}708$, all on 8
+or 12 degrees; the criteria of the supplement leave $2{,}856$ open. On seven degrees $1274$ of the $2186$ labellings
+have an advantage (Fig.~\ref{fig:family}d). Counting labellings that differ by a rotation of the interval labels (a
+renaming of the upper voice's notes) as one game, these are $182$ of $314$ games, and $112$ of them gain more than
+the counterpoint system. Among the $729$ labellings whose unison is perfect, $373$ have one. On twelve pitch classes with semitone
+steps the counterpoint system has none: $\kh(0)$ is dominant.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.87\textwidth]{../results/figures/fig5_cyclic_family.png}
+\caption{The family behind the game. (a)~The interval profile $\kappa$ of the counterpoint rules. (b)~The sizes of its
+Fourier coefficients; the dashed line is the best written plan in the same units, and only frequency 2 exceeds it.
+(c)~At the optimum the lower voice's measurement directions order the seven notes by fifths; one of the 14 optimal
+written plans is the cut shown (the upper voice does the opposite). (d)~Share of labelled consonance systems with an advantage on 3 to 12
+degrees.}\label{fig:family}
+\end{figure*}
+
+\begin{proposition}[the optimal correlations are forced]\label{prop:forced}
+Suppose $D=\{k,n-k\}$ and $n/\gcd(n,2k)\ge3$. Then there is an advantage, and every optimal entangled strategy, in
+any dimension, has $E(l,u)=\cos\bigl(2\pi k(u-l)/n-\arg\kh(k)\bigr)$ for all $n^2$ pairs of degrees, asked or not.
+If its state is a pure state of two qubits, that state is maximally entangled.
+\end{proposition}
+\begin{proof}[Sketch]
+Equality in the bound of Theorem~\ref{thm:value} forces all the vectors to unit length and every coordinate of the
+$y_u$ into the span of the modes $k$ and $n-k$: $y_u=\cos(t_u)\alpha+\sin(t_u)\beta$ with $t_u=2\pi ku/n$. Unit length
+at three or more distinct angles $2t_u$ forces $\alpha,\beta$ to be orthonormal, and $x_l=Ky/\|K\|$ then fixes every
+inner product. A written plan would be the same configuration in one dimension, where no two numbers are orthonormal;
+so there is an advantage. Two qubits in the state $|\psi\rangle=\cos s\,|00\rangle+\sin s\,|11\rangle$, entangled
+because there is an advantage: each $y_u$ is a real combination of the $x_l$, so $(1\otimes B_u)|\psi\rangle=(H_u\otimes1)|\psi\rangle$ with $H_u$ Hermitian, and unit
+length with a reduced state of full rank gives $B_u^2=1$. If $s\ne\pi/4$ the first relation makes $B_u$ commute with
+the reduced state, so $B_u$ is $\pm1$ or $\pm Z$: at most two directions, where three are needed.
+\end{proof}
+
+Statements of this kind are familiar from self-testing: the strategy of the maximal violation of the chained Bell
+inequalities is unique up to local isometries~\cite{supic}, and optimal strategies of XOR games are characterised in
+general~\cite{slofstra,ostrev,millershi}. Proposition~\ref{prop:forced} claims less than a self-test, and only at the
+exact optimum: numerically, a strategy within $0.001$ of the optimum can be off the forced value by $0.35$ in the
+correlation on a fifth, and by $0.45$ on a pair that is never asked, while the whole gain is $0.025$. The conclusion
+also holds for $k=n/4$ when there is an advantage (supplement; found by the third review, with no second reader yet).
+
+\paragraph{The ordering by fifths.} For the diatonic system $D=\{2,5\}$. Going up a fifth, four degrees, turns the
+measurement direction by $2\pi\cdot2\cdot4/7\equiv2\pi/7$, so the seven directions, in order round the circle, are the
+notes C, G, D, A, E, B, F: the fifths of the scale, six perfect and one diminished (Fig.~\ref{fig:family}c). The
+forced correlation between a lower note and the upper note $m$ fifths above it is $\cos(2\pi m/7+174.4^\circ)$: at the
+optimum, how the two moves correlate depends only on how many fifths separate the two notes. By enumeration, all 14
+optimal written plans are cuts of this circle: three or four neighbouring notes move up, the rest move down, and the
+upper voice does the opposite on every degree. Not every cut is optimal: turning the cutting direction through a
+full circle gives 28 pairs of plans, of which 14 win 23 verticals and 14 win 22.
+
+That an optimum lies on \emph{a} circle is arithmetic. On seven degrees every non-zero frequency orders the notes round one
+of three circles, by steps ($k=1$), fifths ($k=2$) or thirds ($k=3$), and among the 1274 labellings with an advantage
+329, 434 and 511 have their optimum on each. What the rules contribute is which circle, and the odd cycle game
+explains the choice. Its term in $\kh(k)$ has size $\tfrac12\sin(\pi k/7)$, largest at $k=3$, the circle of thirds.
+The ban on parallel octaves adds the constant $-\tfrac12$. At $k=3$ the two terms are $9\pi/14$ apart in phase and
+partly cancel (size $0.525$); at $k=2$ they are $\pi/14$ apart and add ($0.885$). So the ban on parallel octaves
+moves the optimum from the circle of thirds to the circle of fifths, and raises the gain from $1.47$ to $2.49$ points
+(Table~\ref{tab:variants}).
+
+\section{Exact intervals and pitch ranges}\label{sec:real}
+
+\paragraph{Exact C major.} Judge intervals by their size in semitones. The diminished fifth B--F is then not a
+consonance and is not asked, leaving 27 verticals, and from C under E the move ``lower down, upper up'', which lands on
+it, no longer wins. Nothing else changes. The classical value is $23/27\approx0.851852$, by enumeration.
+
+\begin{proposition}\label{prop:cmajor}
+(i) The pair and the measurements of Corollary~\ref{cor:diatonic}, unchanged, win
+\[
+\tfrac{1}{27}\bigl[23.69779-0.42432-0.01519\bigr]\approx0.861418>\tfrac{23}{27}
+\]
+in exact C major, the two subtractions being the winning probability of the vertical that is removed and of the move
+that is lost. (ii) With $a,b=+1$ for a step up, a pair of written plans wins in exact C major
+\[
+17+\tfrac14\!\sum_{l,u}N_{lu}\,a_lb_u+\tfrac14(a_{\mathrm C}-a_{\mathrm B})+\tfrac14(b_{\mathrm F}-b_{\mathrm E}),
+\]
+verticals, where $N$ is the matrix $4K$ of the generic game with the entry of B under F removed and $1$ added at C
+under E; for a strategy, $27\Pr[\mathrm{win}]$ is the expectation of this expression. (iii) A strategy whose answers
+are all unbiased wins at most $0.8651671$, in any dimension, and so does every strategy in which the voices measure
+the two halves of a maximally entangled pair of qubits.
+\end{proposition}
+\begin{proof}[Sketch]
+(i) With a maximally entangled pair each of the moves (up, down) and (down, up) has probability
+$\tfrac14[1-\cos(4\pi d/7+\varphi)]$ on an interval $d$, $\varphi=-\arg\kh(2)$. (ii) Lemma~\ref{lem:wins}, with two
+verticals changed. (iii) With unbiased answers only the correlation term remains; it is bounded through the dual of
+its semidefinite program, with a rational dual point whose feasibility is checked in exact arithmetic. On a pair of
+qubits the score is affine in each measurement, and a two-outcome measurement of a qubit is a mixture of projective
+ones, so projective measurements suffice. On a maximally entangled pair such a measurement gives a fixed answer or an
+unbiased one, and a fixed answer is uncorrelated with an unbiased one. For each of the $2^{14}$ choices of the notes
+with fixed answers the score is therefore a written plan on those notes plus a correlation sum on the others, bounded
+as before.
+\end{proof}
+
+Part~(iii) concerns the state that is measured when the questions arrive: voices who may communicate beforehand can
+turn a maximally entangled pair into the partly entangled one used below. It claims nothing about maximally entangled
+states of higher dimension.
+
+So exact C major pays for biased answers, on the four notes of the two semitones around the missing fifth: the
+single-voice terms that cancelled in Theorem~\ref{thm:value} now reward the lower voice for leaning up on C and down
+on B, and the upper voice for leaning up on F and down on E. This is the behaviour of tilted Bell inequalities, where
+a single-party term makes a partially entangled state optimal~\cite{amp}. A maximally entangled pair with re-tuned
+angles reaches $0.865167014$, to nine digits the most that unbiased answers allow. The best strategy we found wins
+$0.8654815$ on a pair that is not maximally entangled (Schmidt probabilities $0.533$ and $0.467$). Its answers are
+biased on every note, most on D ($53.3\%$ up for the lower voice, down for the upper), where no bias is paid for; its
+lower voice goes down on B, and its upper voice up on F, $52\%$ of the time. An upper bound from the NPA
+hierarchy~\cite{npa1,npa2}, checked in exact arithmetic, shows that no quantum strategy exceeds $0.8654816$. Of the $1.36$ points gained over written plans, $0.96$ come
+with the generic strategy unchanged, $0.37$ from re-tuning the angles and $0.03$ from the bias. We know no closed form
+for the optimum.
+
+\paragraph{Pitch ranges.} Now give each voice a range of white keys, forbid unisons and voice crossing, and require
+every move to stay in range; a few verticals then have no legal move, and they are asked and lost. For the placement
+declared before any game was computed, lower voice C3--C4 and upper voice C4--C5, the classical value is
+$26/35\approx0.7429$ and an explicit two-qubit strategy wins $0.7462$, a gain of $0.34$ points. But this game lets
+the voices drift two octaves apart. With the textbook limit of a
+twelfth on their distance~\cite{omt}, applied to the vertical asked and to the vertical reached, the best written
+plan reaches the no-signalling value exactly: no theory without signalling gives an advantage. The advantage appears
+only when the limit is 21 semitones or more.
+
+A limit changes the game, and can create an advantage as well as remove one. After seeing that result we
+searched 210 placements of two ranges under no limit, a twelfth and a tenth. Inverting the keyboard about D exchanges
+the voices and gives the same game, which leaves 120 mirror classes; some of these coincide as well, and under a
+twelfth the placements hold at most 107 different games. Under a
+twelfth an advantage was found in 12 placements (7 different games); 194 provably have none, and for the other 4 any
+advantage is below $10^{-6}$. The largest gain belongs to lower voice E3--E4 under C4--C5: $24/31\approx0.7742$
+against $0.7924$ ($1.82$ points; no quantum strategy exceeds $0.7923571$), and exact bounds on every other placement
+show that none in the search gains more under that limit (Fig.~\ref{fig:game}c); the other eleven gain $0.16$ to
+$1.56$ points. Seven of the 12 placements provably have no advantage without a limit. This is an existence result found by search, reported in full in the supplement; it does not estimate how
+common an advantage is among musical settings.
+
+\section{What the result does and does not show}\label{sec:limits}
+
+\emph{One move, private notes.} There is no cantus firmus, no listening and no sequence of rounds.
+\emph{A uniform referee.} Every valid vertical is asked equally often. The closed form survives any reweighting of the
+interval classes that keeps the lower degree uniform and fifths and sixths equally likely. Otherwise a single-voice
+term appears, as in exact C major, and the advantage can vanish: if fifths are asked $35\%$ and sixths $15\%$ of the
+time (octaves and thirds $25\%$ each), written plans win $17/20$ and no quantum strategy wins more.
+\emph{Hand-specified rules.} Fourths are dissonant, and so is the tritone once intervals are exact (the generic game
+counts B--F as a fifth). R3 is applied without the exceptions some teaching allows, which matters only in the survey
+below. The choice that makes the game is that both voices must step, which is no rule of the species. A musician
+should check these choices. \emph{Where there is nothing.} In a survey of 30 games built from the same rules, 6 have
+an advantage, 22 provably have none and 2 are undecided: the range C3--C5 shared by both voices when they must move
+and may leap, and the chromatic scale with repeated notes. The six are the generic game, exact C major and the
+ranged game without a limit, each with and without repeated notes. Without a limit on the distance there is none when
+the voices may leap and repeat notes (a written plan then wins every round in each of the three ranges tried), none
+in the melodic minor (ascending form), harmonic minor, harmonic major, pentatonic, whole-tone and octatonic
+collections with the same stepwise rules, and none on the chromatic scale when both voices must move by a semitone.
+Allowing the voices of the generic game to repeat a note leaves the classical value unchanged and changes the
+entangled value by less than $4\times10^{-8}$, if at all. \emph{Size.} The gain is $2.49$ points in the generic game,
+$1.36$ in exact C major and $1.82$ in the best placement of the search under a twelfth; the placement declared in
+advance gains $0.34$ points without a limit and nothing under a twelfth. With white noise on the pair and the
+measurements kept, the first two survive down to visibilities of about $0.887$ and $0.942$. These are not thresholds
+for a device-independent test, and no device was used. \emph{No algorithm.} The Fourier calculation is classical and
+the measurements are the quantum strategy. There is no quantum algorithm here, no speed-up, and nothing about how
+music is heard.
+
+\section{Background: rules as entangled states}\label{sec:background}
+
+A rule can also be read as a state: a relation $R$ between the notes of two voices defines
+$|R\rangle=|R|^{-1/2}\sum_{(x,y)\in R}|x\rangle|y\rangle$, the state of a graph's adjacency
+matrix~\cite{garnerone}, whose measurement returns only allowed pairs. For an interval rule on $\Z_N$ ($y-x$ in a
+set $S$, $0<|S|<N$) its Schmidt probabilities are $|\hat1_S(k)|^2/(N|S|)$: the Fourier power of the pitch-class set
+$S$, which music theory studies~\cite{lewin,quinn,amiot16,yust}. At a fixed size of $S$ the entanglement entropy of
+the rule is an increasing affine function of the entropy of those squared magnitudes at the non-zero frequencies,
+normalised to sum to one, a quantity of the kind studied in~\cite{amiot20}. This paper thus has two Fourier transforms, to be kept apart: that one is of a
+consonance \emph{indicator} and gives the entanglement of a state; the game's value is the largest coefficient of a
+signed \emph{profile} of winning moves. Neither result implies the other.
+
+\section*{Methods, code and review}
+
+Classical values are exhaustive enumerations, recounted in integers for every game with a verdict. An integer
+program is used only for the shared range C3--C5 with leaps: there it finds one plan that wins every round, which is
+checked by scoring it, and otherwise the games are reported as undecided. Explicit strategies are scored by the Born
+rule, and in the games without a closed form a strategy with rational entries is also scored in exact fractions.
+Upper bounds come from the NPA hierarchy~\cite{npa1,npa2}, with dual certificates checked in exact rational
+arithmetic, so no verdict rests on the accuracy of a numerical solver. ``Provably none'' means that an exact bound on
+the no-signalling value equals the classical value, that a written plan wins every round, or that
+Proposition~\ref{prop:criteria} applies. The twelve games on three declared ranges were fixed first; the games on
+pitch classes, the generic game among them, were defined after their results were seen, and the search of placements
+came later still. The archive cannot prove this order. The code, all proofs, every result table and 114 tests are in
+the supplementary repository \todo{repository URL}. The package has had three rounds of review by AI models, the
+third of this draft, by GPT-6.2 Astra and by Claude Fable~5.2, the model that wrote the proofs. Their findings were
+reproduced with our own code and the errors fixed; the response files list every finding, including the suggestions
+not adopted. No human specialist has yet read this work.
+
+\section*{Use of AI tools}
+
+The proofs, the code and the first draft of this text were generated by an AI model, Claude (Anthropic), at the
+author's direction; the reviews were produced by two AI models, GPT-6.2 Astra and separate instances of Claude.
+\todo{Author: state your own part here, and what you checked yourself.} The author is responsible for the content.
+
+{\footnotesize
+\begin{thebibliography}{99}\setlength{\itemsep}{0pt}\setlength{\parsep}{0pt}\setlength{\parskip}{0pt}
+
+\bibitem{putz} V.~Putz and K.~Svozil, Quantum music, \jref{10.1007/s00500-015-1835-x}{Soft Comput.\ \textbf{21}, 1467 (2017)}.
+
+\bibitem{miranda}\unread{} E.~R.~Miranda (ed.), \emph{Quantum Computer Music}, \jref{10.1007/978-3-031-13909-3}{Springer (2022)}.
+
+\bibitem{dobrian} C.~Dobrian and O.~C.~Hamido, Techniques for quantum-computing-aided algorithmic composition: experiments in rhythm, timbre, harmony, and space, \jref{10.1140/epjs/s11734-026-02609-z}{Eur.\ Phys.\ J.\ Spec.\ Top.\ \textbf{235}, 10127 (2026)}.
+
+\bibitem{dedios} E.~de Dios Rodr\'iguez \emph{et al.}, The sound of entanglement, \href{https://arxiv.org/abs/2509.08892}{arXiv:2509.08892} (2025).
+
+\bibitem{kirke}\unread{} A.~Kirke, Applying quantum hardware to non-scientific problems: Grover's algorithm and rule-based algorithmic music composition, \href{https://arxiv.org/abs/1902.04237}{arXiv:1902.04237} (2019).
+
+\bibitem{cleve}\unread{} R.~Cleve, P.~H{\o}yer, B.~Toner and J.~Watrous, Consequences and limits of nonlocal strategies, \jref{10.1109/CCC.2004.1313847}{Proc.\ 19th IEEE Conf.\ on Computational Complexity, 236 (2004)}.
+
+\bibitem{fux}\unread{} J.~J.~Fux, \emph{Gradus ad Parnassum}, Vienna (1725).
+
+\bibitem{omt} \emph{Open Music Theory}, chapter \href{https://viva.pressbooks.pub/openmusictheory/chapter/first-species-counterpoint/}{First-species counterpoint} (viva.pressbooks.pub).
+
+\bibitem{samory} M.~Samory, M.~Mandanici, S.~Canazza and E.~Peserico, The counterpoint game: rules, constraints and computational spaces, \href{https://www.icmc14-smc14.net/images/proceedings/PS3-B07-TheCounterpointGame.pdf}{Proc.\ ICMC$|$SMC 2014}.
+
+\bibitem{ccw}\unread{} O.~A.~Agust\'in-Aquino, J.~Junod and G.~Mazzola, \emph{Computational Counterpoint Worlds}, \jref{10.1007/978-3-319-11236-7}{Springer (2015)}.
+
+\bibitem{souma} S.~Souma, Quantum game-theoretic interpretation of harmonic dynamics in contrapuntal structures, \jref{10.1140/epjs/s11734-026-02577-4}{Eur.\ Phys.\ J.\ Spec.\ Top.\ \textbf{235}, 10117 (2026)}.
+
+\bibitem{epping} M.~Epping, H.~Kampermann and D.~Bru\ss, Designing Bell inequalities from a Tsirelson bound, \jref{10.1103/PhysRevLett.111.240404}{Phys.\ Rev.\ Lett.\ \textbf{111}, 240404 (2013)}.
+
+\bibitem{tsirelson80}\unread{} B.~S.~Cirel'son, Quantum generalizations of Bell's inequality, \jref{10.1007/BF00417500}{Lett.\ Math.\ Phys.\ \textbf{4}, 93 (1980)}.
+
+\bibitem{tsirelson87}\unread{} B.~S.~Tsirel'son, Quantum analogues of the Bell inequalities. The case of two spatially separated domains, \jref{10.1007/BF01663472}{J.\ Soviet Math.\ \textbf{36}, 557 (1987)}.
+
+\bibitem{epping14}\unread{} M.~Epping, H.~Kampermann and D.~Bru\ss, Optimization of Bell inequalities with invariant Tsirelson bound, \jref{10.1088/1751-8113/47/42/424015}{J.\ Phys.\ A \textbf{47}, 424015 (2014)}.
+
+\bibitem{bc}\unread{} S.~L.~Braunstein and C.~M.~Caves, Wringing out better Bell inequalities, \jref{10.1016/0003-4916(90)90339-P}{Ann.\ Phys.\ \textbf{202}, 22 (1990)}.
+
+\bibitem{wehner}\unread{} S.~Wehner, Tsirelson bounds for generalized Clauser-Horne-Shimony-Holt inequalities, \jref{10.1103/PhysRevA.73.022110}{Phys.\ Rev.\ A \textbf{73}, 022110 (2006)}.
+
+\bibitem{drmota}\unread{} P.~Drmota \emph{et al.}, Experimental quantum advantage in the odd-cycle game, \jref{10.1103/PhysRevLett.134.070201}{Phys.\ Rev.\ Lett.\ \textbf{134}, 070201 (2025)}.
+
+\bibitem{ramanathan} R.~Ramanathan, A.~Kay, G.~Murta and P.~Horodecki, Characterizing the performance of XOR games and the Shannon capacity of graphs, \jref{10.1103/PhysRevLett.113.240401}{Phys.\ Rev.\ Lett.\ \textbf{113}, 240401 (2014)}.
+
+\bibitem{clough}\unread{} J.~Clough and G.~Myerson, Variety and multiplicity in diatonic systems, \jref{10.2307/843615}{J.\ Music Theory \textbf{29}, 249 (1985)}.
+
+\bibitem{supic}\unread{} I.~\v{S}upi\'c, R.~Augusiak, A.~Salavrakos and A.~Ac\'in, Self-testing protocols based on the chained Bell inequalities, \jref{10.1088/1367-2630/18/3/035013}{New J.\ Phys.\ \textbf{18}, 035013 (2016)}.
+
+\bibitem{slofstra}\unread{} W.~Slofstra, Lower bounds on the entanglement needed to play XOR non-local games, \jref{10.1063/1.3652924}{J.\ Math.\ Phys.\ \textbf{52}, 102202 (2011)}.
+
+\bibitem{ostrev}\unread{} D.~Ostrev, The structure of optimal and nearly-optimal quantum strategies for non-local XOR games, \href{https://arxiv.org/abs/1506.00607}{arXiv:1506.00607} (2015).
+
+\bibitem{millershi}\unread{} C.~A.~Miller and Y.~Shi, Optimal robust quantum self-testing by binary nonlocal XOR games, \href{https://arxiv.org/abs/1207.1819}{arXiv:1207.1819} (2012).
+
+\bibitem{amp}\unread{} A.~Ac\'in, S.~Massar and S.~Pironio, Randomness versus nonlocality and entanglement, \jref{10.1103/PhysRevLett.108.100402}{Phys.\ Rev.\ Lett.\ \textbf{108}, 100402 (2012)}.
+
+\bibitem{npa1}\unread{} M.~Navascu\'es, S.~Pironio and A.~Ac\'in, Bounding the set of quantum correlations, \jref{10.1103/PhysRevLett.98.010401}{Phys.\ Rev.\ Lett.\ \textbf{98}, 010401 (2007)}.
+
+\bibitem{npa2}\unread{} M.~Navascu\'es, S.~Pironio and A.~Ac\'in, A convergent hierarchy of semidefinite programs characterizing the set of quantum correlations, \jref{10.1088/1367-2630/10/7/073013}{New J.\ Phys.\ \textbf{10}, 073013 (2008)}.
+
+\bibitem{garnerone}\unread{} S.~Garnerone, P.~Giorda and P.~Zanardi, Bipartite quantum states and random complex networks, \jref{10.1088/1367-2630/14/1/013011}{New J.\ Phys.\ \textbf{14}, 013011 (2012)}.
+
+\bibitem{lewin}\unread{} D.~Lewin, Re: Intervallic relations between two collections of notes, \jref{10.2307/842856}{J.\ Music Theory \textbf{3}, 298 (1959)}.
+
+\bibitem{quinn}\unread{} I.~Quinn, General equal-tempered harmony (introduction and part I), \jref{10.1353/pnm.2006.0010}{Perspect.\ New Music \textbf{44}(2), 114 (2006)}.
+
+\bibitem{amiot16}\unread{} E.~Amiot, \emph{Music Through Fourier Space}, \jref{10.1007/978-3-319-45581-5}{Springer (2016)}.
+
+\bibitem{yust}\unread{} J.~Yust, Applications of DFT to the theory of twentieth-century harmony, \jref{10.1007/978-3-319-20603-5_22}{in \emph{Mathematics and Computation in Music}, LNCS 9110, 207 (2015)}.
+
+\bibitem{amiot20}\unread{} E.~Amiot, Entropy of Fourier coefficients of periodic musical objects, \jref{10.1080/17459737.2020.1777592}{J.\ Math.\ Music \textbf{15}, 235 (2021)}.
+
+\end{thebibliography}
+
+\ifdraftmarks
+\noindent\textsuperscript{\textdagger}\,Draft note: not read in full while this draft was prepared (of~\cite{cleve}
+the section on the odd cycle game was read, of~\cite{amp} the passage on the tilted inequalities); to be read before
+submission. Journal references link to DOIs.
+\fi
+}
+
+\end{document}

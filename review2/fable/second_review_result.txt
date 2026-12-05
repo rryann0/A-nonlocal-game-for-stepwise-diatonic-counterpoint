@@ -1,0 +1,107 @@
+SECOND INDEPENDENT REVIEW OF qsound-paper-v3: RESULT
+
+VERDICT: ready after the listed fixes. No theorem and no number in the ten
+reviewed claims is wrong.
+- Correct as stated: C10, C11, P10, P6', T9, P8.
+- Correct with changes: C14 (wording, counts), C15 (credit, what the counts
+  count), C16 (wording), P11 (statement).
+
+CONFIRMED INDEPENDENTLY (own code from the rule text, no import of qharmony)
+- C10: 23/28 over all 16,384 plan pairs, 14 optimal pairs; strategy
+  0.8463495234 by the Born rule; own exact upper bound 0.846349523412.
+- C11: 27 verticals, 23/27; strategy 0.8654815265; own exact bound
+  0.865481528072 (the package's 0.8654815970 is valid, looser).
+- C14: all 630 games rebuilt; verticals, classical and no-signalling values
+  agree in every row; stored strategy scores 0.7923569489; own exact bound
+  0.792356949176; all 53 "yes" reproduced by an independent search; the 16
+  "no by bound" confirmed (own bounds within 7e-9 of the classical value).
+- C15: T12(a) = brute force for all 9,822 systems on 3-8 degrees; T12(b) =
+  own SDP and Born rule for all 3,262 systems up to 7 degrees and 140 random
+  ones up to 12; no counterexample to C12.1, C12.2 or the hypothesis of C12.3
+  in 797,138 systems; all ten counts identical.
+- C16: the 14 optimal plans are cuts of C G D A E B F into arcs of 3 and 4;
+  correlations stay within 14.3*sqrt(s) of the forced values at shortfall s;
+  only the maximally entangled pair reaches the optimum.
+- P6', P11, T9, P8, E11 recomputed. pytest: 76 passed. e12 reproduces.
+
+REQUIRED FIXES (most serious first)
+1. "keep an advantage" is false. PLAN.md:93, REVIEW_RESPONSE.md:14 and :167,
+   RESULTS.md:394. Of the 12 positives under a twelfth, 7 have no advantage
+   without a limit (15 of the 17 under a tenth). Say that the limit changes
+   the game and that an advantage can appear as well as disappear.
+2. Mirror images get two verdicts. Inversion about D (MIDI p -> 124 - p,
+   voices exchanged) maps every placement to a placement with an identical
+   game. In results/e10_placement_search.csv: major tenth C3-E4/B3-D5 is
+   "undecided" but its mirror D3-F4/C4-E5 is "yes" (32.000137); no limit
+   B3-D5/B5-D7 is "undecided" but D3-F4/D5-F6 is "yes" (43.003163).
+   Correct counts: no limit 25 yes / 183 no / 2 undecided; twelfth
+   12 / 198 / 0; tenth 18 / 192 / 0. Distinct games: 120 per limit, with an
+   advantage in 14 / 7 / 10. Update PLAN.md:93, RESULTS.md:386-390,
+   REVIEW_RESPONSE.md:167. Also store every positive's strategy: the archive
+   holds 1 of 53.
+3. Figure 4c (experiments/make_figures.py:335-357) shows E3-E4 under C4-C5 as
+   a third game of equal standing. Mark it "found by search, best of 210" in
+   the figure, or remove it.
+4. hardware/analyze_run.py:6 says no verdict uses a bootstrap; lines 69-75
+   fall back to one when a game's circuits have unequal shot counts
+   (qharmony/suite.py:296-298; README.md:85). Give no verdict in that case or
+   use a valid exact method; --alpha is ignored on that path.
+5. P11 (PROOFS.md:246-248) lacks the condition its proof uses at 251-254.
+   Counterexample: 2 questions, 1 shot each, rates 0.0251 and 0: the limit
+   exceeds the truth with probability 2.51%. Put the condition in the
+   statement; fix the docstring at qharmony/states.py:148.
+6. Credits (PROOFS.md:176-177, PLAN.md:53). Braunstein & Caves 1990, now read
+   in full, has no spectral-norm bound: it gives the chained inequality
+   (crediting Pearle 1970) and an equally spaced strategy, and no upper
+   bound. Cite it for those only. Cite Wehner 2006 for the bound on the
+   chained inequality, Epping-Kampermann-Bruss 2013 (Theorems 1-2) for the
+   singular-value bound that gives T12(b), and Cleve et al. 2004 (odd cycle
+   game) as the closest earlier example. Cite no step from a source marked
+   "not read".
+7. hardware/analyze_run.py:3-4 names a nonexistent device file
+   (ibm_kingston_20261210T031500Z.json). Use <file>.json.
+8. RESULTS.md:272 and :311 give two grounds for the chromatic "no", and the
+   row prints a relaxation value (0.666666) below the classical value. Use
+   T12 with C12.1(i): the value is exactly 2/3.
+9. tests/test_cyclic.py:128-138 never exercises C12.2(iii): n = 4 is vacuous.
+   Test n = 12 (213,972 systems) or say the experiment is its only check.
+10. README.md:205 Ruskai erratum (doi 10.1063/1.1824214); :192 Kirke full
+    title; :190 Abdyssagin & Coecke now published
+    (doi 10.1140/epjs/s11734-026-02615-1).
+
+WORDING
+- Novelty: "to our knowledge". T12(b) is a corollary of a known bound. New:
+  the reduction (L12 and the cancellation), the criteria C12.1-C12.2, the
+  census. The game is not an XOR game; C12.3 is the known rigidity of
+  correlation Bell expressions applied to T12's circulant expression (Supic
+  et al. 2016, Ostrev 2016, Miller-Shi 2013, Slofstra 2011).
+- "Forced" (PLAN.md:42, :95): only at the exact optimum. A shortfall of 0.001
+  lets a correlation be off by 0.45.
+- "Circle of fifths" (PLAN.md:43, :95; Fig. 5c): on 7 degrees every optimum
+  lies on one of three circles (steps 329, thirds 511, fifths 434 of 1274).
+  Say that the dominant frequency is 2 and which rule selects it.
+- "An advantage is common" (Fig. 5d; RESULTS.md:493) -> "not special".
+  "1274 of 2186" are labelled systems = 182 of 314 distinct games;
+  "785th of 1274" = 113th of 182.
+- Add: not every cut is optimal (28 cuts: 14 win 23, 14 win 22). 51 of the
+  53 positives are reached with one qubit pair; the 2 marginal ones need
+  local dimension 3 or more. The declared placement C3-C4/C4-C5 has an
+  advantage from a limit of 21 semitones, not before. Say that the paper has
+  no algorithm and claims no speed-up.
+- Title fits. Lead with C10, T12 as the theorem behind it, C14 as an
+  existence result found by search.
+- Optional: the upper bounds can be reported tighter (own bounds within 2e-9
+  of the strategies; the package's within 7e-8 to 3e-7).
+
+NOT CHECKED
+C1-C9, C12, C13, E1-E8 (test suite only). The package's own certificate
+fractions (own bounds computed instead). 541 "no" rows rest on a
+floating-point linear program (recomputed, not certified exactly). Two games
+stay undecided: C3-E4/G4-B5 with no limit and its mirror F3-A4/C5-E6.
+Tsirelson 1987, Hoeffding 1956 and the music-theory sources were not read.
+The musical fairness of the abstraction. Hardware scripts were not run.
+
+EVIDENCE
+verify_review2.py (runs without the package: 35 checks; 43 with --pkg and
+--bounds; none failed), its output file, and the review doc "QSound paper
+package v3: second independent review".

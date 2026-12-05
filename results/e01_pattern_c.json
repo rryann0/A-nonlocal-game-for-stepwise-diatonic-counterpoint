@@ -1,0 +1,18 @@
+{
+  "qubits": 15,
+  "random_parameter_sets": 20,
+  "max_abs_probability_difference_circuit_vs_bayes_net_no_final_layer": 2.7755575615628914e-17,
+  "mean_max_cut_entropy_ebits_no_final_layer": 0.4683410048126162,
+  "tvd_from_bayes_net_at_final_layer_0.25_mean": 0.12390832879644949,
+  "tvd_from_bayes_net_at_final_layer_0.5_mean": 0.2334386322740687,
+  "tvd_from_bayes_net_at_final_layer_1.0_mean": 0.5721726112289415,
+  "same_graph_projection_tvd_no_final_layer_max": 3.664161595997427e-15,
+  "same_graph_projection_tvd_at_0.25_mean": 0.012866113939237209,
+  "same_graph_projection_tvd_at_0.5_mean": 0.02788689387011526,
+  "same_graph_projection_tvd_at_1.0_mean": 0.06008666701087785,
+  "same_graph_projection_tvd_at_1.0_min_max": [
+    0.013759044027091561,
+    0.12829530759600621
+  ],
+  "same_graph_projection_kl_bits_at_1.0_mean": 0.04167623901266762
+}

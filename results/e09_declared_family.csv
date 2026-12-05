@@ -1,0 +1,13 @@
+pitch space,rules,verticals,dead ends,classical,classical x verticals,no-signalling,NPA 1,NPA 1+AB,entangled (explicit strategy),advantage,decided by,solver status
+shared octave C4-C5,"base (repeats allowed, steps and leaps)",14,0,1.000000,14.000000,,,,,False,perfect classical plan,
+shared octave C4-C5,strict (both voices must move),14,0,0.928571,13.000000,0.928571,,,,False,no-signalling value = classical value (exact),
+shared octave C4-C5,stepwise (both move by step),14,0,0.857143,12.000000,0.857143,,,,False,no-signalling value = classical value (exact),
+shared octave C4-C5,"stepwise, repeats allowed",14,0,0.857143,12.000000,0.857143,,,,False,no-signalling value = classical value (exact),
+shared two octaves C3-C5,"base (repeats allowed, steps and leaps)",55,0,1.000000,55.000000,,,,,False,perfect classical plan,
+shared two octaves C3-C5,strict (both voices must move),55,0,0.963636,53.000000,0.993939,0.969753,,0.963636,,undecided,level 1: optimal_inaccurate (CLARABEL)
+shared two octaves C3-C5,stepwise (both move by step),55,0,0.854545,47.000000,0.854545,,,,False,no-signalling value = classical value (exact),
+shared two octaves C3-C5,"stepwise, repeats allowed",55,0,0.854545,47.000000,0.854545,,,,False,no-signalling value = classical value (exact),
+separate octaves C3-C4 / C4-C5,"base (repeats allowed, steps and leaps)",35,0,1.000000,35.000000,,,,,False,perfect classical plan,
+separate octaves C3-C4 / C4-C5,strict (both voices must move),35,0,1.000000,35.000000,,,,,False,perfect classical plan,
+separate octaves C3-C4 / C4-C5,stepwise (both move by step),35,4,0.742857,26.000000,0.757143,0.749612,0.746224,0.746224,True,explicit entangled strategy,level 1: optimal_inaccurate (CLARABEL); level 1+AB: optimal_inaccurate
+separate octaves C3-C4 / C4-C5,"stepwise, repeats allowed",35,2,0.742857,26.000000,0.785714,0.757216,,0.746618,True,explicit entangled strategy,level 1: optimal (CLARABEL)

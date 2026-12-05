@@ -1,0 +1,136 @@
+{
+ "10.4230/LIPIcs.TQC.2013.254": {
+  "ok": true,
+  "registry": "non-crossref",
+  "retracted": null
+ },
+ "10.1103/PhysRevLett.108.100402": {
+  "ok": true,
+  "title": "Randomness versus Nonlocality and Entanglement",
+  "authors": "Ac\u00edn; Massar; Pironio",
+  "year": 2012,
+  "journal": "Physical Review Letters",
+  "cited_by": 253,
+  "retracted": false,
+  "retraction_marks": [],
+  "lifted_marks": [],
+  "other_notices": [],
+  "registry": "crossref",
+  "author_names": [
+   "Antonio Ac\u00edn",
+   "Serge Massar",
+   "Stefano Pironio"
+  ],
+  "volume": "108",
+  "issue": "10",
+  "page": "100402"
+ },
+ "10.1103/PhysRevA.91.052111": {
+  "ok": true,
+  "title": "Sum-of-squares decompositions for a family of Clauser-Horne-Shimony-Holt-like inequalities and their application to self-testing",
+  "authors": "Bamps; Pironio",
+  "year": 2015,
+  "journal": "Physical Review A",
+  "cited_by": 156,
+  "retracted": false,
+  "retraction_marks": [],
+  "lifted_marks": [],
+  "other_notices": [],
+  "registry": "crossref",
+  "author_names": [
+   "C\u00e9dric Bamps",
+   "Stefano Pironio"
+  ],
+  "volume": "91",
+  "issue": "5",
+  "page": "052111"
+ },
+ "10.1103/PhysRevA.87.050102": {
+  "ok": true,
+  "title": "Robust self-testing of unknown quantum systems into any entangled two-qubit states",
+  "authors": "Yang; Navascu\u00e9s",
+  "year": 2013,
+  "journal": "Physical Review A",
+  "cited_by": 117,
+  "retracted": false,
+  "retraction_marks": [],
+  "lifted_marks": [],
+  "other_notices": [],
+  "registry": "crossref",
+  "author_names": [
+   "Tzyh Haur Yang",
+   "Miguel Navascu\u00e9s"
+  ],
+  "volume": "87",
+  "issue": "5",
+  "page": "050102"
+ },
+ "10.1007/978-3-319-11236-7": {
+  "ok": true,
+  "title": "Computational Counterpoint Worlds",
+  "authors": "Agust\u00edn-Aquino; Junod; Mazzola",
+  "year": 2015,
+  "journal": "Computational Music Science",
+  "cited_by": 13,
+  "retracted": false,
+  "retraction_marks": [],
+  "lifted_marks": [],
+  "other_notices": [],
+  "registry": "crossref",
+  "author_names": [
+   "Octavio Alberto Agust\u00edn-Aquino",
+   "Julien Junod",
+   "Guerino Mazzola"
+  ],
+  "volume": null,
+  "issue": null,
+  "page": null
+ },
+ "10.1214/aoms/1177728178": {
+  "ok": true,
+  "title": "On the Distribution of the Number of Successes in Independent Trials",
+  "authors": "Hoeffding",
+  "year": 1956,
+  "journal": "The Annals of Mathematical Statistics",
+  "cited_by": 258,
+  "retracted": false,
+  "retraction_marks": [],
+  "lifted_marks": [],
+  "other_notices": [],
+  "registry": "crossref",
+  "author_names": [
+   "Wassily Hoeffding"
+  ],
+  "volume": "27",
+  "issue": "3",
+  "page": "713-721"
+ },
+ "10.1103/PhysRevLett.134.070201": {
+  "ok": true,
+  "title": "Experimental Quantum Advantage in the Odd-Cycle Game",
+  "authors": "Drmota; Main; Ainley et al.",
+  "year": 2025,
+  "journal": "Physical Review Letters",
+  "cited_by": 5,
+  "retracted": false,
+  "retraction_marks": [],
+  "lifted_marks": [],
+  "other_notices": [],
+  "registry": "crossref",
+  "author_names": [
+   "P. Drmota",
+   "D. Main",
+   "E.\u2009M. Ainley",
+   "A. Agrawal",
+   "G. Araneda",
+   "D.\u2009P. Nadlinger",
+   "B.\u2009C. Nichol",
+   "R. Srinivas",
+   "A. Cabello",
+   "D.\u2009M. Lucas"
+  ],
+  "volume": "134",
+  "issue": "7",
+  "page": "070201"
+ }
+}

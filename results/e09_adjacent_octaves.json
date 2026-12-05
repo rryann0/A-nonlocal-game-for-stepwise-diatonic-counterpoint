@@ -1,0 +1,34 @@
+{
+  "verticals": 35,
+  "dead_end_verticals": [
+    "C3-C4",
+    "F3-C4",
+    "C4-G4",
+    "C4-C5"
+  ],
+  "classical_value": 0.7428571428571429,
+  "classical_times_verticals": 26.0,
+  "classical_by_independent_brute_force": "26/35",
+  "entangled_value_explicit_two_qubit_strategy": 0.7462241096794208,
+  "entangled_times_verticals": 26.117843838779727,
+  "relaxation_level_1_solver_value": 0.7496118500822908,
+  "relaxation_level_1_plus_AB_solver_value": 0.7462240420113272,
+  "certified_upper_bound": 0.7462244388659819,
+  "certified_upper_bound_exact_fraction": "45947017057971/61572651155456",
+  "certified_at_level": "1+AB",
+  "relaxation_value_returned_by_solver": 0.7462240420113272,
+  "solver_status": "optimal_inaccurate",
+  "moment_matrix_size": 49,
+  "gap_between_certified_upper_bound_and_strategy": 3.2918656112101985e-07,
+  "no_signalling_value": 0.7571428571428563,
+  "schmidt_probabilities": [
+    0.5875829587761386,
+    0.41241704122386097
+  ],
+  "entanglement_ebits": 0.9777522246753265,
+  "value_on_white_noise": 0.5999999999999992,
+  "visibility_needed_for_an_advantage": 0.9769739283784353,
+  "largest_distance_between_the_voices_semitones": 24,
+  "same_game_with_repeated_notes_allowed_achieved": 0.7466184484602356,
+  "same_game_with_repeated_notes_allowed_relaxation_level_1_solver_value": 0.7572163442445294
+}

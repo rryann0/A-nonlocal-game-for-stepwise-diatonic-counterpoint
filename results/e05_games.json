@@ -1,0 +1,42 @@
+{
+  "chsh_rule": "similar motion unless both voices are cued; then contrary motion",
+  "chsh_classical_value_by_enumeration": 0.75,
+  "chsh_quantum_value_tsirelson": 0.8535533905932737,
+  "chsh_quantum_value_numerical": 0.8535533905932738,
+  "chsh_win_by_cue_pair_formula": [
+    [
+      0.8535533905932737,
+      0.8535533905932737
+    ],
+    [
+      0.8535533905932737,
+      0.8535533905932737
+    ]
+  ],
+  "chsh_win_by_cue_pair_circuit": [
+    [
+      0.8535533905932735,
+      0.8535533905932735
+    ],
+    [
+      0.8535533905932735,
+      0.8535533905932737
+    ]
+  ],
+  "chsh_S_ideal": 2.82842712474619,
+  "chsh_min_visibility_for_advantage": 0.7071067811865475,
+  "two_cue_rules_total": 16,
+  "two_cue_rules_without_a_perfect_classical_plan": 8,
+  "three_cue_rules_total": 512,
+  "three_cue_rules_not_classically_winnable": 480,
+  "three_cue_rules_with_quantum_advantage": 480,
+  "three_cue_largest_achieved_minus_classical": 0.05555555555555569,
+  "three_cue_smallest_achieved_minus_classical": 0.003948211770304244,
+  "magic_square_algebra_valid": true,
+  "magic_square_a_written_score_exists": false,
+  "magic_square_classical_value_by_enumeration": 0.8888888888888888,
+  "magic_square_quantum_win_formula_min": 1.0,
+  "magic_square_quantum_win_circuit_min": 0.9999999999999992,
+  "magic_square_min_visibility_for_advantage": 0.7777777777777778,
+  "magic_square_win_at_visibility_0.9": 0.9500000000000001
+}

@@ -1,0 +1,198 @@
+{
+  "8": {
+    "systems_with_only_n/4_and_3n/4_dominant": 976,
+    "of_these_on_an_axis": 320,
+    "on_an_axis_with_an_advantage": 0,
+    "off_the_axes": 656,
+    "off_the_axes_without_an_advantage": 0
+  },
+  "12": {
+    "systems_with_only_n/4_and_3n/4_dominant": 53904,
+    "of_these_on_an_axis": 11196,
+    "on_an_axis_with_an_advantage": 0,
+    "off_the_axes": 42708,
+    "off_the_axes_without_an_advantage": 0
+  },
+  "same_sizes_different_answers": [
+    {
+      "degrees": 36,
+      "same_autocorrelation_hence_same_Fourier_sizes_at_every_frequency": true,
+      "first": {
+        "C": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32
+        ],
+        "P": [
+          4,
+          6,
+          7,
+          15,
+          17,
+          18,
+          27,
+          29,
+          30
+        ],
+        "dominant_frequencies": [
+          9,
+          27
+        ],
+        "4_kappa^(n/4)": [
+          10,
+          0
+        ],
+        "largest_size": 2.5,
+        "verdict": "none: frequency n/4 dominant, on an axis"
+      },
+      "second": {
+        "C": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32
+        ],
+        "P": [
+          2,
+          4,
+          5,
+          15,
+          17,
+          18,
+          27,
+          29,
+          30
+        ],
+        "dominant_frequencies": [
+          9,
+          27
+        ],
+        "4_kappa^(n/4)": [
+          6,
+          -8
+        ],
+        "largest_size": 2.5,
+        "verdict": "advantage"
+      }
+    },
+    {
+      "degrees": 48,
+      "same_autocorrelation_hence_same_Fourier_sizes_at_every_frequency": true,
+      "first": {
+        "C": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40
+        ],
+        "P": [
+          4,
+          6,
+          7,
+          19,
+          21,
+          22,
+          35,
+          37,
+          38
+        ],
+        "dominant_frequencies": [
+          12,
+          36
+        ],
+        "4_kappa^(n/4)": [
+          10,
+          0
+        ],
+        "largest_size": 2.5,
+        "verdict": "none: frequency n/4 dominant, on an axis"
+      },
+      "second": {
+        "C": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40
+        ],
+        "P": [
+          2,
+          4,
+          5,
+          19,
+          21,
+          22,
+          35,
+          37,
+          38
+        ],
+        "dominant_frequencies": [
+          12,
+          36
+        ],
+        "4_kappa^(n/4)": [
+          6,
+          -8
+        ],
+        "largest_size": 2.5,
+        "verdict": "advantage"
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+s01_generic_and_odd_cycle    exit 0      9 s   ALL CHECKS PASSED
+s02_exact_c_major            exit 0     86 s   ALL CHECKS PASSED
+s03_scope_real_profiles      exit 0     38 s   ALL CHECKS PASSED
+s04_other_referees           exit 0     35 s   ALL CHECKS PASSED
+s05_repeated_notes           exit 0      8 s   ALL CHECKS PASSED
+s06_p11_thresholds           exit 0      3 s   ALL CHECKS PASSED
+s07_ranged_games             exit 0     10 s   ALL CHECKS PASSED
+s07b_same_games              exit 0      0 s      same game: [('8:B3-B4/F5-F6', 'mirror image: itself', 'V=12', 'classical 12', 'no'), ('
+s08_census                   exit 0      8 s   ALL CHECKS PASSED
+s10_npa_bounds               exit 0    500 s   ALL CHECKS PASSED
+s11_small_checks             exit 0     30 s   ALL CHECKS PASSED
+
+all scripts passed

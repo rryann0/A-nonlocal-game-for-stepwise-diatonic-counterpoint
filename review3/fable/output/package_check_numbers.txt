@@ -1,0 +1,7 @@
+part A: 82 of 82 checks passed (recomputed here from the rules)
+part B: 88 of 88 checks passed (against the result files)
+all 170 checks passed
+
+real	0m2.285s
+user	0m2.260s
+sys	0m0.004s
